@@ -1,1 +1,1 @@
-Hmm. It appears that GitHub insists on a page named Home. Okay, here is one.
+Welcome to the **Querki Project**! We're trying to change the world a little bit here, so there's going to be a lot here, but it's going to take a while to fill it all in. For the basics of what we're trying to accomplish, see [the Vision Statements](The-Vision).
