@@ -17,3 +17,5 @@ We all need to keep track of things all the time, and usually wind up just makin
 On the other end, when people *do* try to make something better, they have to resort to big cutting-edge tools to do it. Sure, Rails is much better than the old way of building a website, but it's still serious programming. Normal folks don't want to program -- they just want to tell the system what they want, and have it deal with that.
 
 That's the goal here: to fill that middle ground. We're building a platform that will be *much* easier to use and create than the powerful enterprise tools, but much more powerful than just doing stuff by hand.
+
+And yes, it's going to be social to its heart. Figuring out how to organize things is useful, but the real fun comes in sharing it -- letting others adapt your applications, letting friends know what you've been adding (under your control, of course), and working with others on projects. Querki is going to work with the rest of the modern Web, to provide a lot of power than traditional systems haven't even thought about yet.
