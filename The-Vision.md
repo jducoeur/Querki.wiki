@@ -1,7 +1,3 @@
-Welcome to the **Querki Project**! We're trying to change the world a little bit here, so there's going to be a lot here, but it's going to take a while to fill it all in.
-
-# Vision Statements
-
 I'm still working on the elevator pitch for Querki, but here are some of the thoughts, to help get the idea across. The most concise marketing slogan is:
 
 > **Spaces for all of your Things**
