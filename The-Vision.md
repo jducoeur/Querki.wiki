@@ -12,7 +12,7 @@ If we get a little longer, we can get to the meat of it:
 
 In technical terms, Querki is to an online website-building platform like Rails essentially what a wiki is to an ordinary website: less powerful, not really designed for Big Corporate Use, but one *heck* of a lot easier for ordinary folks to use. It's a platform that will let folks develop Little Apps very, very quickly and easily, especially the ones that involve keeping track of stuff. 
 
-We all need to keep track of things all the time, and usually wind up just making do, using documents and spreadsheets and things like that. We get by that way, but often find ourselves wishing for more. Yeah, I can just keep my shopping list in a document, but I want to be able to check things off -- and for it to keep track of what I've bought before, so I can just pull it up again.
+We all need to keep track of things all the time, and usually wind up just making do, using documents and spreadsheets and things like that. We get by that way, but often find ourselves wishing for more. Yeah, I can just keep my shopping list in a document, but I want to be able to check things off -- and for it to keep track of what I've bought before, so I can just pull it up again. I want to be able to jot things down on my computer, and check them off from my phone. I want to be able to share it with my lady. All of that should Just Work, without lots of fiddling and hacking.
 
 On the other end, when people *do* try to make something better, they have to resort to big cutting-edge tools to do it. Sure, Rails is much better than the old way of building a website, but it's still serious programming. Normal folks don't want to program -- they just want to tell the system what they want, and have it deal with that.
 
