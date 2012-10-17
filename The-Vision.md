@@ -10,7 +10,7 @@ If we get a little longer, we can get to the meat of it:
 
 > **Querki lets you keep track of all sorts of things online, in a way that is easy to use, convenient and social**
 
-In technical terms, Querki is to an online website-building platform like Rails exactly what a wiki is to an ordinary website: less powerful, not really designed for Big Corporate Use, but one *heck* of a lot easier for ordinary folks to use. It's a platform that will let folks develop Little Apps very, very quickly and easily, especially the ones that involve keeping track of stuff. 
+In technical terms, Querki is to an online website-building platform like Rails essentially what a wiki is to an ordinary website: less powerful, not really designed for Big Corporate Use, but one *heck* of a lot easier for ordinary folks to use. It's a platform that will let folks develop Little Apps very, very quickly and easily, especially the ones that involve keeping track of stuff. 
 
 We all need to keep track of things all the time, and usually wind up just making do, using documents and spreadsheets and things like that. We get by that way, but often find ourselves wishing for more. Yeah, I can just keep my shopping list in a document, but I want to be able to check things off -- and for it to keep track of what I've bought before, so I can just pull it up again.
 
