@@ -1,0 +1,3 @@
+We're not going to build Querki for airy theory -- it's all going to be about specific Use Cases. Each of these is an App that we would like to build in Querki. I've come up with some of them myself, but more and more of them have been suggested by various friends. This list is constantly growing -- if you think of something you'd like to do, please tell me about it!
+
+The top of this list consists of Use Cases I specifically plan to do early, either because I need them myself or because the Querki Project itself could use them. As we get further down the list, it becomes less clear when we'll do what, so it'll go largely by popularity; I intend to let the Querki community vote on what they'd like to see when, and we'll try to go in something like that order.
