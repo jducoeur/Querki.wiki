@@ -20,7 +20,7 @@ While I'm in my Cookbook, I remember that my friend Anna has asked me for an ind
 
 # What's Going on Here
 
-The Cookbook isn't the point above, but is kind of needed to illustrate the point. Querki is a *platform*. In and of itself, it doesn't do anything. Instead, it is designed to make it easy to build apps that are useful and personalized. Business folks talk a lot about the fact that we're entering the age of Mass Customization, and that's what Querki is all about.
+The Cookbook isn't the point above, but is kind of needed to illustrate the point. Querki is a *platform*. In and of itself, it doesn't do anything. Instead, it is designed to make it easy to build apps that are useful and personalized.
 
 Keep in mind, none of the above is rocket science. If you're a professional programmer, it's not hard to build the sort of Cookbook application I describe above. If you know all the APIs and are good with Rails, it would probably only take a couple of days to slap together.
 
