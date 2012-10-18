@@ -2,11 +2,19 @@ We're not going to build Querki for airy theory -- it's all going to be about sp
 
 The top of this list consists of Use Cases I specifically plan to do early, either because I need them myself or because the Querki Project itself could use them. As we get further down the list, it becomes less clear when we'll do what, so it'll go largely by popularity; I intend to let the Querki community vote on what they'd like to see when, and we'll try to go in something like that order.
 
+* The very first serious Space is probably going to be the [Wedding](Use-Case-Wedding) App. Seriously: Kate and I are getting married next year, so I can't think of a Use Case that has more personal incentive to get it done correctly and quickly. The result should be a bit like eVite, but with a bunch of specialized features that I've never seen anywhere else. Hopefully others will find it useful.
+
+* Very early, I'm going to write the [Blog](Use-Case-Blog) App, and move the Querki Development Blog into Querki itself. Really, a basic blog is a *very* easy application. And that will feed into the [What's New](Use-Case-Whats-New) Mixin, generalizing the *idea* of a blog to all sorts of other Spaces.
+
 * The [Public Project Management](Use-Case-Projects) Use Case is going to happen as early as possible: we're going to run the Querki Project *in* Querki as soon as we can.
 
 * I talk about the [Cookbook](Use-Case-Cookbook) Use Case a lot, mostly because it's a pretty straightforward App that most folks can easily understand, so I use it as an example. Closely related to that is the fancier [Carolingian Cooks' Guild Cookbook](Use-Case-Cooks), the collection of recipes developed by our local SCA, which adds a bunch of additional concepts particular to reconstructing historical recipes.
 
+    Also closely related are a pair of others: the [Kitchen Inventory](Use-Case-Kitchen-Inventory) and [Shopping List](Use-Case-Shopping) Apps. While these are all somewhat separate, they're likely to be more powerful if they know about each other and can work together.
+
 * The [Rolls Ethereal](Use-Case-Rolls) were a database I ran for many years, a sort of global contact list for the SCA. It broke down under the weight of spammers, but we're going to bring it back as a shared Querki Space.
+
+* My lady Kate has her father hand-maintain a [Crafts Gallery](Use-Case-Craft-Gallery). This would be much easier and more powerful to do in Querki instead, so I expect we'll set this up for her fairly early, and make that available for other folks to play with.
 
 * One that I'm going to build for my own use fairly early is the [Comic Book Database](Use-Case-Comics). I have a somewhat complex system that I wrote for myself many years ago, and it's kind of a pain. I greatly look forward to redoing it in Querki instead.
 
@@ -14,8 +22,18 @@ The top of this list consists of Use Cases I specifically plan to do early, eith
 
     So the LARP Use Case is where it all started, and I look forward to moving that App (which, after many LARPs of use, is pretty mature) into Querki so that other folks can use it.
 
-* The [Signet Database](Use-Case-Signet) was suggested as being potentially quite useful, to make it easier to manage the upcoming courts, scrolls and related SCA information.
+* The [Court Database](Use-Case-Court) was suggested as being potentially quite useful to all the heralds and scribes involved in running SCA courts. That's a messy and largely manual process nowadays; a good App could make it much easier to run.
+
+* Kate suggested that Querki might be a useful tool for [Casting](Use-Case-Casting) shows, and especially musicals. It makes lots of sense; indeed, it shares a lot of needs with running a LARP, so I'm likely to look for ways to share ideas between the two.
+
+* I suspect I'll write the [Poker Variations](Use-Case-Poker) database sooner rather than later, because it's pretty easy, and useful to me personally. And it's likely to be a fun way to get other folks to come play.
+
+* My father has spent a number of years writing apps to manage an [Electoral Database](Use-Case-Electoral-DB). So I wonder how much quicker and easier than would be in Querki?
 
 * I suspect we won't get to the [Order of Precedence](Use-Case-OP) any time soon, but one of these days I want to develop it as a proof of concept, just to show that Querki can handle messy, complicated collections of data.
 
 * The [Social Map](Use-Case-Social-Map) application is a somewhat radical idea I came up with a while back, when I realized how hard it was to keep track of everyone in Carolingia: a database of people and how they relate to each other, to understand social dynamics better.
+
+* One that I'd personally like to do is the [Site Book](Use-Case-Site-Book) App. We've built one of these for the local SCA using Google Forms -- it's nice, but we could do a lot more with a more-powerful tool.
+
+* One friend has suggested that we use Querki for [Event and Conference Management](Use-Case-Conference), which is a great idea. These are complicated and messy, but not really all that big -- a fine match for Querki.
