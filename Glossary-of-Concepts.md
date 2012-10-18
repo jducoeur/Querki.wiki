@@ -30,6 +30,20 @@ A Model is a particular sort of Thing, that describes how to create other Things
 
 ## Type
 
-Every Property has a particular Type, that says what sort of values you can put in it. Types include basic Text (for any free-form text you want), Tags, Numbers, Links to other Things, 
+Every Property has a particular Type, that says what sort of values you can put in it. Types include basic Text (for any free-form text you want), Tags, Numbers, Links to other Things, Address, Photo, and lots more. When you create the Property, you say what Type can be put into it.
+
+## Collection
+
+This is a fine detail, that you don't have to worry about most of the time, but Properties always contain a *Collection* of a Type. That basically says how *many* Values you can put into it. To start with, there will be three kinds of Collection, and you say which one you want when you define the Property:
+
+* ExactlyOne -- The simplest collection, this Property must always contain one Value.
+* Optional -- This Property may contain a Value, but can be left empty.
+* List -- This Property contains an ordered list of as many Values of the given Type as you would like.
+
+Which sort of Collection you choose affects the way you enter stuff into this Property, and how it displays.
 
 ## App
+
+Querki isn't just a database, it's a social environment that helps you share what you build. Once you have built a Space, you may choose to share it as an App. This basically pulls out all of the Models and Properties, in a way that lets other people do the same thing even more easily. So if I build my Cookbook from scratch, I can then quickly create a Cookbook App from that, and other folks can just say that they want a Cookbook, too!
+
+Most folks will mostly start with an App, rather than building something from scratch. Once you've taken an App, you can start adding your own Things into it. And when you find changes that you want to make, you simply start tweaking it to make it work the way *you* want.
