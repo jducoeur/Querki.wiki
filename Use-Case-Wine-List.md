@@ -10,7 +10,7 @@ As described by Charley:
 
 This one's nicely simple, and generalizes quite broadly. I have a *lot* of examples where I've wanted this myself, to keep track of all the X's that I buy and how much I like them.
 
-In principle, this one is almost trivial, and there is a general App at the root, but let's say that that gets specialized to Wine. Our main Model is Wine, which has Properties of Name, Type (a tag hierarchy with red/white/rose/etc at the top and various finer gradations underneath) and probably Year. It also has the usual 1-5 star Rating, which is kind of the point, and an optional Review Text field for comments. The UI needs to be mobile-focused, and as quick and trivial to use as possible: we want to minimum number of keystrokes for use. It needs summary reports by wine type and what I like most, including quick and easy lookups for mobile when I'm shopping.
+In principle, this one is almost trivial, and there is a general Review and Ratings App at the root, but let's say that that gets specialized to Wine. Our main Model is Wine, which has Properties of Name, Type (a tag hierarchy with red/white/rose/etc at the top and various finer gradations underneath) and probably Year. It also has the usual 1-5 star Rating, which is kind of the point, and an optional Review Text field for comments. The UI needs to be mobile-focused, and as quick and trivial to use as possible: we want to minimum number of keystrokes for use. It needs summary reports by wine type and what I like most, including quick and easy lookups for mobile when I'm shopping.
 
 ## Features
 
