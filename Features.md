@@ -10,10 +10,10 @@ For now, the list is simply in alphabetical order.
 
 * **Form Filling:** One of the most common operations of the system, this will evolve gradually over the course of many Use Cases.
 
-* **Images:** Pages need to be able to include Images from the get-go -- this is needed for the [Wedding Invitation](Use-Case-Wedding-Invitation) case. This implies at least a primitive mechanism for uploading and storing Images in a Space, and a WikiText syntax to show an Image.
+* **Images:** Pages need to be able to include Images from the get-go -- this is needed for the [[Use Case Wedding Invitation]] case. This implies at least a primitive mechanism for uploading and storing Images in a Space, and a WikiText syntax to show an Image.
 
 * **Limited Friend Thing Creation:** This is from the [Restaurant Recommendation](Use-Case-Restaurant-List) Use Case. If a friend of mine and I both have Spaces derived from the same App, I can (optionally) give them permission to create certain types of objects in my App via their Space. This might instead be thought of as a "give" function, where they give me a *copy* of their Thing, or possibly a Link to their copy. Think about the best way to achieve this.
 
-* **Links:** A very basic feature, needed for the Wedding App. It should be trivially easy to link from a Text field to another Thing, by Name. This basically means that the most trivial QL expression, [[Page Name]], works as expected. (Note that this is a QL expression, *not* a WikiText one.)
+* **Links:** A very basic feature, needed for the Wedding App. It should be trivially easy to link from a Text field to another Thing, by Name. This basically means that the most trivial QL expression, \[[Page Name]], works as expected. (Note that this is a QL expression, *not* a WikiText one.)
 
 * **Wiki Page:** One of the things that distinguishes Querki from a database system is that it is *also* a Wiki, to its core. The most basic Model, built into the System, is Page. This has a single PageText Property, which contains all of the textual contents of the page in WikiText.
