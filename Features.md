@@ -4,6 +4,8 @@ For now, the list is simply in alphabetical order.
 
 * **Authentication by Email Invite:** The weakest form of authentication is simply by invitation. I can send emails to people through the system with customized URLs; clicking on the URL essentially implies authentication of that email address. This form of Person is fairly weak, and is scoped to the Space when the invitation was sent.
 
+* **Community Ratings:**  In socially oriented Apps (where the App defines a community of instances of that App), there are easy mechanisms for finding Things based on their Rating, and getting the average and modality of the Ratings for a given Thing. (For extra credit, the community system would do smart groupings of the statistics, so that I see the ratings skewed towards how it was rated among people whose ratings are similar to mine. That requires some more serious data mining, but is potentially quite powerful.)
+
 * **CSS:** Any Space should be able to include one or more optional CSS files. There should be a base CSS for the Space; you might also be allowed to have a CSS per Thing, based on the usual Model inheritance. (Implying that CSS is a heritable Property.) CSS can also be inherited from ancestor Apps. There should be a simple default CSS page in System, which all Spaces get if they don't declare otherwise.
 
 * **Email:** This is a powerful and dangerous feature, which will need to be strictly limited to paid members, but is so useful that it must be provided. I can define an email template and a list of Person objects (each of whom has an email address); as an action, I can send that email to those Persons. There must be limits to how much you can do this without getting responses. This is closely related to the Authentication by Email Invite feature.
@@ -17,5 +19,7 @@ For now, the list is simply in alphabetical order.
 * **Links:** A very basic feature, needed for the Wedding App. It should be trivially easy to link from a Text field to another Thing, by Name. This basically means that the most trivial QL expression, \[\[Page Name]], works as expected. (Note that this is a QL expression, *not* a WikiText one.)
 
 * **Mobile:** Almost more a feature category than a feature, but to keep track of it -- Querki is going to live or die partly on how well it does Mobile. There are many sub-features, such as being able to define mobile-specific UIs, and being able to link directly to a specific Space or specific Form from a widget on a smartphone.
+
+* **Ratings:** Many Apps have a concept of wanting to be able to "rate" something, so we may as well build that as an easy-to-use common Type. A Rating is 1-5 stars, as you see in many online applications.
 
 * **Wiki Page:** One of the things that distinguishes Querki from a database system is that it is *also* a Wiki, to its core. The most basic Model, built into the System, is Page. This has a single PageText Property, which contains all of the textual contents of the page in WikiText.
