@@ -18,7 +18,7 @@ The top of this list consists of Use Cases I specifically plan to do early, eith
 
 * One that I'm going to build for my own use fairly early is the [Comic Book Database](Use-Case-Comics). I have a somewhat complex system that I wrote for myself many years ago, and it's kind of a pain. I greatly look forward to redoing it in Querki instead.
 
-* A reasonably straightforward use case, that can likely be generalized, is the [Wine List](Use-Case-Wine-List).
+* A reasonably straightforward use case, that can likely be generalized, is the [Wine List](Use-Case-Wine-List). Closely related is the [Restaurant List](Use-Case-Restaurant-List).
 
 * [LARP Development](Use-Case-LARP) is a Use Case that's near and dear to my heart. The Querki Project started out as a system called [ProWiki](http://jducoeur.org/wiki.cgi), that I built for myself about ten years ago to make it easier for me to build Live-Action Roleplaying Games. That system was actually fairly powerful, but was so hard to use and clunky that nobody but me could really use it.
 
