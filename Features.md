@@ -2,7 +2,13 @@ This page is the index list for all of the Features we plan to build. To get ont
 
 For now, the list is simply in alphabetical order.
 
+* **Authentication by Email Invite:** The weakest form of authentication is simply by invitation. I can send emails to people through the system with customized URLs; clicking on the URL essentially implies authentication of that email address. This form of Person is fairly weak, and is scoped to the Space when the invitation was sent.
+
 * **CSS:** Any Space should be able to include one or more optional CSS files. There should be a base CSS for the Space; you might also be allowed to have a CSS per Thing, based on the usual Model inheritance. (Implying that CSS is a heritable Property.) CSS can also be inherited from ancestor Apps. There should be a simple default CSS page in System, which all Spaces get if they don't declare otherwise.
+
+* **Email:** This is a powerful and dangerous feature, which will need to be strictly limited to paid members, but is so useful that it must be provided. I can define an email template and a list of Person objects (each of whom has an email address); as an action, I can send that email to those Persons. There must be limits to how much you can do this without getting responses. This is closely related to the Authentication by Email Invite feature.
+
+* **Form Filling:** One of the most common operations of the system, this will evolve gradually over the course of many Use Cases.
 
 * **Images:** Pages need to be able to include Images from the get-go -- this is needed for the [Wedding Invitation](Use-Case-Wedding-Invitation) case. This implies at least a primitive mechanism for uploading and storing Images in a Space, and a WikiText syntax to show an Image.
 
