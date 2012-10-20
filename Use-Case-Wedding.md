@@ -18,6 +18,8 @@ There are many Pages in the Wedding, but most will be fairly straightforward.
 
 ## Features
 
+* **Feature - Links:** Also so basic that I forget to call it a feature, but I need to be able to link between Pages trivially, wiki-style.
+
 * **Feature - Email:** From the Wedding App, I can list my invitees, build an Invitation template, and send emails to all of them.
 
 * **Feature - Authentication by Email Invite:** For this App, we don't need deep identity integration, but we do need the ability to put in an email invitation, and have the recipients be identified by their responses.
