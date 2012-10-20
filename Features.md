@@ -16,4 +16,6 @@ For now, the list is simply in alphabetical order.
 
 * **Links:** A very basic feature, needed for the Wedding App. It should be trivially easy to link from a Text field to another Thing, by Name. This basically means that the most trivial QL expression, \[\[Page Name]], works as expected. (Note that this is a QL expression, *not* a WikiText one.)
 
+* **Mobile:** Almost more a feature category than a feature, but to keep track of it -- Querki is going to live or die partly on how well it does Mobile. There are many sub-features, such as being able to define mobile-specific UIs, and being able to link directly to a specific Space or specific Form from a widget on a smartphone.
+
 * **Wiki Page:** One of the things that distinguishes Querki from a database system is that it is *also* a Wiki, to its core. The most basic Model, built into the System, is Page. This has a single PageText Property, which contains all of the textual contents of the page in WikiText.
