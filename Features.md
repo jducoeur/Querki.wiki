@@ -4,6 +4,8 @@ For now, the list is simply in alphabetical order.
 
 * **Authentication by Email Invite:** The weakest form of authentication is simply by invitation. I can send emails to people through the system with customized URLs; clicking on the URL essentially implies authentication of that email address. This form of Person is fairly weak, and is scoped to the Space when the invitation was sent.
 
+* **Comments:** This will get a document unto itself, because it is so potentially huge a project in the long run. But I am determined that Querki will *gradually* develop a truly state-of-the-art comments system. This *may* eventually get pulled out as a separate product that other sites can use, at which point we will have rebooted CommYou.
+
 * **Community Ratings:**  In socially oriented Apps (where the App defines a community of instances of that App), there are easy mechanisms for finding Things based on their Rating, and getting the average and modality of the Ratings for a given Thing. (For extra credit, the community system would do smart groupings of the statistics, so that I see the ratings skewed towards how it was rated among people whose ratings are similar to mine. That requires some more serious data mining, but is potentially quite powerful.)
 
 * **CSS:** Any Space should be able to include one or more optional CSS files. There should be a base CSS for the Space; you might also be allowed to have a CSS per Thing, based on the usual Model inheritance. (Implying that CSS is a heritable Property.) CSS can also be inherited from ancestor Apps. There should be a simple default CSS page in System, which all Spaces get if they don't declare otherwise.
