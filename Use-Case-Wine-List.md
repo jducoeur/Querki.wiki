@@ -10,6 +10,8 @@ Charley also notes that he only records the wines he likes, not the ones he does
 
 > Type (White, Red, Etc.), Grape (Reisling, Shiraz, Etc.), Vintner, Name (Bottle), Origin (Country), Year, and notes (generally where I encountered it)
 
+See also the [Restaurant List](Use-Case-Restaurant-List) Use Case.
+
 ## Analysis
 
 This one's nicely simple, and generalizes quite broadly. I have a *lot* of examples where I've wanted this myself, to keep track of all the X's that I buy and how much I like them.
