@@ -22,9 +22,13 @@ For now, the list is simply in alphabetical order.
 
 * **Links:** A very basic feature, needed for the Wedding App. It should be trivially easy to link from a Text field to another Thing, by Name. This basically means that the most trivial QL expression, \[\[Page Name]], works as expected. (Note that this is a QL expression, *not* a WikiText one.)
 
+* **Mixins:** This has always been part of the plan, that the Space inheritance scheme allows for multiple inheritance. The [[Use Case Whats New]] is the first proper example.
+
 * **Mobile:** Almost more a feature category than a feature, but to keep track of it -- Querki is going to live or die partly on how well it does Mobile. There are many sub-features, such as being able to define mobile-specific UIs, and being able to link directly to a specific Space or specific Form from a widget on a smartphone.
 
 * **Ratings:** Many Apps have a concept of wanting to be able to "rate" something, so we may as well build that as an easy-to-use common Type. A Rating is 1-5 stars, as you see in many online applications.
+
+* **RSS:** The RSS Feature is likely encapsulated by the [[Use Case Whats New]] Mixin. Any App or Space that mixes What's New in, automatically defines an RSS feed by doing so. We might eventually make this fancy enough to define *multiple* RSS feeds from a single Space (by having multiple properties that define multiple display templates), but first things first.
 
 * **Sort Order:** Needed for the [[Use Case Blog]], we need a QL function to sort a List by a specified Property.
 
