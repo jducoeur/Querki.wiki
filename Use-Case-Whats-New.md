@@ -19,3 +19,7 @@ There also needs to be a Property that describes the template for the new entry.
 It's also going to need some specialized UI, so that you can play with the template and a model Thing, and see what the RSS entry is going to look like.
 
 ## Features
+
+* **Feature - RSS:** The RSS Feature may well be entirely encapsulated inside this Mixin; the Mixin is how you use RSS from Querki. But it's kind of the point here.
+
+* **Feature - Mixins:** What's New is expected to be the first true "mixin" App, designed specifically for multiple inheritance.
