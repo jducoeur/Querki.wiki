@@ -15,3 +15,7 @@ The other big requirement here is RSS. To call it a serious blog system, we *hav
 ## Features
 
 * **Feature - Comments:** Almost the heart and soul of the Blog App, but will be available as a universal feature you can turn on for any Thing and Model in the system. The fact that *everything* can have comments underscores the social nature of Querki.
+
+* **Feature -- Sort Order:** We need to be able to control the sort order of the index page, to be reverse-chronological.
+
+* **Feature -- Creation Date Property:** In order to manage the sort order, the Creation Date of a Thing needs to be tracked as a pseudo-Property.
