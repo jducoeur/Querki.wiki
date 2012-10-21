@@ -23,3 +23,5 @@ Users can propose new items, by creating objects of that Model. These do *not* i
 Each user gets a pool of "votes" (say, 5 or 10 per user), indicating which of these items they are most interested in. We can tally those to see what's most popular. (To start with, we might well not bother limiting the voting pool, and it might not be worth worrying about at all -- it might be easier to just let folks Like anything they like.)
 
 The developers can easily see the current state of the votes, probably with some aging applied; new votes should likely "weigh" a little more than older ones.
+
+Votes are probably a specialized form of Link? Semantically, they are Links between a Person and a Thing. That said, it may be easiest to simply implement them as trivial object
