@@ -23,7 +23,7 @@ We have many options for databases. Sadly, none seems to be perfect for our purp
 
 ### Cons
 
-* Architecture appears to be inherently a hair unreliable. (Maybe the only downside, but it's a big one.)
+* Architecture appears to be inherently a hair unreliable; would require replication and failover. (Maybe the only downside, but it's a significant one.)
 
 ## CouchDB
 
