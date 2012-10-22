@@ -36,6 +36,12 @@ For now, the list is simply in alphabetical order.
 
 * **Images:** Pages need to be able to include Images from the get-go -- this is needed for the [[Use Case Wedding Invitation]]. This implies at least a primitive mechanism for uploading and storing Images in a Space, and a WikiText syntax to show an Image.
 
+   The more interesting and powerful application of this Feature comes in [[Use Case Inventory]]. For that, we need a first-class Photo Type, so that I can have a Property of type List[Photo]. Upload needs to be easy, and it should be trivial to display thumbnails of each photo from a QL expression. (Note that thumbnails are essential early on.)
+
+   This really gets stressed in [[Use Case Crafts Gallery]], where Images are the front-and-center *point* of the thing.
+
+   From a business perspective, we will need to closely monitor how expensive it is to store photos. They could easily swamp the rest of our storage, so free accounts will need to get a very limited amount of photo space.
+
 * **Links:** A very basic feature, needed for the Wedding App. It should be trivially easy to link from a Text field to another Thing, by Name. This basically means that the most trivial QL expression, \[\[Page Name]], works as expected. (Note that this is a QL expression, *not* a WikiText one.)
 
 * **Mixins:** This has always been part of the plan, that the Space inheritance scheme allows for multiple inheritance. The [[Use Case Whats New]] is the first proper example.
