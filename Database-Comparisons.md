@@ -15,6 +15,8 @@ We have many options for databases. Sadly, none seems to be perfect for our purp
 
 ## MongoDB
 
+The MongoDB site has an illuminating (and surprisingly fair) [comparison of MongoDB and CouchDB](http://www.mongodb.org/display/DOCS/Comparing+Mongo+DB+and+Couch+DB)
+
 ### Pros
 
 * Built into CloudFoundry.
