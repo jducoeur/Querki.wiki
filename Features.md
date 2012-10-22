@@ -4,7 +4,7 @@ For now, the list is simply in alphabetical order.
 
 * **Authentication by Email Invite:** The weakest form of authentication is simply by invitation. I can send emails to people through the system with customized URLs; clicking on the URL essentially implies authentication of that email address. This form of Person is fairly weak, and is scoped to the Space when the invitation was sent.
 
-* **Automated Email:** (tied into workflow)
+* **Automated Emails/Notifications:** A subfeature of Workflow, really. One thing you can do in a workflow is cause Emails and Notifications to be sent out, using a specified template. As usual with emails, this needs to be carefully managed, to prevent abuse.
 
 * **Comments:** This will get a document unto itself, because it is so potentially huge a project in the long run. But I am determined that Querki will *gradually* develop a truly state-of-the-art comments system. This *may* eventually get pulled out as a separate product that other sites can use, at which point we will have rebooted CommYou. Remember to start small, get the data structures right from the beginning, and evolve. The first comments can be simple and flat-threaded in UI, but it should move on from there.
 
@@ -16,7 +16,11 @@ For now, the list is simply in alphabetical order.
 
 * **Email:** This is a powerful and dangerous feature, which will need to be strictly limited to paid members, but is so useful that it must be provided. I can define an email template and a list of Person objects (each of whom has an email address); as an action, I can send that email to those Persons. There must be limits to how much you can do this without getting responses. This is closely related to the Authentication by Email Invite feature.
 
-* **External APIs:** (librarything, event announcement submission)
+* **External APIs:** This has been repeatedly suggested, and is potentially vague and fluffy, but I'm starting to see some good Use Cases. The general concept is that, given an external API (probably just well-formed Web Services to begin with), I can get a UI that lets me design interactions with that API.
+
+   The [[Use Case Event Workflow]] is a fine one. If, say, the East Kingdom website has a Web Service for submitting event announcements (which I suspect it doesn't, but for the sake of argument), it would be great if the Event App could do that automatically. So I'd like to be able to say "build me an Interface", give it the URL, get a form that shows me what I can submit and get back, create a Thing from that, and build my workflow to feed things into that.
+
+   Another example that I do *not* plan to do is the Book List. I'm not planning on implementing this because I really like LibraryThing and don't want to compete with it, but the way they do book entry is excellent: you can just feed in some info, tell it what data sources to query, and it lets you enter a book from that. So in our case, I would (say) give the URL for the Library of Congress Web Service; create a Thing that represents that; and I'd build a UI that takes a search string, feeds it into that, and displays the results. (This might be worth building as an example, even if we don't build the app.)
 
 * **Form Filling:** One of the most common operations of the system, this will evolve gradually over the course of many Use Cases.
 
@@ -48,4 +52,6 @@ For now, the list is simply in alphabetical order.
 
 * **Wiki Page:** One of the things that distinguishes Querki from a database system is that it is *also* a Wiki, to its core. The most basic Model, built into the System, is Page. This has a single PageText Property, which contains all of the textual contents of the page in WikiText.
 
-* **Workflow:** (event workflow)
+* **Workflow:** Initially for the [[Use Case Event Workflow]], but likely to be generally useful. We will need *simple* workflow capabilities -- basically gates and events. In the Event case, this means that, for example, sending the Event Announcement is gated on all the necessary fields being filled, and the Seneschal giving approval. When a set of criteria are satisfied, it triggers an event (probably a QL script). Events likely are one-time by default, but might potentially want to be repeatable.
+
+   This one is incredibly dangerous simply because it is a bloody morass; I know from much experience how long one can spend building a workflow engine. So we'll need to keep it simple and concrete, focused on the problems before us, and iterating to make it more powerful.
