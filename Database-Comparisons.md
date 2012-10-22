@@ -52,4 +52,4 @@ The MongoDB site has an illuminating (and surprisingly fair) [comparison of Mong
 ### Cons
 
 * No apparent CloudBees integration
-* Structure just doesn't match our usage, so we would use it very crudely. (Aimed at columnar apps.)
+* Structure just doesn't match our usage, so we would use it very crudely. (Aimed at columnar apps.) Not as rigid as SQL, but not crazy-flexible as Querki is supposed to be.
