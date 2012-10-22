@@ -12,9 +12,7 @@ The top of this list consists of Use Cases I specifically plan to do early, eith
 
     Also closely related are a pair of others: the [Kitchen Inventory](Use-Case-Kitchen-Inventory) and [Shopping List](Use-Case-Shopping) Apps. While these are all somewhat separate, they're likely to be more powerful if they know about each other and can work together.
 
-* Aaron has a relatively straightforward [[Use Case Watch Inventory]]. The only esoteric-sounding part of this is that some of the measurements to record are in the unit of lignes, a fairly obscure tiny unit of length.
-
-* Morwenna suggested the [[Use Case Inventory]], which I suspect many people could use.
+* Morwenna suggested the [[Use Case Inventory]], which I suspect many people could use. As a special case of that, Aaron has a relatively straightforward [[Use Case Watch Inventory]]. The only esoteric-sounding part of the latter is that some of the measurements to record are in the unit of lignes, a fairly obscure tiny unit of length.
 
 * The [Rolls Ethereal](Use-Case-Rolls) were a database I ran for many years, a sort of global contact list for the SCA. It broke down under the weight of spammers, but we're going to bring it back as a shared Querki Space.
 
