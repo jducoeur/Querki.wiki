@@ -42,7 +42,7 @@ For now, the list is simply in alphabetical order.
 
 * **Mobile:** Almost more a feature category than a feature, but to keep track of it -- Querki is going to live or die partly on how well it does Mobile. There are many sub-features, such as being able to define mobile-specific UIs, and being able to link directly to a specific Space or specific Form from a widget on a smartphone.
 
-* **Notifications:** (initially for Giving)
+* **Notifications:** This is motivated by the Giving Feature, and will be displayed in the Homepage one. The core notion, though, is that we will need a decent Notification system. This probably can and should be built in more or less native Querki. The Notification Model is defined in System, and is essentially an internal email: it contains a recipient Person, a Read flag, a Subject and a Text. Internal system events can generate Notifications, and they can likely also be sent by App Workflows (within limits). They are specifically generate when you Give a Thing.
 
 * **Ratings:** Many Apps have a concept of wanting to be able to "rate" something, so we may as well build that as an easy-to-use common Type. A Rating is 1-5 stars, as you see in many online applications.
 
