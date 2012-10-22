@@ -16,9 +16,11 @@ For now, the list is simply in alphabetical order.
 
 * **Form Filling:** One of the most common operations of the system, this will evolve gradually over the course of many Use Cases.
 
-* **Images:** Pages need to be able to include Images from the get-go -- this is needed for the [[Use Case Wedding Invitation]]. This implies at least a primitive mechanism for uploading and storing Images in a Space, and a WikiText syntax to show an Image.
+* **Giving:** This is from the [[Use Case Restaurant List]]. A friend with an instance of App A can give me an object from it. I receive this as a notification with a pointer to the object, and an optional comment from the friend. If I don't have App A yet, I get offered to install it; if I do, I can accept or reject the offered Thing. 
 
-* **Limited Friend Thing Creation:** This is from the [[Use Case Restaurant List]]. If a friend of mine and I both have Spaces derived from the same App, I can (optionally) give them permission to create certain types of objects in my App via their Space. This might instead be thought of as a "give" function, where they give me a *copy* of their Thing, or possibly a Link to their copy. Think about the best way to achieve this.
+   Thought of this way, it's vaguely similar to some of the current social games, done in a more useful way. It is a *great* way for an App to go viral. And while the Restaurant List is the initial Use Case, it could potentially apply to almost any public App. (Indeed, it makes it much more useful for me to lift a Space into an App, even if it's just for me and friends.) Any App's Models could be automatically shareable, so any App is automatically somewhat social. That's delightful.
+
+* **Images:** Pages need to be able to include Images from the get-go -- this is needed for the [[Use Case Wedding Invitation]]. This implies at least a primitive mechanism for uploading and storing Images in a Space, and a WikiText syntax to show an Image.
 
 * **Links:** A very basic feature, needed for the Wedding App. It should be trivially easy to link from a Text field to another Thing, by Name. This basically means that the most trivial QL expression, \[\[Page Name]], works as expected. (Note that this is a QL expression, *not* a WikiText one.)
 
