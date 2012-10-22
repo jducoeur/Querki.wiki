@@ -13,3 +13,5 @@ The recommendation side is really interesting from a technical POV. My original 
 ## Features
 
 * **Feature - Giving:** That is, a Friend can offer me a Restaurant and a comment about why I might like it.
+
+* **Feature - Notifications:** Closely related to Giving, but I need to be able to receive the notification and decide whether to accept it.
