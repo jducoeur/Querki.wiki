@@ -37,6 +37,7 @@ The MongoDB site has an illuminating (and surprisingly fair) [comparison of Mong
 * [Cloudant](http://www.cloudbees.com/platform-service-cloudant.cb) offers a Couch-compatible CloudBees plugin.
 * JSON-oriented, so fits our data.
 * Inherently versioned, which fulfills a key use case right off the bat.
+* Decent [list of production applications](http://wiki.apache.org/couchdb/CouchDB_in_the_wild).
 
 ### Cons
 
