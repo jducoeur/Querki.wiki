@@ -8,8 +8,8 @@ The heart of Kate's point is that this could be a social engine. I can optionall
 
 The fields are different, but the broad structure and comments are the same as the Wine List, and they should share a common Social Likes Engine App. Doing both of them at once would help us derive a really powerful common App, that can be applied to a zillion different things.
 
-The recommendation side is really interesting from a technical POV. A recommendation is a very focused and weird UI from my friend's Space to my own -- that is, they are invoking it from their Space (where they have the restaurant), but it should create a Thing *or* possibly just a Link in my Space. Getting security for this correct will be paramount, especially because it should be optional whether to allow friends to do this at all, and I might want to only allow a specific list of friends to do so.
+The recommendation side is really interesting from a technical POV. My original thinking was that this would allow a friend to create an object in my Space from theirs, but I think that's the wrong way to view it. Instead, this should be the heart of a new "Give" feature. A friend with an instance of App A can give me an object from it. I receive this as a notification with a pointer to the object, and an optional comment from the friend. If I don't have App A yet, I get offered to install it; if I do, I can accept or reject the offered Thing.
 
 ## Features
 
-* **Feature - Limited Friend Thing Creation:** That is, a Friend can create a Thing in my Space, from their instance of the same App that I have.
+* **Feature - Giving:** That is, a Friend can offer me a Restaurant and a comment about why I might like it.
