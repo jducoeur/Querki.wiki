@@ -7,3 +7,7 @@ We might run on any of several possible platforms.
 ## CloudFoundry
 
 [CloudFoundry homepage](http://www.cloudfoundry.com/)
+
+## Linode
+
+[Linode homepage](http://www.linode.com/)
