@@ -10,7 +10,7 @@ From Morwenna, in LJ:
 
 This is one of those basic Apps that I suspect almost anybody could use. It specifically leverages Querki's talent for adding new Properties as needed, since many folks will need the ability to create their own custom Properties and Tags to make sense of what *they* specifically need to track.
 
-But it's more or less ridiculously easy, the sort of table-stakes App that we should probably do early, because it can be done with pretty much just the basic functionality.
+But it's more or less ridiculously easy, the sort of table-stakes App that we should probably do early, because it can be done with pretty much just the basic functionality. The basic Model is simply an Object, with a few common (optional) Properties like Name, Number, Location and Pictures. We'll want a brief tutorial on how to subclass that and add additional Properties for the specific kinds of things you're trying to keep track of.
 
 ## Features
 
