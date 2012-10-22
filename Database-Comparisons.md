@@ -5,6 +5,7 @@ We have many options for databases. Sadly, none seems to be perfect for our purp
 ### Pros
 
 * Built into CloudBees.
+* Built into CloudFoundry.
 * Well-understood and highly mature.
 
 ### Cons
@@ -16,6 +17,7 @@ We have many options for databases. Sadly, none seems to be perfect for our purp
 
 ### Pros
 
+* Built into CloudFoundry.
 * Available via a [CloudBees partner](http://www.cloudbees.com/platform-service-mongohq.cb).
 * Reportedly very high-performance.
 * JSON-oriented and designed for heterogeneous data.
