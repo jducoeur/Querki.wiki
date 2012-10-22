@@ -1,0 +1,49 @@
+We have many options for databases. Sadly, none seems to be perfect for our purposes. Here are some of the tradeoffs:
+
+## MySQL
+
+### Pros
+
+* Built into CloudBees.
+* Well-understood and highly mature.
+
+### Cons
+
+* Doesn't "think" like Querki, so almost certainly opaque to our data. (Because we're too unstructured.)
+* Relatively slow access. (Although *how* slow is hotly debated.)
+
+## MongoDB
+
+### Pros
+
+* Available via a [CloudBees partner](http://www.cloudbees.com/platform-service-mongohq.cb).
+* Reportedly very high-performance.
+* JSON-oriented and designed for heterogeneous data.
+* Would potentially allow us to do queries into our data.
+
+### Cons
+
+* Architecture appears to be inherently a hair unreliable. (Maybe the only downside, but it's a big one.)
+
+## CouchDB
+
+### Pros
+
+* [Cloudant](http://www.cloudbees.com/platform-service-cloudant.cb) offers a Couch-compatible CloudBees plugin.
+* JSON-oriented, so fits our data.
+* Inherently versioned, which fulfills a key use case right off the bat.
+
+### Cons
+
+* Scalability is iffy unless we go with the fancier (and expensive) [CouchBase](http://www.couchbase.com/).
+
+## Cassandra
+
+### Pros
+
+* Reportedly high-performance and high-reliability
+
+### Cons
+
+* No apparent CloudBees integration
+* Structure just doesn't match our usage, so we would use it very crudely. (Aimed at columnar apps.)
