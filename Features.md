@@ -62,6 +62,12 @@ For now, the list is simply in alphabetical order.
 
 * **Sort Order:** Needed for the [[Use Case Blog]], we need a QL function to sort a List by a specified Property.
 
+* **Units of Measure:** The initial example for this is [[Use Case Watch Inventory]], with its funny little "lignes" unit.
+
+   The general concept, though, is that Querki should be measurement-smart. By and large, it should understand concepts like Length, Volume and Weight natively, and have an extensible mechanism for describing them in various units. A Unit says what type of unit it is, and how it relates to at least one other unit of the same type; this should always be eventually traceable back to Metric. The system should provide tools for automatic conversion of measurements, probably user-controllable. (The Ailish "I prefer to see things in Metric" example.) Users should be grouped into Systems (Metric, English, Ancient Arabic, etc). Ideally, the system should understand that some Unit Types are based on others -- for instance, Speed is Distance/Time. If a Property is for a particular Type, you should be able to declare the default Unit to use. (Meters, Teaspoons, Hours.) 
+
+   The system needs to be flexible enough to understand that something is *optionally* Typed -- the Ingredient example is canonical here, where there may be no Type, or Volume, or Weight. We need to be able to cope with serious inconsistency, since, eg, Flour is measured by Weight *or* Volume.
+
 * **Wiki Page:** One of the things that distinguishes Querki from a database system is that it is *also* a Wiki, to its core. The most basic Model, built into the System, is Page. This has a single PageText Property, which contains all of the textual contents of the page in WikiText.
 
 * **Workflow:** Initially for the [[Use Case Event Workflow]], but likely to be generally useful. We will need *simple* workflow capabilities -- basically gates and events. In the Event case, this means that, for example, sending the Event Announcement is gated on all the necessary fields being filled, and the Seneschal giving approval. When a set of criteria are satisfied, it triggers an event (probably a QL script). Events likely are one-time by default, but might potentially want to be repeatable.
