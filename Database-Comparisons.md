@@ -24,6 +24,7 @@ The MongoDB site has an illuminating (and surprisingly fair) [comparison of Mong
 * Reportedly very high-performance.
 * JSON-oriented and designed for heterogeneous data.
 * Would potentially allow us to do queries into our data.
+* Has a reasonably strong [list of deployments](http://www.mongodb.org/display/DOCS/Production+Deployments), which sort of underscores what it is good at.
 
 ### Cons
 
