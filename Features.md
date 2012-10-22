@@ -16,6 +16,12 @@ For now, the list is simply in alphabetical order.
 
 * **Email:** This is a powerful and dangerous feature, which will need to be strictly limited to paid members, but is so useful that it must be provided. I can define an email template and a list of Person objects (each of whom has an email address); as an action, I can send that email to those Persons. There must be limits to how much you can do this without getting responses. This is closely related to the Authentication by Email Invite feature.
 
+* **Export:** Not required by any Use Case, but likely to be demanded by users -- as a user, I should be able to Export the contents of any Space of mine, quickly and easily. This will help give people confidence that they own their data, which should in turn help drive acceptance of Querki.
+
+   Export is almost trivially easy, provided that we do the exporting in JSON format. Folks are likely to be fine with that, and since it is the native internal format, it should be a matter of hours to implement the feature.
+
+   From a UI perspective, Export will initially hang off of the Space's page. It should likely be behind a menu somewhere, since I don't expect folks to do it very often.
+
 * **External APIs:** This has been repeatedly suggested, and is potentially vague and fluffy, but I'm starting to see some good Use Cases. The general concept is that, given an external API (probably just well-formed Web Services to begin with), I can get a UI that lets me design interactions with that API.
 
    The [[Use Case Event Workflow]] is a fine one. If, say, the East Kingdom website has a Web Service for submitting event announcements (which I suspect it doesn't, but for the sake of argument), it would be great if the Event App could do that automatically. So I'd like to be able to say "build me an Interface", give it the URL, get a form that shows me what I can submit and get back, create a Thing from that, and build my workflow to feed things into that.
