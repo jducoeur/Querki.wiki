@@ -26,6 +26,10 @@ For now, the list is simply in alphabetical order.
 
    (An important extension of that: if we allow you to offer Things to people who *don't* yet have Querki, via email address, that becomes a staggeringly great way for Querki itself to go viral. That's dangerous, and we'd have to be careful to prevent it being abused, but the potential is glorious.)
 
+* **Homepage:** Not backed up by a Use Case per se, but necessary in order to enable Notifications, and probably a good idea regardless. As a user, when I log into Querki I get my Home screen. By default, this shows me any Notifications -- it's basically my Inbox -- and a list of my Spaces.
+
+   While I expect most users to leave it alone, it is, of course, customizeable. The layout of my Home screen is simply a Text Property on *me*, referencing a couple of other Properties on me. (Notifications and Spaces.) Advanced users can customize this page to their heart's content, including adding additional Properties on themselves.
+
 * **Images:** Pages need to be able to include Images from the get-go -- this is needed for the [[Use Case Wedding Invitation]]. This implies at least a primitive mechanism for uploading and storing Images in a Space, and a WikiText syntax to show an Image.
 
 * **Links:** A very basic feature, needed for the Wedding App. It should be trivially easy to link from a Text field to another Thing, by Name. This basically means that the most trivial QL expression, \[\[Page Name]], works as expected. (Note that this is a QL expression, *not* a WikiText one.)
