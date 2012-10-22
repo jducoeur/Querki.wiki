@@ -1,4 +1,4 @@
-We have many options for databases. Sadly, none seems to be perfect for our purposes. Here are some of the tradeoffs:
+We have many options for databases. Sadly, none seems to be perfect for our purposes. Here are some of the tradeoffs. (Note that this only applies to the main application data, which is largely non-transactional. For key transactional data such as memberships, we are likely to go with a conventional RDBMS, likely MySQL.)
 
 ## MySQL
 
