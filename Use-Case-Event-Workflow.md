@@ -14,6 +14,8 @@ One of the outputs of the Carolingian Autocrats' Roundtable has been the realiza
 
 * Being able to compose the Event Announcement directly in Querki, and have it submit that automatically to the EK Site, the Minuscule, maybe the Gazette, and so on.
 
+## Analysis
+
 This is a pretty great application for Querki -- it would stretch the system in a few ways (especially the workflow feature), but most of it would just work out of the box. We are officially *not* waiting for Querki -- the current theory is that it will be hand-built as part of the Baronial Homepage -- but I want to monitor this as a good potential Use Case anyway.
 
 ## Features
