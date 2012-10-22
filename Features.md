@@ -32,7 +32,7 @@ For now, the list is simply in alphabetical order.
 
 * **Mobile:** Almost more a feature category than a feature, but to keep track of it -- Querki is going to live or die partly on how well it does Mobile. There are many sub-features, such as being able to define mobile-specific UIs, and being able to link directly to a specific Space or specific Form from a widget on a smartphone.
 
-* **Notifications:**
+* **Notifications:** (initially for Giving)
 
 * **Ratings:** Many Apps have a concept of wanting to be able to "rate" something, so we may as well build that as an easy-to-use common Type. A Rating is 1-5 stars, as you see in many online applications.
 
