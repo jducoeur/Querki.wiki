@@ -24,6 +24,8 @@ For now, the list is simply in alphabetical order.
 
    Thought of this way, it's vaguely similar to some of the current social games, done in a more useful way. It is a *great* way for an App to go viral. And while the Restaurant List is the initial Use Case, it could potentially apply to almost any public App. (Indeed, it makes it much more useful for me to lift a Space into an App, even if it's just for me and friends.) Any App's Models could be automatically shareable, so any App is automatically somewhat social. That's delightful.
 
+   (An important extension of that: if we allow you to offer Things to people who *don't* yet have Querki, via email address, that becomes a staggeringly great way for Querki itself to go viral. That's dangerous, and we'd have to be careful to prevent it being abused, but the potential is glorious.)
+
 * **Images:** Pages need to be able to include Images from the get-go -- this is needed for the [[Use Case Wedding Invitation]]. This implies at least a primitive mechanism for uploading and storing Images in a Space, and a WikiText syntax to show an Image.
 
 * **Links:** A very basic feature, needed for the Wedding App. It should be trivially easy to link from a Text field to another Thing, by Name. This basically means that the most trivial QL expression, \[\[Page Name]], works as expected. (Note that this is a QL expression, *not* a WikiText one.)
