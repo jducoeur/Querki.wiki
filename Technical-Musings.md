@@ -2,3 +2,4 @@ These are pages for random notes and thoughts. None of it is concrete enough to 
 
 * [[Thoughts on MongoDB]]
 * [[Database Comparisons]]
+* [[Platform Options]]
