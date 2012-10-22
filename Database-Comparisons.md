@@ -23,7 +23,7 @@ We have many options for databases. Sadly, none seems to be perfect for our purp
 
 ### Cons
 
-* Architecture appears to be inherently a hair unreliable; would require replication and failover. (Maybe the only downside, but it's a significant one.)
+* Architecture is not *inherently* reliable as CouchDB is. However, more recent versions seem to have [journaling](http://www.mongodb.org/display/DOCS/Journaling), which likely improves reliability by a lot.
 
 ## CouchDB
 
