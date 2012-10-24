@@ -24,7 +24,7 @@ We might run on any of several possible platforms.
 
 ## Heroku
 
-[Heroku homepage](http://www.heroku.com/)
+[Heroku homepage](http://www.heroku.com/)  
 [Akka and Heroku example](https://devcenter.heroku.com/articles/scaling-out-with-scala-and-akka)
 
 ### Pros
