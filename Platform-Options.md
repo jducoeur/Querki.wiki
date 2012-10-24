@@ -12,12 +12,20 @@ We might run on any of several possible platforms.
 
 [Linode homepage](http://www.linode.com/)
 
-## Pros
+### Pros
 
 * Looks easy to set up nodes
 * Very flexible
 
-## Cons
+### Cons
 
 * A bit more "bare metal" than some of the options, so more work
 * Pricing plans are *not* that flexible -- looks like, to get double the RAM, you have to take double the disk. That doesn't necessarily match our desired setup well.
+
+## Heroku
+
+[Heroku homepage](http://www.heroku.com/)
+
+### Pros
+
+* Fairly native for Play.
