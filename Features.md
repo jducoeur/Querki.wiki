@@ -68,7 +68,7 @@ For now, the list is simply in alphabetical order.
 
    The system needs to be flexible enough to understand that something is *optionally* Typed -- the Ingredient example is canonical here, where there may be no Type, or Volume, or Weight. We need to be able to cope with serious inconsistency, since, eg, Flour is measured by Weight *or* Volume.
 
-* **Wiki Page:** One of the things that distinguishes Querki from a database system is that it is *also* a Wiki, to its core. The most basic Model, built into the System, is Page. This has a single PageText Property, which contains all of the textual contents of the page in WikiText.
+* **Wiki Page:** One of the things that distinguishes Querki from a database system is that it is *also* a Wiki, to its core. The most basic Model, built into the System, is Page. This has a single PageText Property, which contains all of the textual contents of the page in WikiText. We might use [Pegdown](https://github.com/sirthias/pegdown) as the underlying language, since that seems nicely powerful.
 
 * **Workflow:** Initially for the [[Use Case Event Workflow]], but likely to be generally useful. We will need *simple* workflow capabilities -- basically gates and events. In the Event case, this means that, for example, sending the Event Announcement is gated on all the necessary fields being filled, and the Seneschal giving approval. When a set of criteria are satisfied, it triggers an event (probably a QL script). Events likely are one-time by default, but might potentially want to be repeatable.
 
