@@ -17,3 +17,14 @@ As such, there should be a lot more here than meets the eye. Instead of being a 
 * **Feature -- CSS:** We want the invitation to *look* good, of course. So we need to commission somebody to build us a simple but nice CSS model for the Space.
 
 * **Feature -- Images:** The invitation page needs to include a picture of us. So we need at least a first-cut mechanism for uploading, storing, and referencing pictures from a Page.
+
+## Stories
+
+* I can create a Space in Querki, so that I have somewhere to put the Wedding Invitation.
+* I can display a simple HTML page in Querki. *(A Thing with probably only a single Property, PageText.)*
+* I can write my HTML page more easily, using MarQ. *(MarQ is a planned dialect of Markdown.)*
+* I can apply a CSS Style Sheet to my Space.
+* I can specify CSS classes to use for particular parts of my Thing.
+* I can link from one Page to another. *(Using simple QL expressions.)*
+* I can upload an image into my Space.
+* I can embed an image in my Page. *(Using MarQ.)*
