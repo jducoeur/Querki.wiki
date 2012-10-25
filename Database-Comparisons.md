@@ -58,6 +58,8 @@ The MongoDB site has an illuminating (and surprisingly fair) [comparison of Mong
 
 It turns out that PostgresDB has a newish data type called "[hstore](http://www.postgresql.org/docs/current/static/hstore.html)", which is an unstructured key-value set. You can apparently mix and match this with conventional columns.
 
+[Converting MySQL to PostgreSQL](http://en.wikibooks.org/wiki/Converting_MySQL_to_PostgreSQL)
+
 ### Pros
 
 * [Native to Heroku](https://devcenter.heroku.com/categories/heroku-postgres), [with hstore support](https://postgres.heroku.com/blog/past/2012/3/14/introducing_keyvalue_data_storage_in_heroku_postgres/).
