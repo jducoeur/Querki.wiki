@@ -25,6 +25,7 @@ We might run on any of several possible platforms.
 ## Heroku
 
 [Heroku homepage](http://www.heroku.com/)  
+[Getting started with Scala on Heroku](https://devcenter.heroku.com/articles/scala)  
 [Akka and Heroku example](https://devcenter.heroku.com/articles/scaling-out-with-scala-and-akka)  
 
 Like many of the Java-specific systems, Heroku doesn't appear to expose raw Apache. This is a bit of an issue, since we would like to have the browser do URL rewriting for us, so that space 12345 could have a notional subdomain "12345.querki.net". (Thus making the browser do most of the hard work of preventing XSS attacks.) They do provide [wildcard domains](https://devcenter.heroku.com/articles/custom-domains#wildcard-domains) -- "*.querki.net" -- so we can allow this, but we'd have to do the URL rewriting ourselves. Which begs the question: how easy is that in Play?
