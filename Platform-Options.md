@@ -32,3 +32,8 @@ Like many of the Java-specific systems, Heroku doesn't appear to expose raw Apac
 ### Pros
 
 * Fairly native for Play.
+* Small heap size will force me to architect well for horizontal scaling.
+
+### Cons
+
+* Strictly limited to 512M heap per instance. That's probably usable, but slightly risky.
