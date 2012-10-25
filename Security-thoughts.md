@@ -20,6 +20,8 @@ Possibly even better: you have to explicitly turn HTML/Javascript on in any *Pro
 
 Indeed, we might be even stricter -- the Allow HTML flag might be metadata on the *Value*. That is, you can have unstripped HTML if and only if the Space, the Property *and* the Value all explicitly request it, and it only render unstripped in the same Space where it is declared. That's draconian (and a mild hassle), but may be the right answer.
 
+Actually, no -- that's both overkill, hassle, and doesn't solve the problem properly. Instead, the allowHtml flag is in direct contention with the publiclyEditable field. That is, if this field is visible in public data-entry forms (that can be accessed by anyone other than the Space's managers), it is not permitted to have allowHtml set, because we do not want to allow arbitrary people to include HTML. This seems like an appropriate policy: only the Space's managers may edit values that potentially contain HTML.
+
 ### Strip dangerous user data
 
 Ilaine points out that the biggest risk is from third parties -- not so much the App's author, but malicious *users* who are sticking illicit stuff into data. That's a very good point, and a tricky one: since page source *is* simply data, we have to be very careful to reason properly about what to strip.
