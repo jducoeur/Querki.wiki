@@ -18,6 +18,8 @@ Furthermore, kihou points out the danger of cut-and-paste -- naive users might c
 
 Possibly even better: you have to explicitly turn HTML/Javascript on in any *Property* that uses it. That way, we can do fairly heavy-handed stripping of suspect characters (ie, angle brackets) otherwise. This also makes it a bit trickier for child Spaces to inject illicit Javascript in publicly-visible places.
 
+Indeed, we might be even stricter -- the Allow HTML flag might be metadata on the *Value*. That is, you can have unstripped HTML if and only if the Space, the Property *and* the Value all explicitly request it, and it only render unstripped in the same Space where it is declared. That's draconian (and a mild hassle), but may be the right answer.
+
 ### Strip dangerous user data
 
 Ilaine points out that the biggest risk is from third parties -- not so much the App's author, but malicious *users* who are sticking illicit stuff into data. That's a very good point, and a tricky one: since page source *is* simply data, we have to be very careful to reason properly about what to strip.
