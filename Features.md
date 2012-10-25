@@ -73,3 +73,9 @@ For now, the list is simply in alphabetical order.
 * **Workflow:** Initially for the [[Use Case Event Workflow]], but likely to be generally useful. We will need *simple* workflow capabilities -- basically gates and events. In the Event case, this means that, for example, sending the Event Announcement is gated on all the necessary fields being filled, and the Seneschal giving approval. When a set of criteria are satisfied, it triggers an event (probably a QL script). Events likely are one-time by default, but might potentially want to be repeatable.
 
    This one is incredibly dangerous simply because it is a bloody morass; I know from much experience how long one can spend building a workflow engine. So we'll need to keep it simple and concrete, focused on the problems before us, and iterating to make it more powerful.
+
+## Other Miscellaneous Features
+
+These are features that are not *demanded* by any particular Use Case, but which have come up in conversation and are intriguing enough to track for maybe getting implemented sometime.
+
+* **iCal:** Suggested in the context of the [[Use Case Wedding]] and it being rather eVite-like -- we could take appropriate fields in the data, build an iCal object, and expose that in the UI. Essentially, a quick way to have an "Add to Google Calendar" button based on your data. Probably fairly easy to do, and useful for any scheduling-oriented App.
