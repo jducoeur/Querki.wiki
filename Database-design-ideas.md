@@ -15,6 +15,12 @@ Each row in Things represents a single Thing. It has the following conventional 
 
 It also has a "properties" hstore field, which contains all of the value for Properties set on this specific Thing. Note that we do *not* store default values, whether inherited from the Parent or the Property itself. The properties are not, for the time being, at all indexed -- we assume that all interesting operations are happening in-memory. (This might change, though.)
 
+Each entry in Properties is a key-value pair. The key is the *Object ID* of the Property, not its name: OID is unambiguous, which is what we need in a potentially multiple-inheritance world. The value is the value of this Property on this Thing: a Collection Kind wrapper, with the values inside. (The wrapper's serialization should be concise, to keep space requirements down.) We will not be nested objects -- encapsulated anonymous Things are still Things.
+
+The key of the Property can be a dotted pair. In that case, the value is *metadata* about this Value. The first part of the pair is the OID of the Property; the second is the OID of a meta-Property. (We'll see if we actually do anything with this concept, but I want it available just in case.)
+
+Note that Properties are themselves simply Things, and may themselves have arbitrary Properties. These include common things like Name, as well as more unusual metadata like the allowHtml flag that permits HTML text inside of a Text Property.
+
 ## History
 
 The History table is a log of all *changes* to the world, to allow users to replay a Space back to a previous state. Each row represents a single discrete change. The columns are more or less:
