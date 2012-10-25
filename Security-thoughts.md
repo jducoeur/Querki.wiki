@@ -23,3 +23,7 @@ Possibly even better: you have to explicitly turn HTML/Javascript on in any *Pro
 Ilaine points out that the biggest risk is from third parties -- not so much the App's author, but malicious *users* who are sticking illicit stuff into data. That's a very good point, and a tricky one: since page source *is* simply data, we have to be very careful to reason properly about what to strip.
 
 By and large, though, it seems like the rule should be that any time a field is exposed *outside* of its own Space, it should be angle-bracket-stripped. When rendering a Thing inside its own subdomain, fields may contain HTML and Javascript if they are so marked. In all other circumstances, especially all public listings, emails, notifications, etc, we will strip it.
+
+### Clickjacking
+
+Ilaine also pointed out the danger of [clickjacking](http://en.wikipedia.org/wiki/Clickjacking). Pretty much separate from the Javascript question, I should think about embedding a [framekiller](http://en.wikipedia.org/wiki/Framekiller) by default.
