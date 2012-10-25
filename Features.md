@@ -78,4 +78,4 @@ For now, the list is simply in alphabetical order.
 
 These are features that are not *demanded* by any particular Use Case, but which have come up in conversation and are intriguing enough to track for maybe getting implemented sometime.
 
-* **iCal:** Suggested in the context of the [[Use Case Wedding]] and it being rather eVite-like -- we could take appropriate fields in the data, build an iCal object, and expose that in the UI. Essentially, a quick way to have an "Add to Google Calendar" button based on your data. Probably fairly easy to do, and useful for any scheduling-oriented App.
+* **iCal:** Suggested by metageek in the context of the [[Use Case Wedding]] and it being rather eVite-like -- we could take appropriate fields in the data, build an iCal object, and expose that in the UI. Essentially, a quick way to have an "Add to Google Calendar" button based on your data. Probably fairly easy to do, and useful for any scheduling-oriented App.
