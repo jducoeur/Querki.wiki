@@ -60,7 +60,7 @@ It turns out that PostgresDB has a newish data type called "[hstore](http://www.
 
 ### Pros
 
-* Native to Heroku.
+* [Native to Heroku](https://postgres.heroku.com/blog/past/2012/3/14/introducing_keyvalue_data_storage_in_heroku_postgres/).
 * The hstore format is a potentially lovely compromise, letting me mix conventional indexed columns for the universal fields (Space, OID, Name), while using hstore for user-defined Properties.
 
 ### Cons
