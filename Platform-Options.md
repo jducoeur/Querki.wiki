@@ -37,3 +37,4 @@ Like many of the Java-specific systems, Heroku doesn't appear to expose raw Apac
 ### Cons
 
 * Strictly limited to 512M heap per instance. That's probably usable, but slightly risky.
+* Postgres-centric; MySQL is just an add-on. Probably not a big problem.
