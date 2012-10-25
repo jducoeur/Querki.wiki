@@ -53,3 +53,17 @@ The MongoDB site has an illuminating (and surprisingly fair) [comparison of Mong
 
 * No apparent CloudBees integration
 * Structure just doesn't match our usage, so we would use it very crudely. (Aimed at columnar apps.) Not as rigid as SQL, but not crazy-flexible as Querki is supposed to be.
+
+## Postgres
+
+It turns out that PostgresDB has a newish data type called "[hstore](http://www.postgresql.org/docs/current/static/hstore.html)", which is an unstructured key-value set. You can apparently mix and match this with conventional columns.
+
+### Pros
+
+* Native to Heroku.
+* The hstore format is a potentially lovely compromise, letting me mix conventional indexed columns for the universal fields (Space, OID, Name), while using hstore for user-defined Properties.
+
+### Cons
+
+* Don't know it as well as MySQL.
+* Maybe a bit slower than MySQL?
