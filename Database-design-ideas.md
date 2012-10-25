@@ -19,7 +19,13 @@ Each entry in Properties is a key-value pair. The key is the *Object ID* of the 
 
 The key of the Property can be a dotted pair. In that case, the value is *metadata* about this Value. The first part of the pair is the OID of the Property; the second is the OID of a meta-Property. (We'll see if we actually do anything with this concept, but I want it available just in case.)
 
-Note that Properties are themselves simply Things, and may themselves have arbitrary Properties. These include common things like Name, as well as more unusual metadata like the allowHtml flag that permits HTML text inside of a Text Property.
+Note that Properties are themselves simply Things, and may themselves have arbitrary Properties. These include:
+
+* **Name:** (one Symbol) the display name of this Property.
+* **Description:** (optional Text) a brief description of the Property.
+* **HelpText:** (optional Text) a full Text that describes the Property in detail.
+* **PubliclyEditable:** (one Boolean, default True) if True, this Property shows up in public data-entry displays.
+* **AllowHtml:** (one Boolean, default False) if False, key HTML characters in this Property will be entity-encoded to neutralize them. AllowHtml can not be True if PubliclyEditable is: we don't want to allow arbitrary people to fiddle with HTML in someone else's Space.
 
 ## History
 
