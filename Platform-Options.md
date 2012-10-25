@@ -35,6 +35,7 @@ Like many of the Java-specific systems, Heroku doesn't appear to expose raw Apac
 
 * Fairly native for Play.
 * Small heap size will force me to architect well for horizontal scaling.
+* Apparently has [solid integration with Facebook](https://devcenter.heroku.com/articles/facebook) -- indeed, it looks like Heroku is FB's preferred hosting provider for apps. (And we will be in at least *some* senses a Facebook app.)
 
 ### Cons
 
