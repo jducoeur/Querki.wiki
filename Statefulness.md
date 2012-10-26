@@ -18,7 +18,7 @@ Mind, that doesn't mean we can't represent that data: storage is fairly easy. Bu
 
 ### Performance
 
-I want Querki to be lightning-fast; indeed, I think it's necessary for commercial success. Doing all of the (fairly complex) queries that I anticipate for Querki is likely to be just plain *slow* on any of the databases I know, because they just aren't designed for it. Nothing's really designed to handle complex joins across heterogeneous data, and that's essentially what we're doing. The data will be fairly small, but still, I expect very slow response times -- prohibitively slow for some of the interactive features we have designed.
+I want Querki to be lightning-fast; indeed, I think it's necessary for commercial success, since users aren't going to put up with pokey performance in the modern Web. Doing all of the (fairly complex) queries that I anticipate for Querki is likely to be just plain *slow* on any of the databases I know, because they just aren't designed for it. Nothing's really designed to handle complex joins across heterogeneous data, and that's essentially what we're doing. The data will be fairly small, but still, I expect very slow response times -- prohibitively slow for some of the interactive features we have designed.
 
 ### Interacting with the Data
 
