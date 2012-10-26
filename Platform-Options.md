@@ -42,3 +42,4 @@ Like many of the Java-specific systems, Heroku doesn't appear to expose raw Apac
 
 * Strictly limited to 512M heap per instance. That's probably usable, but slightly risky.
 * Postgres-centric; MySQL is just an add-on. Probably not a big problem.
+* Isolation policies are very extreme: "Individual dyno processes of the same process type (e.g. the web process type) cannot communicate directly with each other. For example, they cannot replicate state between them. Heroku is a share-nothing architecture where each node is completely isolated." You can use message queuing to get around that, but it may be more hassle than it's worth.
