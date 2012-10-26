@@ -9,11 +9,16 @@ The Querki Architecture is big and a tad complex. I'll attempt to lay out the va
 * [[Spaces and Space States]] -- the key data structures.
 * [[Things and Models]] -- our equivalent of Objects and Classes.
 * [[Properties]], and the way they cut across a Space.
+* [[Types and Collections]] -- the sorts of values you can put in a Property.
 * [[Object IDs and Namespaces]].
 * [[Apps and Inheritance]].
 * The [[Wikitext]] language that users will be writing their text in.
 * [[QL]], the Querki Query Language.
+* [[Authentication]], and integration with outside identity systems.
+* [[Comments and Conversations]], a subject always dear to my heart.
 
 ## Other Subjects
 
+* We will need some ongoing discussion about [[Mobile]] use of Querki.
+* [[Import and Export]].
 * I have a sub-page for [[Technical Musings]]. None of that is hard-and-fast -- it's basically my notepad.
