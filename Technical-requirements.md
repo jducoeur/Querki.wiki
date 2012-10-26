@@ -2,6 +2,8 @@ This is a list of requirements for the platform and database, as I think of them
 
 * Reasonable price: I need to be able to get up and running for no more than a few hundred dollars a month, and scaling needs to be no worse than linear in cost.
 
+* Wildcard domains: we want the hosting provider to host *.querki.net, and route all traffic within that into the servers. The subdomains are semantic, and will be handled by the code. We could make use of something like Apache to map those subdomains to paths, but the important path is that the hosting provider can cope with receiving arbitrary requests without requiring a CNAME record for each subdomain.
+
 * Semi-persistent nodes: our architecture demands that a given node is typically up for at least a fair while. Doesn't have to be months at a time, but it is unacceptable to bounce servers every hour.
 
 * Good communication architecture between nodes: the Querki architecture assumes a farm of relatively homogeneous nodes, which are communicating frequently. A user may be attached to node A, which needs to efficiently communicate with a Space instantiated in node B.
