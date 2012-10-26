@@ -5,6 +5,14 @@ This page is aimed at the programmers in the audience. It aggregates all of the 
 The Querki Architecture is big and a tad complex. I'll attempt to lay out the various elements here.
 
 * [[Statefulness]], and why I've embraced it for now.
+* [[Actors and Immutability]], which is key to understand what's going on and why it works.
+* [[Spaces and Space States]] -- the key data structures.
+* [[Things and Models]] -- our equivalent of Objects and Classes.
+* [[Properties]], and the way they cut across a Space.
+* [[Object IDs and Namespaces]].
+* [[Apps and Inheritance]].
+* The [[Wikitext]] language that users will be writing their text in.
+* [[QL]], the Querki Query Language.
 
 ## Other Subjects
 
