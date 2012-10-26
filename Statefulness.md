@@ -12,7 +12,7 @@ What the shorthand of "stateless" usually means is, "stateless front end". Every
 
 ### It's lovely when the database is well-suited to serving all of your state...
 
-... but that's really not the case for Querki. Our data isn't tabular, like a conventional RDBMS wants, but it's also not a bunch of relatively simple, discrete documents like most of the NoSQL databases want. Instead, our data is *highly hierarchical* and *mapped*, cross-linked in ways that are poorly mapped to any of the major databases.
+... but that's really not the case for Querki. Our data isn't tabular, like a conventional RDBMS wants, but it's also not a bunch of relatively simple, discrete documents like most of the NoSQL databases want. Instead, our data is *highly hierarchical* and *mapped*, cross-linked in ways that are poorly suited to any of the major databases.
 
 Mind, that doesn't mean we can't represent that data: storage is fairly easy. But that brings us to the real rub:
 
