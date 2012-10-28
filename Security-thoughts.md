@@ -31,3 +31,11 @@ By and large, though, it seems like the rule should be that any time a field is 
 ### Clickjacking
 
 Ilaine also pointed out the danger of [clickjacking](http://en.wikipedia.org/wiki/Clickjacking). Pretty much separate from the Javascript question, I should think about embedding a [framekiller](http://en.wikipedia.org/wiki/Framekiller) by default.
+
+### Cookie Stealing
+
+One of the most dangerous problems is that Javascript in a subdomain can steal the top-level domain's cookies. So basically, it makes login security awfully dangerous.
+
+### Caja
+
+The long-term approach may have to be that, if you want to use HTML you have to request it specifically. If so, we will wrap it in [Google Caja](http://code.google.com/p/google-caja/) to sanitize that HTML appropriately. That is probably the necessary approach: leverage the work done in the larger community to deal with this problem.
