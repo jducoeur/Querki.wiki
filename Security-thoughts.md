@@ -38,4 +38,4 @@ One of the most dangerous problems is that Javascript in a subdomain can steal t
 
 ### Caja
 
-The long-term approach may have to be that, if you want to use HTML you have to request it specifically. If so, we will wrap it in [Google Caja](http://code.google.com/p/google-caja/) to sanitize that HTML appropriately. That is probably the necessary approach: leverage the work done in the larger community to deal with this problem.
+The long-term approach may have to be that, if you want to use HTML you have to request it specifically. If so, we will wrap it in [Google Caja](http://code.google.com/p/google-caja/) to sanitize that HTML appropriately. That is probably the necessary approach: leverage the work done in the larger community to deal with this problem. (See also the [developer's guide](https://developers.google.com/caja/) for more Caja information.)
