@@ -2,9 +2,19 @@ Let's say that we start with Postgres as our database. What are the main tables?
 
 ## Spaces
 
+A Space is a Thing, as discussed below. But there is also a distinct Space table, with some extra fields:
+
+* Space ID
+* Owner ID
+* ACLs
+
+The ACLs aren't fully designed yet -- they will be related to the Owner's "friends" in their social network of choice, but probably can not be limited to that. The core notion is very normal, though: it is the usual permissions of who can read, write and manage this Space.
+
+Note that any given Space has exactly one Owner, though! The Owner has ultimate say over the Space and its ACLs. From a business standpoint, the Owner is the one who is responsible for this Space, and their membership is what covers its paying for its Things.
+
 ## Things
 
-Each row in Things represents a single Thing. It has the following conventional columns, all indexed:
+Each row in Things represents a single Thing. It has the following conventional columns, mostly indexed:
 
 * Space ID
 * Thing ID
@@ -27,6 +37,8 @@ Note that Properties are themselves simply Things, and may themselves have arbit
 * **PubliclyEditable:** (one Boolean, default True) if True, this Property shows up in public data-entry displays.
 * **AllowHtml:** (one Boolean, default False) if False, key HTML characters in this Property will be entity-encoded to neutralize them. AllowHtml can not be True if PubliclyEditable is: we don't want to allow arbitrary people to fiddle with HTML in someone else's Space.
 
+Spaces are also Things -- they have a record with an empty Thing ID.
+
 ## History
 
 The History table is a log of all *changes* to the world, to allow users to replay a Space back to a previous state. Each row represents a single discrete change. The columns are more or less:
@@ -34,6 +46,7 @@ The History table is a log of all *changes* to the world, to allow users to repl
 * Space ID
 * Thing ID (null if the operation is on a Space)
 * Operation ID
+* Operator ID
 * Previous State
 * Timestamp
 
@@ -42,3 +55,5 @@ The idea is that, for any given object, we can run through the history backwards
 Operations are a tad subtle. Each row's operation identifies what happened *and* the state of the Thing before that change, if appropriate. So a CreateThing Operation doesn't have a previous State, but an EditThing Operation does. (And so does a DeleteThing Operation.)
 
 In the long run, we'll want to build in a diffing engine, so that Previous State can be a compact diff from the current one. To start with, though, simply recording the previous value will probably suffice.
+
+The "Operator" is the ID of the person who performed this operation -- who made this change? We track that here, fine-grained, instead of keeping the more conventional createdBy/modifiedBy pair in the Things table.
