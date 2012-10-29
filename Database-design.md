@@ -1,4 +1,6 @@
-Let's say that we start with Postgres as our database. What are the main tables?
+## Querki Database Design
+
+As of this writing, I am still evaluating database options. Postgres (with the hstore extension) is the leading candidate, but Mongo and several others are still under consideration. Regardless, though, there is a good deal we can describe about the "conventional" parts of the database.
 
 ## Spaces
 
