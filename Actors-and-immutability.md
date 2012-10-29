@@ -1,4 +1,4 @@
-Querki is going to operate mainly in-memory for the first release -- we're essentially going to have what amounts to a distributed in-memory object-oriented database. The way we're going to make that work without melting down in race-condition chaos is through a very principled use of Actors and Immutability.
+Querki is going to operate mainly in-memory for the first release -- we're going to have what amounts to a distributed in-memory object-oriented database. The way we're going to make that work without melting down in race-condition chaos is through a very principled use of Actors and Immutability.
 
 ## Actors
 
