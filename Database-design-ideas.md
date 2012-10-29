@@ -37,7 +37,7 @@ Note that Properties are themselves simply Things, and may themselves have arbit
 * **PubliclyEditable:** (one Boolean, default True) if True, this Property shows up in public data-entry displays.
 * **AllowHtml:** (one Boolean, default False) if False, key HTML characters in this Property will be entity-encoded to neutralize them. AllowHtml can not be True if PubliclyEditable is: we don't want to allow arbitrary people to fiddle with HTML in someone else's Space.
 
-Spaces are also Things -- they have a record with an empty Thing ID. Again, they can have additional Properties, and the user can manage the display as she likes.
+Spaces are also Things -- they have a record with an empty Thing ID. Again, they can have additional Properties, and the user can manage the display as she likes. If folks come up with useful meta-models, we might allow sharing of Space Models that your Space can inherit from; we'll see if that proves useful.
 
 ## History
 
