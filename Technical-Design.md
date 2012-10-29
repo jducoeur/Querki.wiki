@@ -14,6 +14,7 @@ The Querki Architecture is big and a tad complex. I'll attempt to lay out the va
 * [[Apps and Inheritance]].
 * The [[Wikitext]] language that users will be writing their text in.
 * [[QL]], the Querki Query Language.
+* The [[Database Design]] that we'll be representing all of this in.
 * [[Authentication]], and integration with outside identity systems.
 * [[Comments and Conversations]], a subject always dear to my heart.
 
