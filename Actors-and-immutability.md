@@ -14,7 +14,7 @@ Combine these, and you get a tried-and-true model for building very large scale,
 
 The Actor Model is the main reason why the Erlang language (which drives me a little batty in most respects) has become popular in recent years: for decades, Erlang and the Actor Model have been used to build some of the most reliable computer systems in the world.
 
-One of the early decisions in the Scala community was to adopt the Actor Model to Scala. This was carried further by Jonas Boner with the Akka project, which did a very principled job of adapting all of the lessons from Erlang's experience to the Scala world. The result is an increasingly popular mechanism for handling large scale programming in Scala, and on the JVM in general.
+One of the early decisions in the Scala community was to adapt the Actor Model to Scala. This was carried further by Jonas Bonér and associates with the Akka project, which did a very principled job of adapting all of the lessons from Erlang's experience to the Scala world -- not just Actors, but all the infrastructure required to make a truly high-availability system. The result is an increasingly popular mechanism for handling large scale programming in Scala, and on the JVM in general.
 
 ## Immutability
 
