@@ -20,7 +20,7 @@ One of the early decisions in the Scala community was to adapt the Actor Model t
 
 Actors are only half the story, though. The other trick is how you *use* them. Actors make the system genuinely safe for multi-threaded programming if you truly confine all mutable state to them. This is a hard rule for Querki: **all** mutable state **must** be locked inside a single Actor.
 
-That is, Actors communicate via message-passing. The important rule is that these messages are all immutable  objects. You don't send a message in and have it edited by the receiver; the message is simply information to be sent along. Any actual *variables* are contained within a single Actor. If another Actor needs access to that information, it has to send a request for it. Moreover, the "client" that receives that information is not permitted to reason about it excessively -- if it is potentially mutable information, then all that the client knows is that the state *was* this particular value. It doesn't necessarily knows what the value is now.
+That is, Actors communicate via message-passing. The important rule is that these messages are all immutable  objects. You don't send a message in and have it edited by the receiver; the message is simply information to be sent along. Any actual *variables* are contained within a single Actor. If another Actor needs access to that information, it has to send a request for it. Moreover, the "client" that receives that information is not permitted to reason about it excessively -- if it is potentially mutable information, then all that the client knows is that the state *was* this particular value. It doesn't necessarily knows what the value is now, and shouldn't make assumptions.
 
 ## How These Will be Used in Querki
 
