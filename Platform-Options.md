@@ -43,3 +43,24 @@ Like many of the Java-specific systems, Heroku doesn't appear to expose raw Apac
 * Strictly limited to 512M heap per instance. That's probably usable, but slightly risky.
 * Postgres-centric; MySQL is just an add-on. Probably not a big problem.
 * Isolation policies are very extreme: "Individual dyno processes of the same process type (e.g. the web process type) cannot communicate directly with each other. For example, they cannot replicate state between them. Heroku is a share-nothing architecture where each node is completely isolated." You can use message queuing (like [CloudAMQP](https://addons.heroku.com/cloudamqp)) to get around that, but it may be more hassle than it's worth.
+
+## Jelastic
+
+[Jelastic homepage](http://jelastic.com/)  
+[ServInt Hosting Service Homepage](http://www.servint.net/jelastic.php)  
+
+### Pros
+
+* Looks to be more flexible than many competitors. Provides root access to the machines.
+* Reasonably flexible about vertical scaling, up to 32 cloudlets (4 Gig RAM) per node.
+* Usage-based pricing, instead of upfront decisions.
+* Prices look plausible.
+* Explicitly runs most of what we need, including MySQL, Postgres, Scala, Play.
+* Relatively vanilla, so not much lock-in risk.
+
+### Cons
+
+* A tad more primitive, with fewer services than most of the competitors. Would likely require more manual support from us.
+* Documentation looks a bit weak.
+* Only scales to 8 nodes? Really? That would mean that we could only use it for a little while.
+* Web server comes out of your memory allocation, which drives up costs. Costs several "cloudlets" just to run the server.
