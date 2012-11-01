@@ -1,6 +1,6 @@
 ## Querki Database Design
 
-As of this writing, I am still evaluating database options. Postgres (with the hstore extension) is the leading candidate, but Mongo and several others are still under consideration. Regardless, though, there is a good deal we can describe about the "conventional" parts of the database.
+As of this writing, I am still evaluating database options. Postgres (with the hstore extension) is arguably the best candidate so far, but to start out with, I am likely just going to use MySQL, with the properties stored as a serialized blob.
 
 ## Spaces
 
@@ -9,10 +9,17 @@ A Space is a Thing, as discussed below. But there is also a distinct Space table
 * Space ID
 * Owner ID
 * ACLs
+* Name
+* Display Name
+* Size
 
 The ACLs aren't fully designed yet -- they will be related to the Owner's "friends" in their social network of choice, but probably can not be limited to that. The core notion is very normal, though: it is the usual permissions of who can read, write and manage this Space.
 
 Note that any given Space has exactly one Owner, though! The Owner has ultimate say over the Space and its ACLs. From a business standpoint, the Owner is the one who is responsible for this Space, and their membership is what covers its paying for its Things.
+
+The two names are arguably Properties, but we want to know them without having to load the Space into memory. So we put them outside the Thing table. The "Name" is the shortname for this Space -- you can access any Space's home page at _shortname_._ownerid_.querki.net, and the name must therefore be short and alphanumeric. The "Display Name" is the pretty name for this Space, shown to the user in her listing on her homepage, and may be any simple string.
+
+The Size is how many Things are contained in this Space. We actually don't care about this being exact, but it is useful in many ways, especially in understanding when the Space is getting close to the limits of how big it can be, and how many Things this user has in total.
 
 ## Things
 
