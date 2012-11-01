@@ -8,6 +8,7 @@ A Space is a Thing, as discussed below. But there is also a distinct Space table
 
 * Space ID
 * Owner ID
+* Shard ID
 * ACLs
 * Name
 * Display Name
@@ -17,11 +18,15 @@ The ACLs aren't fully designed yet -- they will be related to the Owner's "frien
 
 Note that any given Space has exactly one Owner, though! The Owner has ultimate say over the Space and its ACLs. From a business standpoint, the Owner is the one who is responsible for this Space, and their membership is what covers its paying for its Things.
 
+The Shard ID says *where* this Space is stored. In principle, we might make it possible to move Spaces from Shard to Shard, although it isn't obvious that we will need to bother in practice.
+
 The two names are arguably Properties, but we want to know them without having to load the Space into memory. So we put them outside the Thing table. The "Name" is the shortname for this Space -- you can access any Space's home page at _shortname_._ownerid_.querki.net, and the name must therefore be short and alphanumeric. The "Display Name" is the pretty name for this Space, shown to the user in her listing on her homepage, and may be any simple string.
 
 The Size is how many Things are contained in this Space. We actually don't care about this being exact, but it is useful in many ways, especially in understanding when the Space is getting close to the limits of how big it can be, and how many Things this user has in total.
 
 ## Things
+
+**TENTATIVE:** In discussion with Aaron, he's pointed out that we are likely to get better performance if we allocate a table per Space. (Really, probably two tables -- one for Things and one for History.) It appears that [MySQL can handle many tables](http://forums.mysql.com/read.php?79,158,165), so this seems like a plausible design. If so, the Space ID would be used in the table name, instead of an explicit column.
 
 Each row in Things represents a single Thing. It has the following conventional columns, mostly indexed:
 
