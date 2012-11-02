@@ -60,6 +60,8 @@ For now, the list is simply in alphabetical order.
 
 * **RSS:** The RSS Feature is likely encapsulated by the [[Use Case Whats New]] Mixin. Any App or Space that mixes What's New in, automatically defines an RSS feed by doing so. We might eventually make this fancy enough to define *multiple* RSS feeds from a single Space (by having multiple properties that define multiple display templates), but first things first.
 
+* **Sets:** In other words, instead of only having ordered Lists, we should also have a Set Collection Type. It looks like they're a bit of an edge case -- Lists are more useful most of the time -- but Sets are proper for cases where we want to combine potentially-overlapping groups. See [[Use Case SCA Packing List]] for a good, simple motivating example where we clearly want Sets instead of Lists.
+
 * **Sort Order:** Needed for the [[Use Case Blog]], we need a QL function to sort a List by a specified Property.
 
 * **Units of Measure:** The initial example for this is [[Use Case Watch Inventory]], with its funny little "lignes" unit.
