@@ -43,3 +43,5 @@ The top of this list consists of Use Cases I specifically plan to do early, eith
 * One friend has suggested that we use Querki for [Event and Conference Management](Use-Case-Conference), which is a great idea. These are complicated and messy, but not really all that big -- a fine match for Querki.
 
 * Carolingia is in need of an [Event Workflow System](Use-Case-Event-Workflow). Keep an eye on this for possible implementation in Querki.
+
+* [Rosina mentioned on LJ](http://jducoeur.livejournal.com/732686.html?view=5655310#t5655310) that she could use Querki for the [[Use-Case-SCA-Packing-List]].
