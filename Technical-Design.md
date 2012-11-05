@@ -22,5 +22,6 @@ The Querki Architecture is big and a tad complex. I'll attempt to lay out the va
 
 * We will need some ongoing discussion about [[Mobile]] use of Querki.
 * [[Import and Export]].
+* [[Open Source Credits]].
 * I have a sub-page for [[Technical Musings]]. None of that is hard-and-fast -- it's basically my notepad.
 * [[Technical Requirements]].
