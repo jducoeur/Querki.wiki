@@ -62,6 +62,12 @@ For now, the list is simply in alphabetical order.
 
 * **Notifications:** This is motivated by the Giving Feature, and will be displayed in the Homepage one. The core notion, though, is that we will need a decent Notification system. This probably can and should be built in more or less native Querki. The Notification Model is defined in System, and is essentially an internal email: it contains a recipient Person, a Read flag, a Subject and a Text. Internal system events can generate Notifications, and they can likely also be sent by App Workflows (within limits). They are specifically generate when you Give a Thing.
 
+* **Photographs:** Related to Images, but specifically with a connotation of being able to snap a picture while entering a new record on a phone, and have that picture automatically uploaded and associated with the record. Very powerful feature, likely to be useful in many Apps. Current likely examples include [[Use Case Inventory]] (to take a picture of an item as you inventory it); [[Use Case Cooks]], where we like to take a picture of a newly-reconstructed dish to associate with the recipe; and [[Use Case Site Book]], where we want to be able to add photos about a Site to its record. 
+
+   Note that the latter example is very much about annotating an *existing* record with a picture, probably even more than creating a new one. (I would guess that we will typically include a picture or two with a new record, but add many more in a formal site walk-through later.)
+
+   Note that these cases will often generate quite a number of pictures for a Space, so we should strongly encourage careful use of resolution, to keep the disk space requirements within reason. For most of these use cases, we only need web resolution, not multi-megapixel.
+
 * **Ratings:** Many Apps have a concept of wanting to be able to "rate" something, so we may as well build that as an easy-to-use common Type. A Rating is 1-5 stars, as you see in many online applications.
 
 * **RSS:** The RSS Feature is likely encapsulated by the [[Use Case Whats New]] Mixin. Any App or Space that mixes What's New in, automatically defines an RSS feed by doing so. We might eventually make this fancy enough to define *multiple* RSS feeds from a single Space (by having multiple properties that define multiple display templates), but first things first.
