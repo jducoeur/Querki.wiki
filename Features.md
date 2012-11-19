@@ -30,6 +30,12 @@ For now, the list is simply in alphabetical order.
 
 * **Form Filling:** One of the most common operations of the system, this will evolve gradually over the course of many Use Cases.
 
+* **Geocoding**: Best motivated by [[Use Case Site Book]]. This is a lat/long datatype, probably called Location, specifically compatible with Google Maps. We want to be able to have a geocode Property on a Model; when you create a new Thing from that Model, and you are on the Querki smartphone app, it asks whether to attach your current location to the entry.
+
+Similarly, you should be able to fill the geocode from a location chosen in a Google Maps interface, or something like that.
+
+You should be able to display a set of Things on Google Maps, based on their Locations -- "show me all of the Sites in the following area".
+
 * **Giving:** This is from the [[Use Case Restaurant List]]. A friend with an instance of App A can give me an object from it. I receive this as a notification with a pointer to the object, and an optional comment from the friend. If I don't have App A yet, I get offered to install it; if I do, I can accept or reject the offered Thing. 
 
    Thought of this way, it's vaguely similar to some of the current social games, done in a more useful way. It is a *great* way for an App to go viral. And while the Restaurant List is the initial Use Case, it could potentially apply to almost any public App. (Indeed, it makes it much more useful for me to lift a Space into an App, even if it's just for me and friends.) Any App's Models could be automatically shareable, so any App is automatically somewhat social. That's delightful.
