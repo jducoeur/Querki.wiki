@@ -67,6 +67,7 @@ The History table is a log of all *changes* to the world, to allow users to repl
 * Operator ID
 * Previous State
 * Timestamp
+* Label
 
 The idea is that, for any given object, we can run through the history backwards to retrieve its previous State.
 
@@ -75,3 +76,5 @@ Operations are a tad subtle. Each row's operation identifies what happened *and*
 In the long run, we'll want to build in a diffing engine, so that Previous State can be a compact diff from the current one. To start with, though, simply recording the previous value will probably suffice.
 
 The "Operator" is the ID of the person who performed this operation -- who made this change? We track that here, fine-grained, instead of keeping the more conventional createdBy/modifiedBy pair in the Things table.
+
+The "Label" is a nullable varchar, and can be more or less any legal string. This is for tagging versions. At any given time, you can say "this is the label for the Space right now". It would allow for release tagging, tracking checkpoints, and that sort of thing. Conventions might arise around this, and we might eventually support them, but I'm inclined to keep this concept simple to start with.
