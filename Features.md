@@ -32,9 +32,9 @@ For now, the list is simply in alphabetical order.
 
 * **Geocoding**: Best motivated by [[Use Case Site Book]]. This is a lat/long datatype, probably called Location, specifically compatible with Google Maps. We want to be able to have a geocode Property on a Model; when you create a new Thing from that Model, and you are on the Querki smartphone app, it asks whether to attach your current location to the entry.
 
-Similarly, you should be able to fill the geocode from a location chosen in a Google Maps interface, or something like that.
+   Similarly, you should be able to fill the geocode from a location chosen in a Google Maps interface, or something like that.
 
-You should be able to display a set of Things on Google Maps, based on their Locations -- "show me all of the Sites in the following area".
+   You should be able to display a set of Things on Google Maps, based on their Locations -- "show me all of the Sites in the following area".
 
 * **Giving:** This is from the [[Use Case Restaurant List]]. A friend with an instance of App A can give me an object from it. I receive this as a notification with a pointer to the object, and an optional comment from the friend. If I don't have App A yet, I get offered to install it; if I do, I can accept or reject the offered Thing. 
 
@@ -69,6 +69,14 @@ You should be able to display a set of Things on Google Maps, based on their Loc
 * **Sets:** In other words, instead of only having ordered Lists, we should also have a Set Collection Type. It looks like they're a bit of an edge case -- Lists are more useful most of the time -- but Sets are proper for cases where we want to combine potentially-overlapping groups. See [[Use Case SCA Packing List]] for a good, simple motivating example where we clearly want Sets instead of Lists.
 
 * **Sort Order:** Needed for the [[Use Case Blog]], we need a QL function to sort a List by a specified Property.
+
+* **Test Mode:** More a functional requirement than a Use Case driven one; we'll see when we add it. The notion is that development frequently requires being able to "kick the tires". So I want to be able to use my Space in a "test mode" (possibly "development mode"). This creates a transient shadow copy of the Space State. While I'm in Test Mode, any changes I make to *structure* -- the Models and Properties -- get recorded in both the real state and the shadow, but creating and editing *Things* only gets recorded in the shadow.
+
+   When I exit Test Mode, the shadow gets discarded. Ideally, the user gets a sanity-check of, "The following changes will be discarded" first.
+
+   While in Test Mode, there should be a strong visual indicator -- a red background or some such -- and each page should have a clear header of, "Changes to this Thing will/won't be recorded". The user should be able to change that flag on an ad-hoc basis, since the boundary between structure and data is fuzzy.
+
+   We might conceivably also want to have a more-extreme "Experiment Mode", where *all* changes are discarded. This would allow you to play around in a Sandbox that is explicitly temporary. Let's see if there is desire for this. (Of course, *I* might want that, but we'll see.)
 
 * **Units of Measure:** The initial example for this is [[Use Case Watch Inventory]], with its funny little "lignes" unit.
 
