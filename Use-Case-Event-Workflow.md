@@ -18,6 +18,10 @@ One of the outputs of the Carolingian Autocrats' Roundtable has been the realiza
 
 This is a pretty great application for Querki -- it would stretch the system in a few ways (especially the workflow feature), but most of it would just work out of the box. We are officially *not* waiting for Querki -- the current theory is that it will be hand-built as part of the Baronial Homepage -- but I want to monitor this as a good potential Use Case anyway.
 
+The relationship to the Site Book is very complex and interesting, and the resulting App structure exceptionally complex. I believe that there would be a super-App of "Event Info", defining the main Site data structures. There would be a Site Book app, and an Event Workflow App. Then there would be a Carolingian Site Book Space (with controlled but moderately broad access for the Barony), a Carolingian Event Workflow Space (tightly controlled), and a separate Space for each Event (with access focused on the people working on that event).
+
+Data sharing and searching would be an interesting challenge here, possibly the most interesting bit. We want to be able to search all of the previously-held Events in the Barony, mining information about dates, sites, people and so on. This probably needs to be both structured queries in Querki Explorer and freetext search. All of which violates some of my assumptions about how Spaces get loaded, but I suspect this sort of problem will be common, so I'm going to have to figure out a way to tackle it.
+
 ## Features
 
 * **Feature - Workflow:** Fairly straightforward for this particular Use Case, but it's a good first example of a very general Feature. Certain things can't proceed (such as submitting the Event Announcement) until the Seneschal has officially signed off that the event is go.
