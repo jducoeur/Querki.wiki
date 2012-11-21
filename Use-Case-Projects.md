@@ -22,6 +22,12 @@ Users can propose new items, by creating objects of that Model. These do *not* i
 
 Each user gets a pool of "votes" (say, 5 or 10 per user), indicating which of these items they are most interested in. We can tally those to see what's most popular. (To start with, we might well not bother limiting the voting pool, and it might not be worth worrying about at all -- it might be easier to just let folks Like anything they like.)
 
-The developers can easily see the current state of the votes, probably with some aging applied; new votes should likely "weigh" a little more than older ones.
+The developers can easily see the current state of the votes, probably with some aging applied; new votes should likely "weigh" a little more than older ones. Lists are probably often sorted by newness, not just popularity, to help mitigate against Like being self-reinforcing.
 
 Votes are probably a specialized form of Link? Semantically, they are Links between a Person and a Thing. That said, it may be easiest to simply implement them as trivial object
+
+## Features
+
+* **Feature -- Like:** Users will be able to Like any Use Case, Feature or Story. We can easily see summaries of how many people have Liked given items. The system tracks which items each User has Liked.
+
+* **Feature -- Userlinks:** I believe there is a general concept trying to break out here, of a datatype that links Users to Things with some sort of value. Like is a special case of this. It is similar to ordinary Links (probably), but deals with the special problem that Users exist outside the Space itself.
