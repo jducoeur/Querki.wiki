@@ -16,3 +16,4 @@ Ideally, this should be able to automatically scale up a recipe, to change the n
 
 * **Feature -- Tagging:** Although [[Use Case Cooks]] will use Tags far more, this at least wants to be able to tag for things like App/Entree/Dessert, as well as more free-form tags like Pizza or Soup.
 
+* **Feature -- Multi-Column:** Ingredient lists are one of the most obvious places where I really want to be able to render a List in multi-column. This should be implemented in a general way in QL.
