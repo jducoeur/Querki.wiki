@@ -92,6 +92,8 @@ For now, the list is simply in alphabetical order.
 
    Each Tag is conceptually a Thing. We don't necessarily create a real Thing, but each Tag is clickable, and by default it displays a list of the Things that use that Tag. You can edit that page, which reifies the Tag as a Thing and lets you add additional information about it.
 
+   dsrtao suggests that we will want a Tag Merge operation. This is probably correct: the curator of a public Space will periodically need to clean up the tags to make them more consistent. Think about how to implement this functionality, keeping in mind that raw Tag Merge isn't really the goal -- Tag Management is. So we're probably talking about a Space-wide UI that gives you a broad view of its Tags, and lets you rename them relatively easily.
+
 * **Test Mode:** More a functional requirement than a Use Case driven one; we'll see when we add it. The notion is that development frequently requires being able to "kick the tires". So I want to be able to use my Space in a "test mode" (possibly "development mode"). This creates a transient shadow copy of the Space State. While I'm in Test Mode, any changes I make to *structure* -- the Models and Properties -- get recorded in both the real state and the shadow, but creating and editing *Things* only gets recorded in the shadow.
 
    When I exit Test Mode, the shadow gets discarded. Ideally, the user gets a sanity-check of, "The following changes will be discarded" first.
