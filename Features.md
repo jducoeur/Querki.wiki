@@ -54,6 +54,8 @@ For now, the list is simply in alphabetical order.
 
    From a business perspective, we will need to closely monitor how expensive it is to store photos. They could easily swamp the rest of our storage, so free accounts will need to get a very limited amount of photo space.
 
+* **Like:** Probably useful for the [[Use Case Projects]], this is a simple mechanism for being able to say you "Like" something. Probably shows as a thumbs-up, like so many other places. Might have an optional "dislike" variant also available. Requires the Userlinks Feature in order to implement this, I believe.
+
 * **Links:** A very basic feature, needed for the Wedding App. It should be trivially easy to link from a Text field to another Thing, by Name. This basically means that the most trivial QL expression, \[\[Page Name]], works as expected. (Note that this is a QL expression, *not* a WikiText one.)
 
 * **Mixins:** This has always been part of the plan, that the Space inheritance scheme allows for multiple inheritance. The [[Use Case Whats New]] is the first proper example.
@@ -89,6 +91,14 @@ For now, the list is simply in alphabetical order.
    The general concept, though, is that Querki should be measurement-smart. By and large, it should understand concepts like Length, Volume and Weight natively, and have an extensible mechanism for describing them in various units. A Unit says what type of unit it is, and how it relates to at least one other unit of the same type; this should always be eventually traceable back to Metric. The system should provide tools for automatic conversion of measurements, probably user-controllable. (The Ailish "I prefer to see things in Metric" example.) Users should be grouped into Systems (Metric, English, Ancient Arabic, etc). Ideally, the system should understand that some Unit Types are based on others -- for instance, Speed is Distance/Time. If a Property is for a particular Type, you should be able to declare the default Unit to use. (Meters, Teaspoons, Hours.) 
 
    The system needs to be flexible enough to understand that something is *optionally* Typed -- the Ingredient example is canonical here, where there may be no Type, or Volume, or Weight. We need to be able to cope with serious inconsistency, since, eg, Flour is measured by Weight *or* Volume.
+
+* **Userlinks:** This is a generally-needed concept, which will show up early to implement the Like Feature for [[Use Case Projects]]. The heart of the problem is that Users exist outside of a Space, so there is no straightforward way to create a Link from a User to a Thing. So we should add some fairly specialized machinery that lets a Thing, in create/edit modes, defines Links from the *current* User to itself. These Links have an underlying Type (potentially a complex Type), which represents the metadata of the Link.
+
+   So for example, the Like Feature is implemented as a Userlink with an underlying YesNo type. When you click on the thumbs-up, it creates a Userlink thing from the current User to the Thing showing the thumb, with a Yes; if you click on thumbs-down, that becomes a No. Similarly, a Rating has an underlying Int type, restricted to 0-5.
+
+   This might well be implemented as a separate Table for each Space, for efficiency. Each User gets a record in the table, indexed by User ID; we load that record when the User makes queries into the Space. That has some nice benefits, but does raise the question of how we aggregate these records; it may not be worth it.
+
+   Userlinks are rather like Things, but probably shouldn't count towards anybody's quota -- that will just piss folks off.
 
 * **Wiki Page:** One of the things that distinguishes Querki from a database system is that it is *also* a Wiki, to its core. The most basic Model, built into the System, is Page. This has a single PageText Property, which contains all of the textual contents of the page in WikiText. We might use [Pegdown](https://github.com/sirthias/pegdown) as the underlying language, since that seems nicely powerful.
 
