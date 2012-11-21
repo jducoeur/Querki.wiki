@@ -86,7 +86,7 @@ For now, the list is simply in alphabetical order.
 
    Tags should be arbitrarily hierarchical -- you can have whatever levels you desire.
 
-   Tags are usually done as Set[Tag], and the UI should probably be optimized for that. It is not clear that you ever want a singleton Tag.
+   Tags are usually done as Set[Tag], and the UI should probably be optimized for that. It is not clear that you ever want a singleton Tag. talvinamarich suggests a possible way of thinking about this is that it is a TagSet where you can set a meta-property of the number of Tags allowed in it. (Which could sometimes be 1.) That has the nice quality that I can add it to TagSet after the fact.
 
    Tags are associated with a specific Property. You can have multiple Tag properties in a Thing, but the overall tag cloud is joined within the Space -- that is, we don't keep the values distinct by Property.
 
