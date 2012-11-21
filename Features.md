@@ -78,6 +78,16 @@ For now, the list is simply in alphabetical order.
 
 * **Sort Order:** Needed for the [[Use Case Blog]], we need a QL function to sort a List by a specified Property.
 
+* **Tagging:** Technically a data type, but an unusual and powerful one. Tags are going to be a broadly applied concept, and we need to get them right.
+
+   Tags should be arbitrarily hierarchical -- you can have whatever levels you desire.
+
+   Tags are usually done as Set[Tag], and the UI should probably be optimized for that. It is not clear that you ever want a singleton Tag.
+
+   Tags are associated with a specific Property. You can have multiple Tag properties in a Thing, but the overall tag cloud is joined within the Space -- that is, we don't keep the values distinct by Property.
+
+   Each Tag is conceptually a Thing. We don't necessarily create a real Thing, but each Tag is clickable, and by default it displays a list of the Things that use that Tag. You can edit that page, which reifies the Tag as a Thing and lets you add additional information about it.
+
 * **Test Mode:** More a functional requirement than a Use Case driven one; we'll see when we add it. The notion is that development frequently requires being able to "kick the tires". So I want to be able to use my Space in a "test mode" (possibly "development mode"). This creates a transient shadow copy of the Space State. While I'm in Test Mode, any changes I make to *structure* -- the Models and Properties -- get recorded in both the real state and the shadow, but creating and editing *Things* only gets recorded in the shadow.
 
    When I exit Test Mode, the shadow gets discarded. Ideally, the user gets a sanity-check of, "The following changes will be discarded" first.
