@@ -128,8 +128,8 @@ These are features that are not *demanded* by any particular Use Case, but which
 
 * **iCal:** Suggested by metageek in the context of the [[Use Case Wedding]] and it being rather eVite-like -- we could take appropriate fields in the data, build an iCal object, and expose that in the UI. Essentially, a quick way to have an "Add to Google Calendar" button based on your data. Probably fairly easy to do, and useful for any scheduling-oriented App.
 
-* **Private Tags:** Suggested by Schuldy. Often, what I want isn't to see what *other* people have tagged a thing; instead, I want to be able to assign my own private tags, using my own categorization, to keep track of stuff. This is sort of like an internal version of Diigo.
+* **Bookmarks:** Suggested by Schuldy in the context of Tags. Often, what I want isn't to see what *other* people have tagged a thing; instead, I want to be able to assign my own private tags, using my own categorization, to keep track of stuff.
 
    This isn't trivial to implement, since these private tags probably don't want to be Space-scoped. Instead, we would need a separate table of these, indexed by user, with a bag associating tags with Things. For each Thing, we would need to record the full info -- SpaceId, ThingId *and* stuff like Name and/or DisplayName, along with optional commentary about the Thing.
 
-   It might be best to think of this as a "favorites" feature, or "bookmarks". That is nicely distinguished from Tags, and expresses the intent.
+   It might be best to think of this as a "favorites" feature, or "bookmarks". That is nicely distinguished from Tags, and expresses the intent. This is sort of like an internal version of Diigo, and that might inspire some functionality.
