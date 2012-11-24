@@ -24,10 +24,14 @@ Comments will likely be shown on the same page as the Thing, *not* on a separate
 
 There will be separate ACLs for comments: you can choose who can comment at a Space or at a Thing level. It will be fairly common to make a Thing public and *not* make comments public, so don't assume that comments are available for anything you can read! (But it is likely that anyone who can write a Thing can comment on it.) Comments can also be entirely disabled, again at either a Space or Thing level.
 
+Much of this can happen gradually. It is okay if we start with plain flat-threaded comments at the end of the Thing, so long as we build the internals correctly and plan for improvements.
+
 ## Implementation
 
-Comments will probably be kept in a separate table (per Space, as usual). For each Thing, there will be one big Blob, I believe, although we might build something more SQLish later.
+Comments will probably be kept in a separate table (per Space, as usual). For each Thing, there will be one big Blob, I believe, although we might build something more SQLish later. OTOH, it may make more sense to just make them a Property on the Thing, so that they get swept in with everything else.
 
 A Discussion blob will contain a tree structure of Threads. Each Thread is distinct, and rooted at a particular location in the Thing -- it will specify either the Thing as a whole, or a Property as its root. If a Thread is attached to a Text property, it can optionally be tagged as being inline. If it is inline, we expect to find a notation in the Text itself, saying where the Thread goes. This notation doesn't matter much, but I suspect it will be something like '''34''' to note the location of Thread 34. (This notation should ideally be hidden in the Text editor.)
 
 Discussions should be history-recorded, just like everything else, with full undo capability.
+
+Comments should have full Markdown capabilities, same as everything else. Raw HTML will probably *not* be supported. They will eventually use the same WYSIWYG editor as everything else.
