@@ -26,4 +26,8 @@ There will be separate ACLs for comments: you can choose who can comment at a Sp
 
 ## Implementation
 
-Comments will probably be kept in a separate table (per Space, as usual)
+Comments will probably be kept in a separate table (per Space, as usual). For each Thing, there will be one big Blob, I believe, although we might build something more SQLish later.
+
+A Discussion blob will contain a tree structure of Threads. Each Thread is distinct, and rooted at a particular location in the Thing -- it will specify either the Thing as a whole, or a Property as its root. If a Thread is attached to a Text property, it can optionally be tagged as being inline. If it is inline, we expect to find a notation in the Text itself, saying where the Thread goes. This notation doesn't matter much, but I suspect it will be something like '''34''' to note the location of Thread 34. (This notation should ideally be hidden in the Text editor.)
+
+Discussions should be history-recorded, just like everything else, with full undo capability.
