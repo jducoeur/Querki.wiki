@@ -12,6 +12,8 @@ For now, the list is simply in alphabetical order.
 
 * **Creation Date:** For the [[Use Case Blog]], we need to track the creation timestamp of each Thing, probably as a pseudo-Property that can be read and not modified. (We likely also want modification timestamp as a similar Property.) This allows it to be used in QL expressions.
 
+* **Crowdsourcing:** This is a grab-bag Feature Area for the [[Use Case Crowdsourcing]]. I expect that to turn into a fair number of Features and Stories.
+
 * **CSS:** Any Space should be able to include one or more optional CSS files. There should be a base CSS for the Space; you might also be allowed to have a CSS per Thing, based on the usual Model inheritance. (Implying that CSS is a heritable Property.) CSS can also be inherited from ancestor Apps. There should be a simple default CSS page in System, which all Spaces get if they don't declare otherwise.
 
 * **Email:** This is a powerful and dangerous feature, which will need to be strictly limited to paid members, but is so useful that it must be provided. I can define an email template and a list of Person objects (each of whom has an email address); as an action, I can send that email to those Persons. There must be limits to how much you can do this without getting responses. This is closely related to the Authentication by Email Invite feature.
@@ -115,6 +117,12 @@ For now, the list is simply in alphabetical order.
    This might well be implemented as a separate Table for each Space, for efficiency. Each User gets a record in the table, indexed by User ID; we load that record when the User makes queries into the Space. That has some nice benefits, but does raise the question of how we aggregate these records; it may not be worth it.
 
    Userlinks are rather like Things, but probably shouldn't count towards anybody's quota -- that will just piss folks off.
+
+* **Views:** Particularly for [[Use Case Crowdsourcing]], but generally valuable for any case where I am inheriting from an App that contains Things as well as structure. I should be able to define Views on those Things -- likely a default View as well as others.
+
+   A View probably consists of a reasonably quantitative Property -- a YesNo, a Rating, something like that -- and a Filter that runs over that. Every time I look at my Space, the Filter runs on top of my queries, so I see a limited version of it. In the case of personal Views, that should be explicit, visible and changeable; in the case of a curated Crowdsourced App, it might be automatic.
+
+   Note that this feature is probably visible even for private Spaces. For example, in my Road Music database, I might want to set a View so that I only see tracks that are four stars or better. Traditionally, we do this with explicit QL expressions on a page, but the ability to turn a QL expression into a View is potentially *very* powerful.
 
 * **Wiki Page:** One of the things that distinguishes Querki from a database system is that it is *also* a Wiki, to its core. The most basic Model, built into the System, is Page. This has a single PageText Property, which contains all of the textual contents of the page in WikiText. We might use [Pegdown](https://github.com/sirthias/pegdown) as the underlying language, since that seems nicely powerful.
 
