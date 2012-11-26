@@ -16,6 +16,10 @@ For now, the list is simply in alphabetical order.
 
 * **CSS:** Any Space should be able to include one or more optional CSS files. There should be a base CSS for the Space; you might also be allowed to have a CSS per Thing, based on the usual Model inheritance. (Implying that CSS is a heritable Property.) CSS can also be inherited from ancestor Apps. There should be a simple default CSS page in System, which all Spaces get if they don't declare otherwise.
 
+* **Curation:** This is essentially moderation at the Thing level, and is particularly for [[Use Case Crowdsourcing]]. The notion is that, if I have a community-maintained Space that people can add Things to, it *must* be moderated in one way or another. We should take this seriously, and learn from the existing conversation-moderation systems (as well as the ideas of CommYou) -- the problem is extremely similar to moderation of discussions.
+
+   See the Use Case for more ideas.
+
 * **Email:** This is a powerful and dangerous feature, which will need to be strictly limited to paid members, but is so useful that it must be provided. I can define an email template and a list of Person objects (each of whom has an email address); as an action, I can send that email to those Persons. There must be limits to how much you can do this without getting responses. This is closely related to the Authentication by Email Invite feature.
 
 * **Export:** Not required by any Use Case, but likely to be demanded by users -- as a user, I should be able to Export the contents of any Space of mine, quickly and easily. This will help give people confidence that they own their data, which should in turn help drive acceptance of Querki.
