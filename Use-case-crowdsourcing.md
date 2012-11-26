@@ -8,10 +8,28 @@ Since I expect this concept to be common and powerful, we should think carefully
 
 ## Analysis
 
-This is, plain and simply, likely to be Querki's killer app. If we can make it easy to build crowdsourced databases, folks are likely to flock to them.
+This is, plain and simply, likely to be Querki's killer app. If we can make it easy to build crowdsourced databases, folks are likely to flock to them. It's likely to be a fair amount of work to get right, but is likely going to be well worth that.
 
 Structurally, I believe these things will typically have *three* levels. First, there is the root App, which as usual is all about the structure. Then there is the communal Space, where most of the records live. Finally, each user gets their own Space as usual, but frequently with very little customization or data.
 
 The trick here is to think carefully about curating policy. We can't allow the shared database to simply sit, uncurated, or it will become a spam magnet. So the app owner will be required to curate the data.
 
-That said, we can offer several curating techniques. These will include "active curating" (each new record must be reviewed before it is approved) and "passive curating" (records can be displayed immediately, but will be presented to the curators, who can then remove them). We should encourage the App owner to build a community of curators, and have new records doled out to curators in some more or less reasonable way. (Ideally, based on how responsive each curator is, and how much they say they want to take on.) Curation requests likely should be considered a queue, where a curator simply gets told that there are new requests, and they can pull records off of that queue when they choose to do so.
+That said, we can offer several curating techniques. These will include "active curating" (each new record must be reviewed before it is approved) and "passive curating" (records can be displayed immediately, but will be presented to the curators, who can then remove them). 
+
+We should encourage the App owner to build a community of curators, and have new records doled out to curators in some more or less reasonable way. (Ideally, based on how responsive each curator is, and how much they say they want to take on.) Curation requests likely should be considered a queue, where a curator simply gets told that there are new requests, and they can pull records off of that queue when they choose to do so. Ideally, we might do some automatic double-review, so that rogue curators can easily be caught.
+
+All of this curation is probably only for fully public Apps. If an App is limited-view, with the membership controlled by the owner, we can probably allow uncurated addition, on the theory that the members are more trusted.
+
+Technically, the big change here is the relationship of Space and App. Each user who instantiates the App should get a choice of what to do with new records that they add -- whether they default to being public (but can be marked private when you enter them), or private (and can be pushed into the public Space at any time).
+
+Each user's Space is essentially a customization point. They can add private records; they can also create private modifications to records however they choose. Indeed, Crowdsourced Apps should usually have a standard field or two for private notes, along with public discussions, reviews and other such shared information.
+
+Users should be allowed to create sub-curated communities -- basically, limited views of the public community. This is potentially a hair challenging, since it requires inventing a mechanism for a Space to say, "I don't want any of the non-Model Things from my App by default", but that shouldn't be rocket science -- it's probably just a meta-Property on the Space, a bit of special code, and another Property that says, "I'm including this one". Indeed, private Spaces will likely often want this, so I can create a filtered view of Things I like. (Ideally, it should be Very Very Easy to create such a View -- define some standard Property for the filter I want, and a QL stage for filterOn().)
+
+## Features
+
+* **Feature -- Crowdsourcing:** The big feature group for this use case. Will get broken down more later.
+
+* **Feature -- Views:** The ability to *easily* define a private or curated View over a common Space.
+
+* **Feature -- Curation:** The collection of stories to submit records to a group of curators for approval.
