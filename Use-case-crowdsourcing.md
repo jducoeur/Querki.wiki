@@ -26,6 +26,12 @@ Each user's Space is essentially a customization point. They can add private rec
 
 Users should be allowed to create sub-curated communities -- basically, limited views of the public community. This is potentially a hair challenging, since it requires inventing a mechanism for a Space to say, "I don't want any of the non-Model Things from my App by default", but that shouldn't be rocket science -- it's probably just a meta-Property on the Space, a bit of special code, and another Property that says, "I'm including this one". Indeed, private Spaces will likely often want this, so I can create a filtered view of Things I like. (Ideally, it should be Very Very Easy to create such a View -- define some standard Property for the filter I want, and a QL stage for filterOn().)
 
+### Business Analysis
+
+Crowdsourced Apps are probably the ones most likely to benefit from advertising -- which is good, because many of their users aren't going to need to be paid members of Querki. In the short run, simply letting Google Ads do its thing is likely to produce a modest but nice income flow. In the longer term, it'll call for some real advertising and marketing know-how, probably to work with an advertising specialist company to build advertising systems customized to each App. Since the Apps are likely to be pretty domain-specific, they should be unusually effective from an advertising POV.
+
+As usual, of course, paid members shouldn't be subjected to ads unless they specifically opt into them. That shouldn't be a huge problem -- indeed, if we can get enough compelling crowdsourced apps, that will encourage folks to buy paid memberships.
+
 ## Features
 
 * **Feature -- Crowdsourcing:** The big feature group for this use case. Will get broken down more later.
