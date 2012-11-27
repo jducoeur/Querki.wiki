@@ -28,7 +28,7 @@ Much of this can happen gradually. It is okay if we start with plain flat-thread
 
 ## Implementation
 
-Comments will probably be kept in a separate table (per Space, as usual). For each Thing, there will be one big Blob, I believe, although we might build something more SQLish later. OTOH, it may make more sense to just make them a Property on the Thing, so that they get swept in with everything else.
+Comments will probably be kept in a separate table (per Space, as usual). For each Thing, there will be one big Blob, I believe, although we might build something more SQLish later. OTOH, it may make more sense to just make them a Property on the Thing, so that they get swept in with everything else. (LATER: no, that would be bad. I need to keep out of memory anything that *can* be out of memory. So let's have conversations loaded dynamically as needed, and restrict the QL functionality a little for now to make that plausible. We will load the discussion on a Thing on-request, and cache it in memory for a modest time -- perhaps 5-10 minutes.)
 
 A Discussion blob will contain a tree structure of Threads. Each Thread is distinct, and rooted at a particular location in the Thing -- it will specify either the Thing as a whole, or a Property as its root. If a Thread is attached to a Text property, it can optionally be tagged as being inline. If it is inline, we expect to find a notation in the Text itself, saying where the Thread goes. This notation doesn't matter much, but I suspect it will be something like '''34''' to note the location of Thread 34. (This notation should ideally be hidden in the Text editor.)
 
