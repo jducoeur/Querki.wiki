@@ -10,6 +10,18 @@ For now, the list is simply in alphabetical order.
 
 * **Community Ratings:**  In socially oriented Apps (where the App defines a community of instances of that App), there are easy mechanisms for finding Things based on their Rating, and getting the average and modality of the Ratings for a given Thing. (For extra credit, the community system would do smart groupings of the statistics, so that I see the ratings skewed towards how it was rated among people whose ratings are similar to mine. That requires some more serious data mining, but is potentially quite powerful.)
 
+* **Complexity:** This is the first use and motivating case for the Preferences Feature. Complexity is intended to be a very simple, one-dimensional way to turn large blocks of features on or off. Basically, it is a statement by the user of what level of complexity they want from Querki. It has three levels as currently envisioned; each level is a superset of the one above it.
+
+   Complexity **Easy** is the iPod-ified version of Querki. It is intended for the purely non-technical user: it will be the default when you sign up, and I expect that well over half of all users will never change it. In Easy, only the most essential Things and Properties are shown to the user. It is designed for people who are mostly using Apps, and creating very simple Spaces. It should be **very** minimal.
+
+   Complexity **Standard** adds a bunch more features. The target user here is someone who isn't a programmer per se, but who has enough rigor of thought for it, and who might want to make use of the fancier stuff. You should be able to build an ordinary but decently thorough App in Standard.
+
+   Complexity **Advanced** is the full system, showing absolutely everything. I will work in Advanced, as will other serious programmers. It gives you all of the power, at the cost of a lot more to wade through.
+
+   We should probably have the ability to break out to a higher level ad hoc in appropriate places. For example, the main use of Complexity is to filter which Properties show up when you are creating a Model -- each Property will be marked with its Complexity. If I am in Easy, there should be a small-print way to display the Standard and Advanced Properties.
+
+   Apps should be encouraged to use Complexity themselves -- my current theory is that this will be a guiding principle for Querki, and all complicated Apps should use Complexity to help users find their sweet spot.
+
 * **Creation Date:** For the [[Use Case Blog]], we need to track the creation timestamp of each Thing, probably as a pseudo-Property that can be read and not modified. (We likely also want modification timestamp as a similar Property.) This allows it to be used in QL expressions.
 
 * **Crowdsourcing:** This is a grab-bag Feature Area for the [[Use Case Crowdsourcing]]. I expect that to turn into a fair number of Features and Stories.
@@ -79,6 +91,12 @@ For now, the list is simply in alphabetical order.
    Note that the latter example is very much about annotating an *existing* record with a picture, probably even more than creating a new one. (I would guess that we will typically include a picture or two with a new record, but add many more in a formal site walk-through later.)
 
    Note that these cases will often generate quite a number of pictures for a Space, so we should strongly encourage careful use of resolution, to keep the disk space requirements within reason. For most of these use cases, we only need web resolution, not multi-megapixel.
+
+* **Preferences:** A Preference is a special sort of Property, although the special-ness may be defined mainly by context.
+
+   What makes a Preference interesting is the way that its inheritance hierarchy works. Preferences are primarily defined on a *Person*, and System-wide Preferences are stored in the relationship table between the System Space and Persons. That can be overridden or defined on a particular Space, and that can be further overridden on a particular Thing. (The Apps of the current Space probably also factor in there somewhere.)
+
+   The initial use for Preferences is the Complexity Feature. But we should write the mechanism in a general way, so that Querki and its Apps can easily define user-settable preferences.
 
 * **Ratings:** Many Apps have a concept of wanting to be able to "rate" something, so we may as well build that as an easy-to-use common Type. A Rating is 1-5 stars, as you see in many online applications.
 
