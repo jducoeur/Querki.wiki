@@ -35,3 +35,34 @@ A Discussion blob will contain a tree structure of Threads. Each Thread is disti
 Discussions should be history-recorded, just like everything else, with full undo capability.
 
 Comments should have full Markdown capabilities, same as everything else. Raw HTML will probably *not* be supported. They will eventually use the same WYSIWYG editor as everything else.
+
+## Mobile UI
+
+A critical thing for us to think about is the mobile implementation of Querki -- a hard rule nowadays is that a consumer product lives or dies on its mobile interface. This presents some interesting challenges.
+
+The really interesting part is going to be that, AFAIK, nobody has to date implemented a decent threaded conversation system for smartphones. The problem, of course, is that a smartphone doesn't give you a lot of screen real estate for showing thread context. So we're going to need to be creative here, and try out some new ideas.
+
+### Requirements
+
+Let's start with a little requirements analysis. Here is what I believe we *need* in heavyweight-threaded conversation.
+
+* Table stakes: we're doing heavyweight-threading. This means that a back-and-forth conversation is displayed flat, but you can add additional responses to any given comment, and those can turn into subthreads.
+* It must be extremely simple to follow a single thread. The most common action is to simply read from top to bottom.
+* It must be easy to understand which comment a reply adheres to. That is, I need to be able to see my context.
+* It should be easy to see *new* comments within the conversation, wherever they are, while still being able to see context.
+
+So the right approach seems to be an extension of where CommYou was in its later days. (Which was around where Wave got to, as well.)
+
+The main focus at any given time is a single flat thread. If the conversation consists of one thread, then it looks just like a typical flat-threaded conversation system: a simple stream of comments.
+
+If a thread is in reply to a comment, the header comment shows up, stubbed, at the top. This is probably a single line (maybe two, maybe configurable), showing an avatar icon, a user name and the beginning of what that comment says. The thread shows, slightly indented, below that. 
+
+In general, I believe we should use indentation as a subtle visual cue, but it should only be a few pixels. It is there to indicate that this *is* a reply, but cannot be used to show what *level* of reply it is -- that is, we can't count on the amount of indentation to help the user understand that comment A is replying to comment B unless they are right next to each other. LJ demonstrates vividly that that doesn't work.
+
+If there are other replies *before* the current one, they meld into a single "..." at the top of the thread, right below the header comment. This should help illustrate that there is something there. You can pull down to scroll stuff out of that, or click on it to show the top of the reply threads.
+
+You can get back to the context header by clicking on it *or* (I suspect better) by pulling right. Then, pulling left again brings you back to the reply that you were looking at. While probably not 100% intuitive, this right-left approach gives us a fast way to be able to relate the reply to what it's talking about.
+
+So when you simply scroll down through a threaded conversation, you'll experience threads as a message getting "caught" at the top, compressing into a one-liner, and then you are now scrolling through its replies. If a sub-thread comes up, when *its* header gets to the top, it shoves the current header off the top and replaces it. When you get to the end of the sub-thread, the previous header returns.
+
+This is a fairly radical UI, and will need a bunch of user testing and likely a fair amount of tweaking. But I think it's a good start, and may help kickstart some discussion and evolution in the industry, about how to manage sophisticated conversations on a small screen...
