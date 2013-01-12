@@ -6,6 +6,14 @@ For now, the list is simply in alphabetical order.
 
 * **Automated Emails/Notifications:** A subfeature of Workflow, really. One thing you can do in a workflow is cause Emails and Notifications to be sent out, using a specified template. As usual with emails, this needs to be carefully managed, to prevent abuse.
 
+* **Bookmarks:** Suggested by Schuldy in the context of Tags, but turns out to be key for [[Use Case Blog]]. Often, what I want isn't to see what *other* people have tagged a thing; instead, I want to be able to assign my own private tags, using my own categorization, to keep track of stuff.
+
+   This isn't trivial to implement, since these private tags probably don't want to be Space-scoped. Instead, we would need a separate table of these, indexed by user, with a bag associating tags with Things. For each Thing, we would need to record the full info -- SpaceId, ThingId *and* stuff like Name and/or DisplayName, along with optional commentary about the Thing.
+
+   It might be best to think of this as a "favorites" feature, or "bookmarks". That is nicely distinguished from Tags, and expresses the intent. This is sort of like an internal version of Diigo, and that might inspire some functionality.
+
+   In the Blog case, we will use this very literally as Bookmarks. We have a single-valued Property that says what the most recent Entry we've read is. (Set automatically by default, but the user can specific a particular Entry.) When the user comes back, we use the Parameterized Pages feature to display the entry in oldest-first order from there, to make it easier to catch up with the blog.
+
 * **Comments:** This will get a document unto itself, because it is so potentially huge a project in the long run. But I am determined that Querki will *gradually* develop a truly state-of-the-art comments system. This *may* eventually get pulled out as a separate product that other sites can use, at which point we will have rebooted CommYou. Remember to start small, get the data structures right from the beginning, and evolve. The first comments can be simple and flat-threaded in UI, but it should move on from there.
 
 * **Community Ratings:**  In socially oriented Apps (where the App defines a community of instances of that App), there are easy mechanisms for finding Things based on their Rating, and getting the average and modality of the Ratings for a given Thing. (For extra credit, the community system would do smart groupings of the statistics, so that I see the ratings skewed towards how it was rated among people whose ratings are similar to mine. That requires some more serious data mining, but is potentially quite powerful.)
@@ -86,6 +94,14 @@ For now, the list is simply in alphabetical order.
 
 * **Notifications:** This is motivated by the Giving Feature, and will be displayed in the Homepage one. The core notion, though, is that we will need a decent Notification system. This probably can and should be built in more or less native Querki. The Notification Model is defined in System, and is essentially an internal email: it contains a recipient Person, a Read flag, a Subject and a Text. Internal system events can generate Notifications, and they can likely also be sent by App Workflows (within limits). They are specifically generate when you Give a Thing.
 
+* **Parameterized Pages:** Needed to make [[Use Case Blog]] really hum. The notion is that a page (a Thing, that is) can specify one or more runtime parameters, that feed into its display. These are essentially pseudo-Properties that don't exist until the Thing is displayed.
+
+   The parameters should be specified in at least two different ways. First, I should be able to specify them in the URL, probably as query parameters in the URL. Each would be "name=value", where the name is a ThingId of the Property in question (either by Name or OID), and the value is the user-format value to use. This allows us to specify embeddable links that give particular parameters. In the Blog case, this combines with Bookmarks, letting us track the most recent entry read, and passing that as a parameter so that we can show everything after that.
+
+   Second, the page should be able to ask for the parameter before displaying. This can be optional if the parameter is. This lets us handle the "Display from Date" case, where we ask the user when to begin the display, and show everything after that.
+
+   This is very likely a powerful feature for building complex, interesting Spaces. I doubt I've even begun to understand the implications, but it is worth building right and seeing what folks do with it.
+
 * **Photographs:** Related to Images, but specifically with a connotation of being able to snap a picture while entering a new record on a phone, and have that picture automatically uploaded and associated with the record. Very powerful feature, likely to be useful in many Apps. Current likely examples include [[Use Case Inventory]] (to take a picture of an item as you inventory it); [[Use Case Cooks]], where we like to take a picture of a newly-reconstructed dish to associate with the recipe; and [[Use Case Site Book]], where we want to be able to add photos about a Site to its record. 
 
    Note that the latter example is very much about annotating an *existing* record with a picture, probably even more than creating a new one. (I would guess that we will typically include a picture or two with a new record, but add many more in a formal site walk-through later.)
@@ -157,9 +173,3 @@ For now, the list is simply in alphabetical order.
 These are features that are not *demanded* by any particular Use Case, but which have come up in conversation and are intriguing enough to track for maybe getting implemented sometime.
 
 * **iCal:** Suggested by metageek in the context of the [[Use Case Wedding]] and it being rather eVite-like -- we could take appropriate fields in the data, build an iCal object, and expose that in the UI. Essentially, a quick way to have an "Add to Google Calendar" button based on your data. Probably fairly easy to do, and useful for any scheduling-oriented App.
-
-* **Bookmarks:** Suggested by Schuldy in the context of Tags. Often, what I want isn't to see what *other* people have tagged a thing; instead, I want to be able to assign my own private tags, using my own categorization, to keep track of stuff.
-
-   This isn't trivial to implement, since these private tags probably don't want to be Space-scoped. Instead, we would need a separate table of these, indexed by user, with a bag associating tags with Things. For each Thing, we would need to record the full info -- SpaceId, ThingId *and* stuff like Name and/or DisplayName, along with optional commentary about the Thing.
-
-   It might be best to think of this as a "favorites" feature, or "bookmarks". That is nicely distinguished from Tags, and expresses the intent. This is sort of like an internal version of Diigo, and that might inspire some functionality.
