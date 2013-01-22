@@ -14,7 +14,7 @@ Also, the legal dangers are quite real. These come from two likely directions. O
 
 So actually storing the assets ourselves is problematic. It may well make sense in the medium term, but not until we have the resources to do it properly.
 
-### Querki Storage API
+### Querki Storage API?
 
 All that said, in the nearer it is possible that we could use Querki to help manage assets that are stored elsewhere. Say, for example, that a user is logged in with Google credentials. There is no good reason we couldn't build fairly good integration with GDrive and YouTube, where the user can store documents and videos on Google and use Querki as a wrapper to organize them. 
 
