@@ -10,7 +10,7 @@ She's right that this is conceptually a good fit for Querki -- the ability to de
 
 The issues here are entirely practical. While we are building image storage in from the beginning (because you really can't do a serious wiki without images), we haven't architected this for arbitrary data storage. Some file types are *big* (some are huge), and you need major server farms for that. Our business plan doesn't have a way to deal with that yet.
 
-Also, the legal dangers are quite real. These come from two likely directions. On the one hand, as soon as we allow asset storage and sharing, we *will* be used for piracy. (The only reason I don't expect that to happen immediately with images is that we're simply too expensive to make economic sense for the typical pirate.) That makes us a DMCA target, and we'll have to spend time and effort handling that. And there's the child-porn danger if we become popular for asset sharing.
+Also, the legal dangers are quite real. Two problems are immediately obvious. On the one hand, as soon as we allow asset storage and sharing, we *will* be used for piracy. (The only reason I don't expect that to happen immediately with images is that we're simply too expensive to make economic sense for the typical pirate.) That makes us a DMCA target, and we'll have to spend time and effort handling that. And there's the child-porn danger if we become popular for asset sharing.
 
 So actually storing the assets ourselves is problematic. It may well make sense in the medium term, but not until we have the resources to do it properly.
 
