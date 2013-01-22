@@ -51,3 +51,5 @@ The top of this list consists of Use Cases I specifically plan to do early, eith
 * While it's not a central Use Case, we're eventually going to have all the necessary elements for free-form chat -- essentially, we're going to wind up with [[Use Case CommYou]]. We shouldn't let that tail wag the dog, but there's no reason not to pursue this once we're ready for it.
 
 * And along those lines, we will also eventually wind up ready for [[Use Case Document Collaboration]]. This is a down-the-road Use Case, but is likely to be essential if we ever choose to move into the enterprise.
+
+* The [[Use Case Asset Management]] is potentially big and dangerous, but very powerful.
