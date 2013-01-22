@@ -16,7 +16,7 @@ So actually storing the assets ourselves is problematic. It may well make sense 
 
 ### Querki Storage API?
 
-All that said, in the nearer it is possible that we could use Querki to help manage assets that are stored elsewhere. Say, for example, that a user is logged in with Google credentials. There is no good reason we couldn't build fairly good integration with GDrive and YouTube, where the user can store documents and videos on Google and use Querki as a wrapper to organize them. 
+All that said, in the nearer it is possible that we could use Querki to help manage assets that are stored elsewhere. Say, for example, that a user is logged in with Google credentials. There is no good reason we couldn't build fairly good integration with GDrive and YouTube, where the user can store documents and videos on Google and use Querki as a wrapper to organize them. We'd want to do this for as many storage providers as is practical, so folks could choose what makes sense for their requirements.
 
 In this model, we'd probably have a concept of an incoming storage API -- some relatively neutral glue to work with external storage providers. When you want to add an asset, we'd pop a window to the third party provider, let you upload the asset, and get a handle back to it. (This is a gigantic handwave, of course, but it's roughly what we'd want.) You'd use Querki to manage metadata around that asset, and would be able to see the asset in the third-party interface in a frame or such.
 
