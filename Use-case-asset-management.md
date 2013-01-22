@@ -4,7 +4,7 @@ Suggested by Siderea, who observes that Asset Management is a popular applicatio
 
 ## Analysis
 
-She's right that this is conceptually a good fit for Querki -- the ability to define arbitrary metadata Properties, manage access, create reports and do on-the-fly queries all make sense here.
+She's right that this is conceptually a good fit for Querki -- the ability to define arbitrary metadata Properties, manage access, search, create reports and do on-the-fly queries all make sense here.
 
 ### The Problems of Querki Storing Assets
 
