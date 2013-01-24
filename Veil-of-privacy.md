@@ -35,7 +35,7 @@ I believe that this approach provides a good balance of safety and ease of use. 
 
 The other side of this equation is making it easy for a query to only include Things that the viewer can see.
 
-Say for example we are in [[Use Case Project Management]]. Some Stories are public; some are company-private. I want a page that displays all of the stories that *you*, the Viewer, are allowed to see. This doesn't want to be unveiled; instead, it wants to be *filtered*.
+Say for example we are in [[Use Case Projects]]. Some Stories are public; some are company-private. I want a page that displays all of the stories that *you*, the Viewer, are allowed to see. This doesn't want to be unveiled; instead, it wants to be *filtered*.
 
 The answer here would seem to be a Method that operates on Lists of Links. The _filterByViewer method takes a List of Links, and returns that list with all Things stripped out that the current viewer isn't permitted to see. The resulting Veil should, therefore, allow that user to see the results without problems.
 
