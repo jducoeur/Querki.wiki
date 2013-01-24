@@ -40,3 +40,7 @@ Say for example we are in [[Use Case Projects]]. Some Stories are public; some a
 The answer here would seem to be a Method that operates on Lists of Links. The _filterByViewer method takes a List of Links, and returns that list with all Things stripped out that the current viewer isn't permitted to see. The resulting Veil should, therefore, allow that user to see the results without problems.
 
 This isn't a perfect solution -- for example, it doesn't protect you from building up a Wikitext with illegal data explicitly. But that case should be Veil-blocked anyway. What this does do is make it extremely easy to build up the right data set for the current viewer, so long as you put the filter in the right places.
+
+### Querki Explorer
+
+QE should be smart about veiling. If I am building a Page using QE, it should look at the QL expressions contained therein, and whether their Veils match the access level of the Page itself. If the Veils are tighter than the Page, it should suggest that the expressions should either be unveiled or filtered, and should clearly explain what each of those concepts would do. A little handholding here should go a long ways towards helping users gets their privacy requirements right.
