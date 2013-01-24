@@ -156,6 +156,8 @@ For now, the list is simply in alphabetical order.
 
    Userlinks are rather like Things, but probably shouldn't count towards anybody's quota -- that will just piss folks off.
 
+* **Veil of Privacy:** A key feature for semi-public Spaces such as [[Use Case Projects]]. See [[Veil of Privacy]] for details.
+
 * **Views:** Particularly for [[Use Case Crowdsourcing]], but generally valuable for any case where I am inheriting from an App that contains Things as well as structure. I should be able to define Views on those Things -- likely a default View as well as others.
 
    A View probably consists of a reasonably quantitative Property -- a YesNo, a Rating, something like that -- and a Filter that runs over that. Every time I look at my Space, the Filter runs on top of my queries, so I see a limited version of it. In the case of personal Views, that should be explicit, visible and changeable; in the case of a curated Crowdsourced App, it might be automatic.
