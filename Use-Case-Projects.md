@@ -26,8 +26,12 @@ The developers can easily see the current state of the votes, probably with some
 
 Votes are probably a specialized form of Link? Semantically, they are Links between a Person and a Thing. That said, it may be easiest to simply implement them as trivial object
 
+This Use Case is likely to introduce some interesting requirements in terms of access control, because it is mostly but not entirely public. We're going to want to be able to manage projects and concepts that are *not* entirely public there. So we will need to introduce the Veil of Privacy and get that right.
+
 ## Features
 
 * **Feature -- Like:** Users will be able to Like any Use Case, Feature or Story. We can easily see summaries of how many people have Liked given items. The system tracks which items each User has Liked.
 
 * **Feature -- Userlinks:** I believe there is a general concept trying to break out here, of a datatype that links Users to Things with some sort of value. Like is a special case of this. It is similar to ordinary Links (probably), but deals with the special problem that Users exist outside the Space itself.
+
+* **Feature -- Veil of Privacy:** This Space will be mainly Public, but with the ability to have Company-Private Things of pretty much every sort. This will require an easy way to mark something as public or not. It will require being able to filter a query based on the access control of the viewer. And it will require that we introduce the Veil, so that unfiltered queries automatically wind up veiled if somebody makes a mistake.
