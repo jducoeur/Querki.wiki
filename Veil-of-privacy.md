@@ -31,3 +31,12 @@ It should be easy but deliberate to open the access. If I add "-> _unveil" to my
 
 I believe that this approach provides a good balance of safety and ease of use. It takes only a moment to unveil some data that you want to show, but you do have to say so clearly.
 
+### _filterByViewer
+
+The other side of this equation is making it easy for a query to only include Things that the viewer can see.
+
+Say for example we are in [[Use Case Project Management]]. Some Stories are public; some are company-private. I want a page that displays all of the stories that *you*, the Viewer, are allowed to see. This doesn't want to be unveiled; instead, it wants to be *filtered*.
+
+The answer here would seem to be a Method that operates on Lists of Links. The _filterByViewer method takes a List of Links, and returns that list with all Things stripped out that the current viewer isn't permitted to see. The resulting Veil should, therefore, allow that user to see the results without problems.
+
+This isn't a perfect solution -- for example, it doesn't protect you from building up a Wikitext with illegal data explicitly. But that case should be Veil-blocked anyway. What this does do is make it extremely easy to build up the right data set for the current viewer, so long as you put the filter in the right places.
