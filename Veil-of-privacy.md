@@ -23,4 +23,11 @@ As part of the QL expression, you'll be able to "unveil" the data, as a simple Q
 
 ### Veiling and Unveiling
 
-This veil is technically the *intersection* of all of the access controls of the stages.
+While the simple case is just public/private, in reality a Space will often have more complex access control, where the privacy is to a specific list of people. Worse, we should think in terms of different sets of people being able to see different parts of the data.
+
+So the veil is technically the *intersection* of all of the access controls of the stages. That is, say I am including Things A, B and C in my List of results being built up. A can be seen by persons X and Y; B can be seen by Y and Z; and C can be seen by anybody (public). The total veil can only be seen by Y -- if anybody else looks at this page, they will be shown only the Veil.
+
+It should be easy but deliberate to open the access. If I add "-> _unveil" to my QL Phrase, that makes the data public. Precisely speaking, _unveil adds the *union* of the specified people to the Veil. By default, _unveil means public -- it makes the total Veil the union of the previous Veil and the public, which is everybody. In the medium term, _unveil will take as a parameter the list of people or groups for this to be unveiled to, so you can unveil only to particular people.
+
+I believe that this approach provides a good balance of safety and ease of use. It takes only a moment to unveil some data that you want to show, but you do have to say so clearly.
+
