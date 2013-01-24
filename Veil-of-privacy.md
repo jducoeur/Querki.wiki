@@ -17,7 +17,7 @@ The problem with this is QL Expressions. It is normal -- even usual -- for a Pag
 
 The point is to keep this as simple as possible, while protecting against easy accidents. It should be easy to say, "Yes, I mean to show this data from private Things" -- but you should have to do so explicitly. We need to err on the side of preventing viewers from being able to see Things they shouldn't.
 
-So we will treat access control as a taint when we are processing QL. The QLContext will build up a "veil" -- a description of who is allowed to see the data contained in the expression so far. When we finish building up the expression and get to rendering, if the viewer is not contained within the set of people allowed to see under that veil, they will instead get a simple markup expression that says that there is veiled data here.
+So we will treat access control as a taint when we are processing QL. The QLContext will build up a "veil" -- a description of who is allowed to see the data contained in the expression so far. When we finish building up the expression and get to rendering, if the viewer is not contained within the set of people allowed to see under that veil, they will instead get a simple markup expression that says that there is veiled data here. The veil will be conservative: the more data is potentially disclosed, the more restrictive the veil will get. (In a complex Space, you could easily get to the point where nobody except the Owner is allowed to see the expression.)
 
 As part of the QL expression, you'll be able to "unveil" the data, as a simple QL Stage.
 
