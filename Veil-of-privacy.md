@@ -44,3 +44,9 @@ This isn't a perfect solution -- for example, it doesn't protect you from buildi
 ### Querki Explorer
 
 QE should be smart about veiling. If I am building a Page using QE, it should look at the QL expressions contained therein, and whether their Veils match the access level of the Page itself. If the Veils are tighter than the Page, it should suggest that the expressions should either be unveiled or filtered, and should clearly explain what each of those concepts would do. A little handholding here should go a long ways towards helping users gets their privacy requirements right.
+
+### Auto-Filtering
+
+On some reflection, it seems like _filterByViewer is such a good answer for so many cases that it should probably be the default. That way, a naive Space builder will *generally* at worst wind up showing less information than they intend, rather than giving away stuff accidentally. And probably for most Apps, it's the right answer anyway.
+
+So: Property._apply() will automatically apply _filterByViewer, so only appropriate information will go into the pipeline in the first place. If you *don't* want that behaviour, you will need to call Property.unfiltered() instead; this will return *all* values of the property, and veiling will come into effect -- you will then need to also call either _unveil or _filterByViewer later in the pipeline to get unveiled results.
