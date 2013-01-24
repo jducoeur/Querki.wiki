@@ -16,6 +16,7 @@ The Querki Architecture is big and a tad complex. I'll attempt to lay out the va
 * [[QL]], the Querki Query Language.
 * The [[Database Design]] that we'll be representing all of this in.
 * [[Authentication]], and integration with outside identity systems.
+* [[Access Control]], and the [[Veil of Privacy]].
 * [[Comments and Conversations]], a subject always dear to my heart.
 
 ## Other Subjects
