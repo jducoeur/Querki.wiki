@@ -15,7 +15,7 @@ The problem with this is QL Expressions. It is normal -- even usual -- for a Pag
 
 ### High Concept
 
-The point is to keep this as simple as possible, while protecting against easy accidents. It should be easy to say, "Yes, I mean to show this data from private Things" -- but you should have to do so explicitly.
+The point is to keep this as simple as possible, while protecting against easy accidents. It should be easy to say, "Yes, I mean to show this data from private Things" -- but you should have to do so explicitly. We need to err on the side of preventing viewers from being able to see Things they shouldn't.
 
 So we will treat access control as a taint when we are processing QL. The QLContext will build up a "veil" -- a description of who is allowed to see the data contained in the expression so far. When we finish building up the expression and get to rendering, if the viewer is not contained within the set of people allowed to see under that veil, they will instead get a simple markup expression that says that there is veiled data here.
 
