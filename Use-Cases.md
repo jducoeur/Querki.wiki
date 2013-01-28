@@ -8,6 +8,8 @@ The top of this list consists of Use Cases I specifically plan to do early, eith
 
 * The [Public Project Management](Use-Case-Projects) Use Case is going to happen as early as possible: we're going to run the Querki Project *in* Querki as soon as we can.
 
+* We're going to need [[Use Case Tutorial]] earlyish for ourselves, so we might as well do it right. I've got some interesting ideas about how that should work.
+
 * I talk about the [Cookbook](Use-Case-Cookbook) Use Case a lot, mostly because it's a pretty straightforward App that most folks can easily understand, so I use it as an example. Closely related to that is the fancier [Carolingian Cooks' Guild Cookbook](Use-Case-Cooks), the collection of recipes developed by our local SCA, which adds a bunch of additional concepts particular to reconstructing historical recipes.
 
     Also closely related are a pair of others: the [Kitchen Inventory](Use-Case-Kitchen-Inventory) and [Shopping List](Use-Case-Shopping) Apps. While these are all somewhat separate, they're likely to be more powerful if they know about each other and can work together.
