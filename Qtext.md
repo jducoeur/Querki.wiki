@@ -25,3 +25,22 @@ That being the case, we will be steadily extending QText, to cover more and more
 
 We will take our inspirations from various sources, including the [extended MultiMarkdown language](http://fletcherpenney.net/multimarkdown/), which has some useful ideas in it. But we are explicitly thinking of this as a language focused on Querki's requirements, and we aren't going to worry too much about sticking to any one model.
 
+### Definition Lists
+
+Ordinary Markdown defines syntax for numbered and unnumbered lists, but ignores definition lists. This is unfortunate from our POV, since definition lists are very common in some Querki apps. Indeed, we use them as the default when showing a Thing that has no Display Text.
+
+Ideally, we would like to use MultiMarkdown's syntax for definition lists:
+
+`Fruit
+: Apple
+Color
+: Red`
+
+However, that will require more surgery to the Actuarius engine that we are using to write QText than I'm prepared for quite yet. So we will instead use a slightly clunkier but easier (and relatively safe) syntax to begin with:
+
+`: Fruit : Apple
+: Color : Red`
+
+Note that the spaces around the colons are mandatory -- that is why this syntax is pretty safe. (Since a space or newline before a colon is unusual in real text.)
+
+My current theory is that this syntax is adequate, if not ideal -- a working option until we have a bit more programming time.
