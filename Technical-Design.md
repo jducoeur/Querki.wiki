@@ -12,7 +12,7 @@ The Querki Architecture is big and a tad complex. I'll attempt to lay out the va
 * [[Types and Collections]] -- the sorts of values you can put in a Property.
 * [[Object IDs and Namespaces]].
 * [[Apps and Inheritance]].
-* The [[Wikitext]] language that users will be writing their text in.
+* The [[QText]] wiki language that users will be writing their text in.
 * [[QL]], the Querki Query Language.
 * The [[Database Design]] that we'll be representing all of this in.
 * [[Authentication]], and integration with outside identity systems.
