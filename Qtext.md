@@ -62,3 +62,17 @@ Note that the class-name is not allowed to have any spaces in it. This will beco
     <div class="class-name">
     ... div contents to here ...
     </div>
+
+Similarly, to declare a span with a class, it looks like this:
+
+    blah blah {{ class-name : other stuff, that is styled }} blah blah
+
+which turns into:
+
+    blah blah <span class="class-name"> other stuff, that is styled </span> blah blah
+
+Note that the spaces around the colon in this syntax are optional, and a space after it will be copied into the resulting HTML.
+
+The key difference in these syntaxes is whether there is anything on this line *after* the colon. If not, it becomes a div; if there is, it becomes a span.
+
+The span version of this syntax must be contained within the paragraph block; don't try to use it beyond those confines. It is intended for small chunks of code.
