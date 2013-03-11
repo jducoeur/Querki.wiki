@@ -44,3 +44,21 @@ However, that will require more surgery to the Actuarius engine that we are usin
 Note that the spaces around the colons are mandatory -- that is why this syntax is pretty safe. (Since a space or newline before a colon is unusual in real text.)
 
 My current theory is that this syntax is adequate, if not ideal -- a working option until we have a bit more programming time.
+
+### Classes and Styles
+
+While HTML is largely forbidden in Querki for now, CSS is generally allowed. Indeed, the initial working theory is that most fancy display should be handled using CSS, since modern CSS is extremely powerful as a layout tool.
+
+That being the case, though, it becomes deathly critical that you can declare *classes* for span and divs. That is, you should be able to surround any text or block with a class declaration, which can then be used in the CSS to describe how to style it.
+
+The syntax for declaring a style in QText will be pretty similar between divs and spans. To declare a div with a style, it should look like this:
+
+    {{ class-name :
+    ... div contents go here ...
+    }}
+
+Note that the class-name is not allowed to have any spaces in it. This will become the following HTML block:
+
+    <div class="class-name">
+    ... div contents to here ...
+    </div>
