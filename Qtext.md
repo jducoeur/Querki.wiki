@@ -38,8 +38,8 @@ Color
 
 However, that will require more surgery to the Actuarius engine that we are using to write QText than I'm prepared for quite yet. So we will instead use a slightly clunkier but easier (and relatively safe) syntax to begin with:
 
-`: Fruit : Apple
-    : Color : Red`
+    : Fruit : Apple
+    : Color : Red
 
 Note that the spaces around the colons are mandatory -- that is why this syntax is pretty safe. (Since a space or newline before a colon is unusual in real text.)
 
