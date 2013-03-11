@@ -31,10 +31,10 @@ Ordinary Markdown defines syntax for numbered and unnumbered lists, but ignores 
 
 Ideally, we would like to use MultiMarkdown's syntax for definition lists:
 
-`Fruit
+    Fruit
     : Apple
-Color
-    : Red`
+    Color
+    : Red
 
 However, that will require more surgery to the Actuarius engine that we are using to write QText than I'm prepared for quite yet. So we will instead use a slightly clunkier but easier (and relatively safe) syntax to begin with:
 
