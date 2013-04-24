@@ -55,3 +55,5 @@ The top of this list consists of Use Cases I specifically plan to do early, eith
 * And along those lines, we will also eventually wind up ready for [[Use Case Document Collaboration]]. This is a down-the-road Use Case, but is likely to be essential if we ever choose to move into the enterprise.
 
 * The [[Use Case Asset Management]] is potentially big and dangerous, but very powerful.
+
+* The [[Use Case Vignette]] is a generalization of my concept of "character archetypes" from LARPing -- a simple tool for personal or crowdsourced idea management for stories.
