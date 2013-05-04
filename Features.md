@@ -62,6 +62,8 @@ For now, the list is simply in alphabetical order.
 
    You should be able to display a set of Things on Google Maps, based on their Locations -- "show me all of the Sites in the following area".
 
+   Internally, the most important operator for Geocoding is the Near() method. I should be able to take a geocode or a Thing with a Location property, and say "what in this Space is Near this Location?". This will return a list of Things that are near here, sorted by distance. You should probably be able to restrict the query to a specific Model, and limit the distance away to look.
+
 * **Giving:** This is from the [[Use Case Restaurant List]]. A friend with an instance of App A can give me an object from it. I receive this as a notification with a pointer to the object, and an optional comment from the friend. If I don't have App A yet, I get offered to install it; if I do, I can accept or reject the offered Thing. 
 
    Thought of this way, it's vaguely similar to some of the current social games, done in a more useful way. It is a *great* way for an App to go viral. And while the Restaurant List is the initial Use Case, it could potentially apply to almost any public App. (Indeed, it makes it much more useful for me to lift a Space into an App, even if it's just for me and friends.) Any App's Models could be automatically shareable, so any App is automatically somewhat social. That's delightful.
