@@ -19,3 +19,6 @@ And things get *really* interesting if we can provide serious integration with t
 
 This one's a fairly serious killer app. It would take a while for the network effects to kick in, but it can start with simply users filling in the information by hand. And once there is critical mass, it starts to become *really* useful for stores to integrate with it.
 
+### Features
+
+* **Querki Panel** -- the one bit of new technology that this would need to really *sing*: a panel that can slide in over a cooperating web page, showing a specific Querki page or form, to make it easy for users to add new stuff.
