@@ -116,6 +116,10 @@ For now, the list is simply in alphabetical order.
 
    The initial use for Preferences is the Complexity Feature. But we should write the mechanism in a general way, so that Querki and its Apps can easily define user-settable preferences.
 
+* **Querki Panel:** Motivated by [[Use Case Wish List]], this is actually an *external* feature. It is a piece of Javascript that other sites can use (by adding a small button with parameters) that slides a narrow Querki window over the other site. The site specifies an App, Thing and other parameters that lets Querki display a page or form, with fields pre-populated by the site. This way, external sites can easily work with Querki to make information available, and to pass info into Querki quickly and easily, so long as the user agrees.
+
+   Security is a potential issue here, so it needs to be handled carefully. But done right, this is hugely powerful as an integration point.
+
 * **Ratings:** Many Apps have a concept of wanting to be able to "rate" something, so we may as well build that as an easy-to-use common Type. A Rating is 1-5 stars, as you see in many online applications.
 
 * **RSS:** The RSS Feature is likely encapsulated by the [[Use Case Whats New]] Mixin. Any App or Space that mixes What's New in, automatically defines an RSS feed by doing so. We might eventually make this fancy enough to define *multiple* RSS feeds from a single Space (by having multiple properties that define multiple display templates), but first things first.
