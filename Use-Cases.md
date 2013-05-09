@@ -50,6 +50,8 @@ The top of this list consists of Use Cases I specifically plan to do early, eith
 
 * I've long pondered the notion of using Querki for a Contacts List, but rejected it because that market is so saturated. But Kate points out that Querki would allow you to add all sorts of nice custom fields and flags to a contact list -- for example, we'd want to distinguish SCA people from family from other scenes, include various names for different contexts, and so on. Also, she suggests [[Use Case Christmas List]] -- using Querki to write a holiday card/letter, sent via email. Not only do most systems not make that easy, Querki would make it simple to generate a base letter with variant sections for different groups of contacts -- different things for family, SCA, and so on. So basically, Querki would allow a much more powerful and nuanced contact list, if we could integrate it well with other things.
 
+* A simple but potentially very powerful idea is [[Use Case Wish List]] -- a generalized wish list of things for friends and family to consider as presents. What makes it powerful is the potential integration with small merchants.
+
 * While it's not a central Use Case, we're eventually going to have all the necessary elements for free-form chat -- essentially, we're going to wind up with [[Use Case CommYou]]. We shouldn't let that tail wag the dog, but there's no reason not to pursue this once we're ready for it.
 
 * And along those lines, we will also eventually wind up ready for [[Use Case Document Collaboration]]. This is a down-the-road Use Case, but is likely to be essential if we ever choose to move into the enterprise.
