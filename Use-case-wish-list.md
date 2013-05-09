@@ -19,6 +19,10 @@ And things get *really* interesting if we can provide serious integration with t
 
 This one's a fairly serious killer app. It would take a while for the network effects to kick in, but it can start with simply users filling in the information by hand. And once there is critical mass, it starts to become *really* useful for stores to integrate with it.
 
+Another idea is Dependencies. Kate suggests that, say, if she puts a cross-stitch pattern onto her Wish List, she really wants the cloth and the stitches for that pattern to *also* go onto the Wish List, more or less automatically. But she should be able to easily remove any of those dependent items that she doesn't want or need, simply by unchecking them. And those dependent items should only show up in the context of the main purchase -- they shouldn't be shown separately until and unless the pattern itself gets purchased.
+
+Another idea: cross-population. For example, the Craft Gallery App should have an easy Wish List button on each pattern. If you press that button, and you have Wish List set up, it auto-populates that pattern into your Wish List. Doing this in a general way is *not* easy, but it's potentially very powerful, especially because it leads into the notion of Apps as Services, which other Apps can talk to.
+
 ### Features
 
 * **Querki Panel** -- the one bit of new technology that this would need to really *sing*: a panel that can slide in over a cooperating web page, showing a specific Querki page or form, to make it easy for users to add new stuff.
