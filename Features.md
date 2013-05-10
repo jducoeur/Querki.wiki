@@ -124,6 +124,8 @@ For now, the list is simply in alphabetical order.
 
 * **RSS:** The RSS Feature is likely encapsulated by the [[Use Case Whats New]] Mixin. Any App or Space that mixes What's New in, automatically defines an RSS feed by doing so. We might eventually make this fancy enough to define *multiple* RSS feeds from a single Space (by having multiple properties that define multiple display templates), but first things first.
 
+* **Scriptlets:** Inspired by the [[Use Case Cookbook]], but likely very broadly applicable: Apps should be able to define scriptlet buttons/bookmarks. As a user of the App, with my own Space, I can choose to install the scriptlet. When I'm on a page and I press the button, the basic elements of the page get fed to the scriptlet as parameters. Most often, I expect this to be used to populate new entries, but I could also see, eg, looking up info about this page.
+
 * **Sets:** In other words, instead of only having ordered Lists, we should also have a Set Collection Type. It looks like they're a bit of an edge case -- Lists are more useful most of the time -- but Sets are proper for cases where we want to combine potentially-overlapping groups. See [[Use Case SCA Packing List]] for a good, simple motivating example where we clearly want Sets instead of Lists.
 
 * **Sort Order:** Needed for the [[Use Case Blog]], we need a QL function to sort a List by a specified Property.
