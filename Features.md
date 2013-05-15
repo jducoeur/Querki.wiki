@@ -42,6 +42,12 @@ For now, the list is simply in alphabetical order.
 
 * **Email:** This is a powerful and dangerous feature, which will need to be strictly limited to paid members, but is so useful that it must be provided. I can define an email template and a list of Person objects (each of whom has an email address); as an action, I can send that email to those Persons. There must be limits to how much you can do this without getting responses. This is closely related to the Authentication by Email Invite feature.
 
+* **Embedded External Pages:** This is motivated by the [[Use Case Period Games Page]]. Basically, if we have a Space that is largely a list of external links, we want to be able to display those links inside of an iframed Querki shell, so that Querki can easily be used to discuss the external page.
+
+   The external URL should be *extremely* obvious, and it should be simple to copy that URL, and to navigate to the un-framed page. Let's play nice with the people we are linking to. And we'll need to be careful about any potential legal issues here.
+
+   Are there any security issues involved here? There aren't any obvious ones, but pay attention for, eg, any cookie-theft risks or anything like that.
+
 * **Export:** Not required by any Use Case, but likely to be demanded by users -- as a user, I should be able to Export the contents of any Space of mine, quickly and easily. This will help give people confidence that they own their data, which should in turn help drive acceptance of Querki.
 
    Export is almost trivially easy, provided that we do the exporting in JSON format. Folks are likely to be fine with that, and since it is the native internal format, it should be a matter of hours to implement the feature.
