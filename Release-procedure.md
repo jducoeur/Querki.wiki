@@ -1,4 +1,4 @@
-This page is for notes about how to manage a release of Querki. As of this writing, I'm about to start releasing frequently, so it's time to get disciplined about it.
+This page is for notes about how to manage a release of Querki. As of this writing, I'm about to start releasing frequently, so it's time to get disciplined about it. (And stop having to remind myself how to do it each time.)
 
 In order, the steps for release are:
 
@@ -7,8 +7,12 @@ In order, the steps for release are:
 * TODO: we will need a mechanism to deal with Space database upgrades.
 * Check everything in.
 * Log into the Querki prototype gateway, and thence into the application server.
-* Go to /apps/querki/Querki/querki.
 * TODO: a lot of the below is manual, and will be replaced with scripts soon.
+* Go to /apps/querki/Querki/querki.
 * Get the process id from RUNNING_PID, and kill that to shut Querki down.
-* Make sure that the application config file is up to date: since this does not get checked in, any changes must be manually applied.
-* Once the new version is up and running, immediately go to it in the browser and apply the Play Evolutions, if there are any.
+* Go to /apps/querki/Querki.
+* git pull to update the code.
+* Make sure that the application config file is up to date: since this does not get checked in, any changes must be manually applied. *SAVE THE PREVIOUS VERSION*.
+* From /apps/querki/Querki/querki, do "play clean compile stage".
+* If there have been any evolutions for the database, *apply them manually*. (As of this writing, the app doesn't have some of the permissions often needed, so evolutions have been disabled on the production system.)
+* Do "target/stage &".
