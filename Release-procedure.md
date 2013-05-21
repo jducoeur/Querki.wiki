@@ -2,3 +2,8 @@ This page is for notes about how to manage a release of Querki. As of this writi
 
 In order, the steps for release are:
 
+* Run all automated tests.
+* In Build.scala, update the appVersion. For now, while things are moving quickly and we are usually adding significant features, you will usually update the MINOR number.
+* TODO: we will need a mechanism to deal with Space database upgrades.
+
+* Once the new version is up and running, immediately go to it in the browser and apply the Play Evolutions, if there are any.
