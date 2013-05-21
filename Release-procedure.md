@@ -7,5 +7,8 @@ In order, the steps for release are:
 * TODO: we will need a mechanism to deal with Space database upgrades.
 * Check everything in.
 * Log into the Querki prototype gateway, and thence into the application server.
+* Go to /apps/querki/Querki/querki.
+* TODO: a lot of the below is manual, and will be replaced with scripts soon.
+* Get the process id from RUNNING_PID, and kill that to shut Querki down.
 * Make sure that the application config file is up to date: since this does not get checked in, any changes must be manually applied.
 * Once the new version is up and running, immediately go to it in the browser and apply the Play Evolutions, if there are any.
