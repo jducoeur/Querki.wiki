@@ -21,6 +21,7 @@ The Querki Architecture is big and a tad complex. I'll attempt to lay out the va
 
 ## Other Subjects
 
+* The [[Release Procedure]].
 * We will need some ongoing discussion about [[Mobile]] use of Querki.
 * [[Import and Export]].
 * [[Open Source Credits]].
