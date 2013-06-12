@@ -8,3 +8,5 @@ This project is possible only due to a vast number of OSS projects, from many pe
 * sbt, the Scala Build Tool.
 * [Twitter Bootstrap](http://twitter.github.com/bootstrap/)
 * git and GitHub.
+* Actuarius.
+* [Manifest](https://github.com/jstayton/jquery-manifest/blob/master/README.md) and [MarcoPolo](https://github.com/jstayton/jquery-marcopolo)
