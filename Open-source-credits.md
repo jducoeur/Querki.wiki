@@ -11,3 +11,4 @@ This project is possible only due to a vast number of OSS projects, from many pe
 * Actuarius.
 * jQuery and jQuery UI.
 * [Manifest](https://github.com/jstayton/jquery-manifest/blob/master/README.md) and [MarcoPolo](https://github.com/jstayton/jquery-marcopolo)
+* [Autosize](http://www.jacklmoore.com/autosize/)
