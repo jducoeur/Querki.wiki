@@ -13,3 +13,4 @@ This project is possible only due to a vast number of OSS projects, from many pe
 * [Manifest](https://github.com/jstayton/jquery-manifest/blob/master/README.md) and [MarcoPolo](https://github.com/jstayton/jquery-marcopolo)
 * [Autosize](http://www.jacklmoore.com/autosize/)
 * [Underscore](http://underscorejs.org/)
+* As part of Bootstrap, we make use of [Glyphicon](http://glyphicons.com/) Halflings. This is a lovely little icon set, and is notionally free with Bootstrap; that said, it's inexpensive, so we bought a Pro license and recommend it to others.
