@@ -8,6 +8,6 @@ I believe this would be a Mixin -- it's a feature of a Space or App, not the ent
 
 This is probably a good earlyish test of Mixins. It doesn't sound too hard to implement, and provides excellent bang for the buck.
 
-Timeline.js apparently has a JSON interface, which is presumably how we should work with it. Be smart about this, and use it as an excuse to expose a more general Querki JSON interface. (Which is likely extremely useful in its own right, and likely pretty easy.)
+Timeline.js apparently has a JSON interface, which is presumably how we should work with it. Be smart about this, and use it as an excuse to expose a more general Querki JSON interface. (Which is likely extremely useful in its own right, and likely pretty easy.) The Timeline documentation can be found [here](https://github.com/VeriteCo/TimelineJS) -- it looks fairly easy for us to implement.
 
 There are probably some security defaults to think about here. Typically, the Timeline is going to want to be Public-Read, but the underlying data isn't. Do we want the Mixin to offer to set the security defaults? Is this even remotely a good idea, that Mixins could do that? Think about it.
