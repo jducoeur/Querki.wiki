@@ -61,7 +61,7 @@ That said, there are some principles that I want to stick to, and the most impor
 
 The trick here, of course, is that online advertising is *strongly* based on contextual information. You can't get any real money from placing completely random advertisements -- the game is all about knowing the page's contents. (And they prefer knowing who is looking at that page.) The implication is that we cannot in good conscience put advertisements on non-Public pages.
 
-Along with that, I would really like to provide an "out" from the advertising game. Google and Facebook have encouraged people to just give in and put up with ads as a fact of life, but I find that annoying at best.
+Along with that, I would really like to provide an "out" from the advertising game. Google and Facebook have encouraged people to just give in and put up with ads as a fact of life, but I find that annoying at best. I often wish I could just pay a bit and make the ads go away; some services offer that, but sadly too few.
 
 So the current plan is:
 
