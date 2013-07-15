@@ -27,6 +27,8 @@ So far, these are less about "what" and more about "how much". The service costs
 
 So this area is mainly about quotas. The most important quota is simply how many Things you have -- since Things are in-memory (for the time being) while you are active in your Space, that's not a trivial cost. We'll be trying to set quotas for Free vs. Standard at a reasonable level to distinguish between relatively casual vs. more serious users. Even Free memberships will probably include at least a few thousand Things. For Standard memberships, I'm currently planning for a quota of at least 50k Things; if we can afford it, that will go higher.
 
+(Important note: the quota for Free users is currently pretty ambiguous, and will depend on how effective advertising is there. See below for more discussion of advertising and Querki.)
+
 The other quota I am concerned about is attachments, primarily photos. We're not going to be architected as a file-sharing service; for the time being, we may offload the attachments to a third-party service such as Amazon. That will cost us real money -- not a fortune, but not a trivial amount either. So there will probably be different quotas for Free vs. Paid users of how much photo storage you can have.
 
 ### Features that are Limited Resources
