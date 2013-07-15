@@ -44,3 +44,34 @@ Closely related to the limited-resources problems are some sorts of abuse proble
 Mind, Querki is *not* intended as a serious email platform. Email is intended as a mechanism to invite members of an existing community to join a Space, and to communicate with that community; so far, there are no other uses envisioned for it. Large-scale blasts of email will not only be forbidden, they will be prevented by quota: the number of emails that even paid users can send will be modest -- in the hundreds or possibly the low thousands, with frequency monitored and throttled.
 
 That said, even modest numbers of emails will be horribly abused if that's possible. So once again, we will resort to economics and quotas: free users will only be allowed to send a *very* small number of emails, likely on the order of ten on any given day. Paid users will be allowed more, but the general objective is, frankly, to make it uneconomic to use Querki for spam. By and large, the spammers are coolly rational, so the issue isn't to make spam *impossible* through Querki; rather, we need to make it slow and expensive enough that the spammers will go elsewhere.
+
+### Features that Prevent Us From Making Money Honestly By Advertising
+
+Here's the complicated one.
+
+While Querki would *prefer* to make its money from paid memberships, we need to be realistic: at *best*, maybe 5% of the target market will actually do that. Folks on the Internet are used to getting things for "free", and either don't understand or don't care about the privacy implications of how advertising works online. Much though I might wish otherwise, those are the facts on the ground, and it's not worth trying to deny them. 
+
+That implies that we *will* eventually be selling advertising space on Querki pages. I'm hoping to keep that to a minimum -- frankly, I have found that a small number of well-targeted ads are far more effective than scads of them -- but it's going to happen, and we need to be thinking about it.
+
+That said, there are some principles that I want to stick to, and the most important is that Private Means Private. If I declare a Thing or a Space to be Private, then it should *be* Private -- it shouldn't be subject to secretly having my information resold or data-mined or anything like that.
+
+(There will be limits to privacy, of course: for example, if Querki is presented with a properly-executed court warrant, we will comply with it. I'm not talking about that sort of outside-our-control problem. The point here is that Querki should not be *profiting* from exposing user's private data.)
+
+The trick here, of course, is that online advertising is *strongly* based on contextual information. You can't get any real money from placing completely random advertisements -- the game is all about knowing the page's contents. (And they prefer knowing who is looking at that page.) The implication is that we cannot in good conscience put advertisements on non-Public pages.
+
+Along with that, I would really like to provide an "out" from the advertising game. Google and Facebook have encouraged people to just give in and put up with ads as a fact of life, but I find that annoying at best.
+
+So the current plan is:
+
+* Paid users will not see advertisements, and their information will not be resold. This also implies that other users will not see advertisements on their pages -- basically, if you are a paid user, your Spaces become ad-free zones. There might be opt-in exceptions to this, but only likely if we have, eg, the ability to voluntarily have ads on your pages and you get a cut of the revenue.
+* Free members *will* see some advertisements -- but only on Public pages.
+* As a consequence of this, Free users will have a quota on how many Private pages they can have. I don't know what that quota will be, but it won't be huge.
+
+Again, this fits in with the general plan, that Free membership is intended for more "casual" users of Querki, with more-serious users encouraged to get a Standard membership. People who are just using Querki to keep their CD collection organized likely don't care so much, but people who have a lot of Spaces -- especially those who *care* more deeply about the information in those Spaces -- will likely be more willing to pay a modest amount to do it well.
+
+There are some corollaries here:
+
+* We will need a way to give gift memberships.
+* The Private-Thing quota probably must be assessed when adding new Things to your Spaces. Private Things should never become Public unless specifically requested. (There will be potential abuses where people buy a one-year membership, create lots of Private Things, and then let them just sit there. I expect that to be rare, and I'm not concerned about it.)
+
+I expect to get some pushback on this point, especially from people who believe that online services should *never* have advertising. But I believe it's an appropriate compromise, recognizing the reality of the modern Internet and the desire to run a profitable company, while making it reasonably easy and affordable to opt out of the advertising game.
