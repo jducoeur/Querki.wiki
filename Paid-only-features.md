@@ -53,7 +53,7 @@ Here's the complicated one.
 
 While Querki would *prefer* to make its money from paid memberships, we need to be realistic: at *best*, maybe 5% of the target market will actually do that. Folks on the Internet are used to getting things for "free", and either don't understand or don't care about the privacy implications of how advertising works online. Much though I might wish otherwise, those are the facts on the ground, and it's not worth trying to deny them. 
 
-That implies that we *will* eventually be selling advertising space on Querki pages. I'm hoping to keep that to a minimum -- frankly, I have found that a small number of well-targeted ads are far more effective than scads of them -- but it's going to happen, and we need to be thinking about it.
+That implies that we *will* eventually be selling advertising space on Querki pages. I'm hoping to keep that to a minimum -- frankly, I have found that a small number of well-targeted ads are far more effective than scads of them -- but it's likely to happen, and we need to be thinking about it.
 
 That said, there are some principles that I want to stick to, and the most important is that Private Means Private. If I declare a Thing or a Space to be Private, then it should *be* Private -- it shouldn't be subject to secretly having my information resold or data-mined or anything like that.
 
