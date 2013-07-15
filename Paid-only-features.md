@@ -74,6 +74,6 @@ Again, this fits in with the general plan, that Free membership is intended for 
 There are some corollaries here:
 
 * We will need a way to give gift memberships.
-* The Private-Thing quota probably must be assessed when adding new Things to your Spaces. Private Things should never become Public unless specifically requested. (There will be potential abuses where people buy a one-year membership, create lots of Private Things, and then let them just sit there. I expect that to be rare, and I'm not concerned about it.)
+* The Private-Thing quota probably must be assessed when adding new Things to your Spaces. Private Things should never become Public unless specifically requested, so if my paid membership lapses, that doesn't affect my existing Things. (There will be potential abuses where people buy a one-year membership, create lots of Private Things, and then let them just sit there. I expect that to be rare, and I'm not concerned about it.)
 
 I expect to get some pushback on this point, especially from people who believe that online services should *never* have advertising. But I believe it's an appropriate compromise, recognizing the reality of the modern Internet and the desire to run a profitable company, while making it reasonably easy and affordable to opt out of the advertising game.
