@@ -14,3 +14,4 @@ This project is possible only due to a vast number of OSS projects, from many pe
 * [Autosize](http://www.jacklmoore.com/autosize/)
 * [Underscore](http://underscorejs.org/)
 * As part of Bootstrap, we make use of [Glyphicon](http://glyphicons.com/) Halflings. This is a lovely little icon set, and is notionally free with Bootstrap; that said, it's inexpensive, so we bought a Pro license and recommend it to others.
+* For managing dates and times, we use [Joda-time](http://joda-time.sourceforge.net/index.html), the de facto standard for the JVM world, wrapped by [nscala-time](https://github.com/nscala-time/nscala-time) to make it work better in Scala.
