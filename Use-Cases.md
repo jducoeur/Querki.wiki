@@ -63,3 +63,5 @@ The top of this list consists of Use Cases I specifically plan to do early, eith
 * The [[Use Case Asset Management]] is potentially big and dangerous, but very powerful.
 
 * The [[Use Case Vignette]] is a generalization of my concept of "character archetypes" from LARPing -- a simple tool for personal or crowdsourced idea management for stories.
+
+* Small business and fundraising management currently uses Salesforce, but might work better on Querki in many cases. See [this article](http://elementarydevelopment.com/2013/08/19/an-interesting-take-on-salesforce/#!) for inspiration.
