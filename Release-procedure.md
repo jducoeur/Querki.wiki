@@ -13,4 +13,5 @@ In order, the steps for release are:
 * **If config has changed**: Make sure that the application config file is up to date: since this does not get checked in, any changes must be manually applied. *SAVE THE PREVIOUS VERSION*.
 * Do "play clean compile stage".
 * **If there have been any evolutions for the database:** *apply them manually*. (As of this writing, the app doesn't have some of the permissions often needed, so evolutions have been disabled on the production system.)
-* Do "target/start | tee logs/log.MM.DD.txt &".
+* "mv target current", so that the running system is separate from the next one we build.
+* Do "current/start | tee logs/log.MM.DD.txt &".
