@@ -1,5 +1,7 @@
 ## Open Source Projects used by Querki
 
+**This page is deprecated; see [the page in Querki itself](http://www.querki.net/u/systemUser/documentation/Credits-for-3rd-Party-Components) for a current list**.
+
 This project is possible only due to a vast number of OSS projects, from many people and companies. These include:
 
 * The Scala language.
