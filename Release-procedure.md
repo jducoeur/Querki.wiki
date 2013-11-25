@@ -12,5 +12,5 @@ In order, the steps for release are:
 * Do "play clean compile stage". (Or just "play compile stage", if we are confident that this change is very low impact.)
 * **If there have been any evolutions for the database:** *apply them manually*. (As of this writing, the app doesn't have some of the permissions often needed, so evolutions have been disabled on the production system.)
 * Get the process id from RUNNING_PID, and kill that to shut Querki down.
-* "mv current old"; "mv target current", so that the running system is separate from the next one we build.
+* "mv current old/MM.DD"; "mv target current", so that the running system is separate from the next one we build.
 * Do "current/start | tee logs/log.MM.DD.txt &".
