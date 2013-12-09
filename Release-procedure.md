@@ -11,6 +11,6 @@ In order, the steps for release are:
 * **If config has changed**: Make sure that the application config file is up to date: since this does not get checked in, any changes must be manually applied. *SAVE THE PREVIOUS VERSION*.
 * Do "play clean compile stage". (Or just "play compile stage", if we are confident that this change is very low impact.)
 * **If there have been any evolutions for the database:** *apply them manually*. (As of this writing, the app doesn't have some of the permissions often needed, so evolutions have been disabled on the production system.)
-* Get the process id from RUNNING_PID, and kill that to shut Querki down.
+* /etc/init.d/querki stop (PREVIOUSLY: Get the process id from RUNNING_PID, and kill that to shut Querki down.)
 * "mv current old/MM.DD"; "mv target current", so that the running system is separate from the next one we build.
-* Do "current/start | tee logs/log.MM.DD.txt &".
+* /etc/init.d/querki start (PREVIOUSLY: Do "current/start | tee logs/log.MM.DD.txt &".)
