@@ -13,4 +13,4 @@ In order, the steps for release are:
 * **If there have been any evolutions for the database:** *apply them manually*. (As of this writing, the app doesn't have some of the permissions often needed, so evolutions have been disabled on the production system.)
 * "/etc/init.d/querki stop" (PREVIOUSLY: Get the process id from RUNNING_PID, and kill that to shut Querki down.)
 * "mv current old/MM.DD"; "mv target current", so that the running system is separate from the next one we build.
-* "/etc/init.d/querki start" (PREVIOUSLY: Do "current/start | tee logs/log.MM.DD.txt &".)
+* "/etc/init.d/querki start" (PREVIOUSLY: Do "current/start | tee logs/log.MM.DD.txt &".) (In Activator: do "current/universal/stage/bin/querki | tee logs/log.MM.DD.txt &")
