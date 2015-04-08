@@ -5,7 +5,7 @@ In order, the steps for release are:
 * Run all automated tests.
 * In Build.scala, update the appVersion. For now, while things are moving quickly and we are usually adding significant features, you will usually update the MINOR number.
 * Check everything in.
-* If this is more than a bugfix release, add a Tag in GitHub.
+* If this is more than a minor release, add a Tag in GitHub.
 * Log into the Querki prototype gateway, and thence into the application server.
 * "goq" -- go to /apps/querki/Querki/querki.
 * git pull to update the code.
