@@ -6,12 +6,20 @@ In order, the steps for release are:
 * In Build.scala, update the appVersion. For now, while things are moving quickly and we are usually adding significant features, you will usually update the MINOR number.
 * Check everything in.
 * If this is more than a point release, add a Tag in GitHub.
-* Log into the Querki prototype gateway, and thence into the application server.
-* "goq" -- go to /apps/querki/Querki/querki.
+* Make sure the Production Build machine is running.
+* Connect to the Production VPN, and log into the Production Build machine.
+* `goq` -- go to /apps/querki/Querki/querki.
 * git pull to update the code.
-* **If config has changed**: Make sure that the application config file is up to date: since this does not get checked in, any changes must be manually applied. *SAVE THE PREVIOUS VERSION*.
-* Do "buildquerki", which is "activator clean compile stage" plus some flags to up the JVM's memory usage a little. (Or just "activator compile stage", if we are confident that this change is very low impact.)
+* **If config has changed**: Make sure that the application config file (scalajvm/conf/application.conf) is up to date: since this does not get checked in, any changes must be manually applied. *SAVE THE PREVIOUS VERSION*.
 * **If there have been any evolutions for the database:** *apply them manually*. (As of this writing, the app doesn't have some of the permissions often needed, so evolutions have been disabled on the production system.)
-* "/etc/init.d/querki stop" (PREVIOUSLY: Get the process id from RUNNING_PID, and kill that to shut Querki down.)
-* "mv current old/MM.DD"; "mv scalajvm/target current", so that the running system is separate from the next one we build.
-* "/etc/init.d/querki start" (PREVIOUSLY: Do "current/start | tee logs/log.MM.DD.txt &".) (In Activator: do "current/universal/stage/bin/querki | tee logs/log.MM.DD.txt &")
+* `act` to start Activator.
+* `conduct info` to see the state of things. If there is an old not-running build, `conduct unload ID` it.
+* Maybe `clean`, then `compile`.
+* `bundle:dist` to build the ConductR bundle.
+* `conduct load TAB` to load the newly-built bundle to the cluster.
+* `conduct info` until the new bundle has been distributed to *all* nodes.
+* `conduct stop ID` on the currently-running Querki.
+* `conduct info` until all the instances have stopped. If you get errors, don't worry about them right now; they're sadly common.
+* `conduct run ID --scale 3` on the new version.
+* `conduct info` until all the instances have started. Pay attention to the details, and make sure that all instances actually start. If not, stop them and restart. (Sadly, this has occasionally proved necessary.)
+* Sanity-test to make sure things are running.
