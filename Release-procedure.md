@@ -23,3 +23,4 @@ In order, the steps for release are:
 * `conduct run ID --scale 3` on the new version.
 * `conduct info` until all the instances have started. Pay attention to the details, and make sure that all instances actually start. If not, stop them and restart. (Sadly, this has occasionally proved necessary.)
 * Sanity-test to make sure things are running.
+* Shut down the build machine.
