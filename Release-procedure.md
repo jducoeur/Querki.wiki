@@ -5,7 +5,7 @@ In order, the steps for release are:
 * Run all automated tests. (Both utst and ftst.)
 * In Build.scala, update the appVersion. For now, while things are moving quickly and we are usually adding significant features, you will usually update the MINOR number.
 * Check everything in.
-* If this is more than a point release, add a Tag in GitHub.
+* Add a Tag in GitHub.
 * Make sure the Production Build machine is running.
 * Connect to the Production VPN, and log into the Production Build machine.
 * `goq` -- go to /apps/querki/Querki/querki.
@@ -17,10 +17,9 @@ In order, the steps for release are:
 * Maybe `clean`, then `compile`.
 * `bundle:dist` to build the ConductR bundle.
 * `conduct load TAB` to load the newly-built bundle to the cluster.
-* `conduct info` until the new bundle has been distributed to *all* nodes.
-* `conduct stop ID` on the currently-running Querki.
-* `conduct info` until all the instances have stopped. If you get errors, don't worry about them right now; they're sadly common.
-* `conduct run ID --scale 3` on the new version.
-* `conduct info` until all the instances have started. Pay attention to the details, and make sure that all instances actually start. If not, stop them and restart. (Sadly, this has occasionally proved necessary.)
+* `conduct info` to make sure it is loaded to all machines.
+* `conduct stop ID` on the currently-running Querki. Pay attention to the messages, to make sure that it goes to scale 0.
+* `conduct run ID --scale 3` on the new version. Pay attention and make sure it goes to scale 3.
+* `conduct info` to make sure it has started on all 3 machines.
 * Sanity-test to make sure things are running.
 * Shut down the build machine.
