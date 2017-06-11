@@ -23,3 +23,4 @@ In order, the steps for release are:
 * `conduct info` to make sure it has started on all 3 machines.
 * Sanity-test to make sure things are running.
 * Shut down the build machine.
+* Post on Querki News.
