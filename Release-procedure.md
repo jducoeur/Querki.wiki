@@ -3,7 +3,7 @@ This page is for notes about how to manage a release of Querki. As of this writi
 In order, the steps for release are:
 
 * Run all automated tests. (Both utst and ftst.)
-* In Build.scala, update the appVersion. For now, while things are moving quickly and we are usually adding significant features, you will usually update the MINOR number.
+* In build.sbt, update the appVersion. For now, while things are moving quickly and we are usually adding significant features, you will usually update the MINOR number.
 * Check everything in.
 * Add a Tag in GitHub.
 * Make sure the Production Build machine is running.
