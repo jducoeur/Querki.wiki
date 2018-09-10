@@ -24,4 +24,4 @@ In order, the steps for release are:
 * Sanity-test to make sure things are running.
 * Shut down the build machine.
 * Post on Querki News.
-* Link to the Querki News article on the Querki FB page.
+* Link to the Querki News article on the Querki FB page. (Except for patch releases, which aren't worth spamming the user base over.)
