@@ -5,7 +5,8 @@ In order, the steps for release are:
 * Run all automated tests. (Both utst and ftst.)
 * In build.sbt, update the appVersion. For now, while things are moving quickly and we are usually adding significant features, you will usually update the MINOR number.
 * Check everything in.
-* Add a Tag in GitHub.
+* If working in a branch, open and merge a PR.
+* Cut a Release in GitHub.
 * Make sure the Production Build machine is running.
 * Connect to the Production VPN, and log into the Production Build machine.
 * `goq` -- go to /apps/querki/Querki/querki.
