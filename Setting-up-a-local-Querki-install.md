@@ -41,5 +41,18 @@ awslocal secretsmanager create-secret --name querki/app/secrets --secret-string 
 * **Figure out passwords**. Open the sbt Console, and import `querki.security.EncryptionUtil`. That gives you access to the `calcHash()` function. Feed that your desired admin account password, and 20000 iterations. (Or however many iterations you said in `application.conf`.) That will spit out the hashed admin password.
 * **Fill in all.sql**. Find the file `querki/scalajvm/conf/evolutions/default/all.sql`. Copy it somewhere, and edit it to suit yourself, filling in all the lines marked **TODO**. This includes the system and admin passwords, which you computed above.
 * **Run all.sql**. Now, feed that file to MySQL, for the querkisystem database. This will create the system tables. (The querkiuser database will build itself as you go.)
-* **Start ccm**. Say `ccm start` to run Cassandra.
-* **Run Querki**. Here goes! Run sbt, and say `run`. When that settles down, navigate to `http://localhost:9000`, and theoretically it should show you Querki's login page. Try logging in as the admin.
+* **Start ccm**. Say `ccm start` to run Cassandra. If you get an error, say:
+```
+sudo ifconfig lo0 alias 127.0.0.2 up
+sudo ifconfig lo0 alias 127.0.0.3 up
+```
+* **Create the Querki Docker image**: in order to create a current Docker image, go into sbt, and say:
+```
+docker:publishLocal
+```
+* **Run Querki**. Here goes! You've created and published the local Docker image; run that from the command line as:
+```
+docker run --rm -p 9000:9000 querkiserver:3.0.0.0
+```  
+Update the version number to whatever the current version is.
+* **Log in and use Querki**. When that settles down, navigate to `http://localhost:9000`, and theoretically it should show you Querki's login page. Try logging in as the admin.
