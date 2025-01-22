@@ -52,7 +52,7 @@ docker:publishLocal
 ```
 * **Run Querki**. Here goes! You've created and published the local Docker image; run that from the command line as:
 ```
-docker run --rm -p 9000:9000 querkiserver:3.0.0.0
+docker run --rm -e AWS_ACCESS_KEY_ID=XXXXXXXXXXXX1 -e AWS_SECRET_ACCESS_KEY=XXXXXXXXXXXX2 -p 9000:9000 querkiserver:3.0.0.0
 ```  
-Update the version number to whatever the current version is.
+Update the version number to whatever the current version is. The AWS key values are irrelevant, but need to exist in order to boot.
 * **Log in and use Querki**. When that settles down, navigate to `http://localhost:9000`, and theoretically it should show you Querki's login page. Try logging in as the admin.
