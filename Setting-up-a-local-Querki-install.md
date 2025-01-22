@@ -2,9 +2,14 @@ In general, we strongly recommend using the real version of Querki (in the cloud
 
 But Querki is intentionally open-source, and local installs for non-commercial use are legit. Here are concise instructions for setting up an install. But keep in mind, it's still pretty involved.
 
+The following assumes that you are doing your development on a Mac; that's where Scala development tends to happen nowadays. It's possible to do it all on Windows (Querki was originally developed using Windows machines), but things tend to be clunkier, and I haven't tried recently.
+
+* **Install Homebrew**. In practice, it's almost impossible to do any interesting development on a Mac without Homebrew.
+* **Install Python and set up a venv**. See the CCM documentation (linked below) for some useful tips on how to do this. Suffice it to say, the built-in Mac Python setup doesn't work well in practice.
 * **Install sbt**. Querki is entirely written in Scala, and uses [sbt](https://www.scala-sbt.org/) to build. It doesn't matter which version of sbt you install; it automatically self-installs the correct version for Querki when it builds.
+* **Install an IDE**. Developing Scala using a raw editor kind of sucks. In general, you want to either use IntelliJ IDEA (Community Edition works fine), or the Scala Metals environment with Visual Studio Code or some other LSP-compatible editor.
 * **Clone this repo**. All the source code for Querki itself is here; the other open-source components will be downloaded during the build.
-* **Install MySQL 5.7**. For the moment, we aren't yet compatible with 8.0. (We'll get there, but there's work to do, and it's not high priority.)
+* **Install MySQL 5.7**. For the moment, we aren't yet compatible with 8.0. (We'll get there, but there's work to do, and it's not high priority.) MySQL 5.7 is pretty fully deprecated at this point; [here are some useful tips for installing it](https://gist.github.com/robhrt7/392614486ce4421063b9dece4dfe6c21?permalink_comment_id=3402084).
 * **Set up the Querki account in MySQL**. As the root MySQL user, create an account to use. You *may* want this to be named to match your host login; that makes logging into the MySQL shell slightly easier, but that's a minor goodie. Assuming that this account is named `querki`, you need to
 ```
 create user 'querki'@'localhost' identified by '<password>';
