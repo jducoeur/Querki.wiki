@@ -1,6 +1,6 @@
 In general, we strongly recommend using the real version of Querki (in the cloud, at querki.net) for real work. Convenience aside, running a solid Querki install requires a lot of horsepower: at minimum, about eight nodes if you want everything to be robust and reliable, with sufficient redundancy.
 
-But Querki is intentionally open-source, and local installs for non-commercial use are legit. Here are concise instructions for setting up an install. But keep in mind, it's still pretty involved.
+But Querki is intentionally open-source, and local installs for non-commercial use are legit. Here are concise instructions for setting up an install. But keep in mind, it's still pretty involved. This is approximately how I do my own development.
 
 The following assumes that you are doing your development on a Mac; that's where Scala development tends to happen nowadays. It's possible to do it all on Windows (Querki was originally developed using Windows machines), but things tend to be clunkier, and I haven't tried recently.
 
@@ -28,14 +28,14 @@ GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,DROP,ALTER on querkiuser.* TO 'querki'@
 * **Install Docker**. Querki uses Docker for deployment. It's up to you whether to use Docker Desktop (some folks don't like the license) or an alternative.
 * **Install AWS LocalStack**. At least for the time being, Querki relies on a few native AWS services, so you'll want to have LocalStack running for those. The Community Edition will suffice -- we're not using the fancier features that need the Pro Edition.
 * **Create application.conf**. In your Querki repo, find the file `querki/scalajvm/conf/application.conf.template`. Copy that to `application.conf`, and fill it all in. There is a *lot* there, and there will be a bunch of things to consider.
-* **Create the secrets**. Then find the file `secrets.conf.template`. Copy that somewhere that is **not** checked in (either in an external folder or covered by `.gitignore`). Generate the secret values expected there.
+* **Create the secrets**. Then find the file `secrets.conf.template`. Copy that somewhere that is **not** checked in (either in an external folder or covered by `.gitignore`). The name doesn't matter, but we'll say `localsecrets.conf` as an example. Generate the secret values expected there.
 * **Run LocalStack**. In a terminal window running a Python venv, boot up LocalStack with:
 ```
 LOCALSTACK_HOSTNAME_EXTERNAL=host.docker.internal localstack start
 ```
 * **Put the secrets into LocalStack**. The secrets go into the LocalStack Secrets Manager. (Note that this is transient; you'll need to redo it after each reboot.) Assuming your secrets file is named `mysecrets.txt`:
 ```
-awslocal secretsmanager create-secret --name querki/app/secrets --secret-string "$(< mysecrets.txt)"
+awslocal secretsmanager create-secret --name querki/app/secrets --secret-string "$(< localsecrets.conf)"
 ```
 * **Build Querki**. In the `Querki/querki` directory, run `sbt` (which will download a lot of stuff); when that stops, say `compile` (which will download a lot more).
 * **Figure out passwords**. Open the sbt Console, and import `querki.security.EncryptionUtil`. That gives you access to the `calcHash()` function. Feed that your desired admin account password, and 20000 iterations. (Or however many iterations you said in `application.conf`.) That will spit out the hashed admin password.
