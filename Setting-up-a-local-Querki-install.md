@@ -4,6 +4,10 @@ But Querki is intentionally open-source, and local installs for non-commercial u
 
 The following assumes that you are doing your development on a Mac; that's where Scala development tends to happen nowadays. It's possible to do it all on Windows (Querki was originally developed using Windows machines), but things tend to be clunkier, and I haven't tried recently.
 
+### Initial Setup
+
+These are one-time tasks, to get your development environment built.
+
 * **Install Homebrew**. In practice, it's almost impossible to do any interesting development on a Mac without Homebrew.
 * **Install Python and set up a venv**. See the CCM documentation (linked below) for some useful tips on how to do this. Suffice it to say, the built-in Mac Python setup doesn't work well in practice. Assuming you've created a venv named `venvquerki`, whenever you need to do any of the Python work you should prep the current shell as:
 ```
@@ -29,6 +33,15 @@ GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,DROP,ALTER on querkiuser.* TO 'querki'@
 * **Install AWS LocalStack**. At least for the time being, Querki relies on a few native AWS services, so you'll want to have LocalStack running for those. The Community Edition will suffice -- we're not using the fancier features that need the Pro Edition.
 * **Create application.conf**. In your Querki repo, find the file `querki/scalajvm/conf/application.conf.template`. Copy that to `application.conf`, and fill it all in. There is a *lot* there, and there will be a bunch of things to consider.
 * **Create the secrets**. Then find the file `secrets.conf.template`. Copy that somewhere that is **not** checked in (either in an external folder or covered by `.gitignore`). The name doesn't matter, but we'll say `localsecrets.conf` as an example. Generate the secret values expected there.
+* **Build Querki**. In the `Querki/querki` directory, run `sbt` (which will download a lot of stuff); when that stops, say `compile` (which will download a lot more).
+* **Figure out passwords**. Open the sbt Console, and import `querki.security.EncryptionUtil`. That gives you access to the `calcHash()` function. Feed that your desired admin account password, and 20000 iterations. (Or however many iterations you said in `application.conf`.) That will spit out the hashed admin password.
+* **Fill in all.sql**. Find the file `querki/scalajvm/conf/evolutions/default/all.sql`. Copy it somewhere, and edit it to suit yourself, filling in all the lines marked **TODO**. This includes the system and admin passwords, which you computed above.
+* **Run all.sql**. Now, feed that file to MySQL, for the querkisystem database. This will create the system tables. (The querkiuser database will build itself as you go.)
+
+### Each Time You Start the Machine
+
+Local development requires that LocalStack and Cassandra be running. You can do these manually, or put them into a boot-time script.
+
 * **Run LocalStack**. In a terminal window running a Python venv, boot up LocalStack with:
 ```
 LOCALSTACK_HOSTNAME_EXTERNAL=host.docker.internal localstack start
@@ -37,15 +50,14 @@ LOCALSTACK_HOSTNAME_EXTERNAL=host.docker.internal localstack start
 ```
 awslocal secretsmanager create-secret --name querki/app/secrets --secret-string "$(< localsecrets.conf)"
 ```
-* **Build Querki**. In the `Querki/querki` directory, run `sbt` (which will download a lot of stuff); when that stops, say `compile` (which will download a lot more).
-* **Figure out passwords**. Open the sbt Console, and import `querki.security.EncryptionUtil`. That gives you access to the `calcHash()` function. Feed that your desired admin account password, and 20000 iterations. (Or however many iterations you said in `application.conf`.) That will spit out the hashed admin password.
-* **Fill in all.sql**. Find the file `querki/scalajvm/conf/evolutions/default/all.sql`. Copy it somewhere, and edit it to suit yourself, filling in all the lines marked **TODO**. This includes the system and admin passwords, which you computed above.
-* **Run all.sql**. Now, feed that file to MySQL, for the querkisystem database. This will create the system tables. (The querkiuser database will build itself as you go.)
 * **Start ccm**. Say `ccm start` to run Cassandra. If you get an error, say:
 ```
 sudo ifconfig lo0 alias 127.0.0.2 up
 sudo ifconfig lo0 alias 127.0.0.3 up
 ```
+
+### Building and Running Querki
+
 * **Create the Querki Docker image**: in order to create a current Docker image, go into sbt, and say:
 ```
 docker:publishLocal
