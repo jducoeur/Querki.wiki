@@ -53,6 +53,8 @@ awslocal secretsmanager create-secret --name querki/app/secrets --secret-string 
 * **Start ccm**. Say `ccm start` to run Cassandra. If you get an error, say:
 ```
 sudo ifconfig lo0 alias 127.0.0.2 up
+```
+```
 sudo ifconfig lo0 alias 127.0.0.3 up
 ```
 
