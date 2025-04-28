@@ -2,8 +2,6 @@
 
 **TODO:** this process needs simplification, especially around the version number, which is duplicated in way too many steps. In the medium term, we need to evolve this towards a proper CI/CD mechanism, but we have bigger fish to fry right now.
 
-## Building a new Release
-
 * Choose a new version number. For purposes of this discussion, we will say the new version is `3.x.x.x`. Development versions should have `-x` appended to the new version number. (Development versions should never be deployed to Prod, only to Test.)
 * Update the version number in build.sbt, and `reload`.
 * Update the version number in Dockerrun.aws.json.
@@ -13,3 +11,18 @@
 ```
 aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 929919491297.dkr.ecr.us-east-1.amazonaws.com
 ```
+* On the command line (edit the version numbers!):
+```
+docker tag querkiserver:3.x.x.x 929919491297.dkr.ecr.us-east-1.amazonaws.com/querki/querki:3.x.x.x
+```
+* On the command line (edit the version number!):
+```
+docker push 929919491297.dkr.ecr.us-east-1.amazonaws.com/querki/querki:3.x.x.x
+```
+* (This push currently takes a while, because the system is in one fat image. We need to break down the layers, to speed this up.)
+* In the AWS Console, find the correct environment (Querki-test-env or Querki-env).
+* On the Environment's page, click "Upload and deploy".
+* Upload the new `Dockerrun.aws.json`; the dialog box should now show the correct 3.x.x.x version.
+* Press "Deploy".
+* It will typically take a minute or two, and then the UI will update to show that it is running the correct version.
+* Kick the tires.
