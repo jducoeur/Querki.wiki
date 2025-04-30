@@ -26,3 +26,4 @@ docker push 929919491297.dkr.ecr.us-east-1.amazonaws.com/querki/querki:3.x.x.x
 * Press "Deploy".
 * It will typically take a minute or two, and then the UI will update to show that it is running the correct version.
 * Kick the tires.
+* **Occasionally**, go into ECR and delete some of the older images.
