@@ -9,9 +9,9 @@ The following assumes that you are doing your development on a Mac; that's where
 These are one-time tasks, to get your development environment built.
 
 * **Install Homebrew**. In practice, it's almost impossible to do any interesting development on a Mac without Homebrew.
-* **Install Python and set up a venv**. See the CCM documentation (linked below) for some useful tips on how to do this. Suffice it to say, the built-in Mac Python setup doesn't work well in practice. Assuming you've created a venv named `venvquerki`, whenever you need to do any of the Python work you should prep the current shell as:
+* **Install Python and set up a venv**. See the CCM documentation (linked below) for some useful tips on how to do this. Suffice it to say, the built-in Mac Python setup doesn't work well in practice. Assuming you've created a venv named `venvawslocal`, whenever you need to do any of the Python work you should prep the current shell as:
 ```
-source venvquerki/bin/activate
+source venvawslocal/bin/activate
 ```
 * **Install sbt**. Querki is entirely written in Scala, and uses [sbt](https://www.scala-sbt.org/) to build. It doesn't matter which version of sbt you install; it automatically self-installs the correct version for Querki when it builds.
 * **Install an IDE**. Developing Scala using a raw editor kind of sucks. In general, you want to either use IntelliJ IDEA (Community Edition works fine), or the Scala Metals environment with Visual Studio Code or some other LSP-compatible editor.
