@@ -22,7 +22,7 @@ docker push 929919491297.dkr.ecr.us-east-1.amazonaws.com/querki/querki:3.x.x.x
 * (This push currently takes a while, because the system is in one fat image. We need to break down the layers, to speed this up.)
 * In the AWS Console, find the correct environment (Querki-test-env or Querki-env).
 * On the Environment's page, click "Upload and deploy".
-* Upload the new `Dockerrun.aws.json`; the dialog box *should* now show the correct 3.x.x.x version, but **check that**: it's sometimes wrong.
+* Upload the new `Dockerrun.aws.json`; the dialog box *may* now show the correct 3.x.x.x version, but **check that**: it's often wrong. (I think it's using some sort of AI to guess the next version, instead of using what's actually in the bloody file.)
 * Press "Deploy".
 * It will typically take a minute or two, and then the UI will update to show that it is running the correct version.
 * Kick the tires.
