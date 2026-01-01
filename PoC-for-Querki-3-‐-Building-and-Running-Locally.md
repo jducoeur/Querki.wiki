@@ -1,5 +1,20 @@
 (This is an archival copy of [the real page at Querki](https://querki.net/u/jducoeur/querki-design-notes/#!PoC-Development-Notes), in case things go down and I need access.)
 
+### Run ccm
+
+Say `ccm status` to check whether the nodes are UP. If they are, all is fine.
+
+If not, say `ccm start` to boot Cassandra.
+
+If the machine has been recently rebooted, you may need to add the loopback aliases for nodes 2 and 3 before starting Cassandra:
+
+```
+sudo ifconfig lo0 alias 127.0.0.2
+sudo ifconfig lo0 alias 127.0.0.3
+```
+
+For more details, see [the ccm GitHub page](https://github.com/apache/cassandra-ccm).
+
 ### Running Locally
 
 * Make sure that Docker is running on the laptop.
