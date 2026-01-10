@@ -46,7 +46,7 @@ Local development requires that LocalStack and Cassandra be running. You can do 
 ```
 LOCALSTACK_HOSTNAME_EXTERNAL=host.docker.internal localstack start
 ```
-* **Put the secrets into LocalStack**. The secrets go into the LocalStack Secrets Manager. (Note that this is transient; you'll need to redo it after each reboot.) Assuming your secrets file is named `localsecrets.txt`, in another terminal window set up the pyenv, and then in the directory holding the secrets file say:
+* **Put the secrets into LocalStack**. The secrets go into the LocalStack Secrets Manager. (Note that this is transient; you'll need to redo it after each reboot.) Assuming your secrets file is named `localsecrets.conf`, in another terminal window set up the pyenv, and then in the directory holding the secrets file say:
 ```
 awslocal secretsmanager create-secret --name querki/app/secrets --secret-string "$(< localsecrets.conf)"
 ```
