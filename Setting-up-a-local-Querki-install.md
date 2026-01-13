@@ -27,8 +27,8 @@ create user 'querki'@'localhost' identified by '<password>';
 GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,DROP,INDEX,REFERENCES on querkisystem.* TO 'querki'@'localhost';
 GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,DROP,ALTER on querkiuser.* TO 'querki'@'localhost';
 ```
-* **Install ccm**. Querki relies on Cassandra for the bulk of the userland data, but setting up a full Cassandra install is a huge headache for a local copy. That is where [ccm](https://github.com/riptano/ccm) comes in: it creates and runs a small Cassandra pseudo-cluster on localhost. It isn't robust enough for commercial use, but it's great for development, and suffices for modest use.
-* **Create a ccm cluster**. Tell ccm to use Cassandra 3.0.6, which is what Querki is currently designed for. You can call it whatever you like; the name isn't relevant for Querki.
+* **OLD: Install ccm**. ~~Querki relies on Cassandra for the bulk of the userland data, but setting up a full Cassandra install is a huge headache for a local copy. That is where [ccm](https://github.com/riptano/ccm) comes in: it creates and runs a small Cassandra pseudo-cluster on localhost. It isn't robust enough for commercial use, but it's great for development, and suffices for modest use.~~
+* **OLD: Create a ccm cluster**. ~~Tell ccm to use Cassandra 3.0.6, which is what Querki is currently designed for. You can call it whatever you like; the name isn't relevant for Querki.~~
 * **Install Docker**. Querki uses Docker for deployment. It's up to you whether to use Docker Desktop (some folks don't like the license) or an alternative.
 * **Install AWS LocalStack**. At least for the time being, Querki relies on a few native AWS services, so you'll want to have LocalStack running for those. The Community Edition will suffice -- we're not using the fancier features that need the Pro Edition.
 * **Create application.conf**. In your Querki repo, find the file `querki/scalajvm/conf/application.conf.template`. Copy that to `application.conf`, and fill it all in. There is a *lot* there, and there will be a bunch of things to consider.
@@ -50,13 +50,18 @@ LOCALSTACK_HOSTNAME_EXTERNAL=host.docker.internal localstack start
 ```
 awslocal secretsmanager create-secret --name querki/app/secrets --secret-string "$(< localsecrets.conf)"
 ```
-* **Start ccm**. Say `ccm start` to run Cassandra. If you get an error, say:
+* **OLD: Start ccm**. ~~Say `ccm start` to run Cassandra. If you get an error, say:~~
 ```
 sudo ifconfig lo0 alias 127.0.0.2 up
 ```
 ```
 sudo ifconfig lo0 alias 127.0.0.3 up
 ```
+* **Start Cassandra in Docker.** Open a terminal to `querki/local/cassandra`, and say:
+```
+docker compose up -d
+```
+See the `README.md` file there for more options.
 
 ### Building and Running Querki
 
