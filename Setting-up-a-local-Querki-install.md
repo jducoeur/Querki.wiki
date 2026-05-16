@@ -13,7 +13,8 @@ These are one-time tasks, to get your development environment built.
 ```
 source venvawslocal/bin/activate
 ```
-* **Install sbt**. Querki is entirely written in Scala, and uses [sbt](https://www.scala-sbt.org/) to build. It doesn't matter which version of sbt you install; it automatically self-installs the correct version for Querki when it builds.
+* **Install mise-en-place**. In order to handle environment setup properly, we're now using mep to actually run sbt.
+* **Install sbt**. Querki is entirely written in Scala, and uses [sbt](https://www.scala-sbt.org/) to build. It doesn't matter which version of sbt you install; it automatically self-installs the correct version for Querki when it builds. The `mise.toml` file is now checked in, so say `mise run sbt` in order to run it.
 * **Install an IDE**. Developing Scala using a raw editor kind of sucks. In general, you want to either use IntelliJ IDEA (Community Edition works fine), or the Scala Metals environment with Visual Studio Code or some other LSP-compatible editor.
 * **Clone this repo**. All the source code for Querki itself is here; the other open-source components will be downloaded during the build.
 * **Install MySQL 5.7**. For the moment, we aren't yet compatible with 8.0. (We'll get there, but there's work to do, and it's not high priority.) MySQL 5.7 is pretty fully deprecated at this point; [here are some useful tips for installing it](https://gist.github.com/robhrt7/392614486ce4421063b9dece4dfe6c21?permalink_comment_id=3402084).
