@@ -1,3 +1,5 @@
+**Obsolete:** This page [is now maintained in-repo](https://github.com/jducoeur/Querki/blob/master/querki/Running%20Querki%20Locally.md) so that Claude can use it and update it.
+
 In general, we strongly recommend using the real version of Querki (in the cloud, at querki.net) for real work. Convenience aside, running a solid Querki install requires a lot of horsepower: at minimum, about eight nodes if you want everything to be robust and reliable, with sufficient redundancy.
 
 But Querki is intentionally open-source, and local installs for non-commercial use are legit. Here are concise instructions for setting up an install. But keep in mind, it's still pretty involved. This is approximately how I do my own development.
