@@ -6,7 +6,7 @@
 * Update the version number in build.sbt, and `reload`.
 * Update the version number in Dockerrun.aws.json.
 * In sbt, `compile`.
-* In sbt, `docker:publishLocal`. This should land the new layer in the local Docker Desktop.
+* In sbt, `Docker/publishLocal`. This should land the new layer in the local Docker Desktop.
 * On the command line:
 ```
 aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 929919491297.dkr.ecr.us-east-1.amazonaws.com
